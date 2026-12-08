@@ -25,19 +25,27 @@ presentata come reale.
   - Champions League: 55%
   - Europa League: 22%
   - Conference League: 11%
-- Statistiche complete solo per le 20 squadre delle 10 partite principali di
-  Champions League.
+- Statistiche per le 20 squadre delle 10 partite principali di Champions
+  League: 6 squadre con statistiche complete e verificate, 11 complete ma
+  con xG UCL non riverificato, 3 parziali (Viking, Slavia Praga, FC Sabah).
+  Solo 2 partite su 10 hanno entrambe le squadre verificate:
+  Barcellona-Manchester City e Arsenal-Real Madrid.
 
 ## Fogli
 
 - `CAMPIONATI` — campionati coperti, divisione, stagione, stato del progetto
 - `PARTITE` — calendario 8-10 dicembre, stadio, posizioni e punti in coppa
-- `STATISTICHE` — statistiche per squadra, con xG dove reperibile
-- `FORMA` — finestra mirata alle ultime 5 partite per squadra, con data e sede; in questo dossier 88 righe per 20 squadre, da 3 a 6 partite a squadra
+- `STATISTICHE` — statistiche per squadra, con xG dove reperibile, e colonna
+  `Stato verifica statistiche`: completa e verificata (6 squadre), completa
+  ma xG UCL non riverificato (11), parziale (3: Viking, Slavia Praga, FC Sabah)
+- `FORMA` — 77 partite effettive, finestra mirata alle ultime 5 per squadra,
+  da 2 a 5 partite a squadra; 9 squadre hanno meno di 5 partite registrate
+- `SINTESI_FORMA` — 11 sintesi di forma separate dalle partite, con il numero
+  di partite effettive registrate per squadra e la nota di sintesi
 - `GIOCATORI` — 106 record di giocatori: stato, infortuni e sostituti, dove reperibile
 - `PROBABILI_FORMAZIONI` — 20 probabili formazioni, una per squadra, fonte Sports Mole 7 dicembre 2026; le formazioni ufficiali sono N/D, attese circa 1 ora prima del calcio d'inizio
-- `QUOTE` — prezzo corrente unico Betfair via Arbworld e volume abbinato; Back, Lay, importi disponibili e spread sono sempre N/D
-- `STORICO_QUOTE` — rilevazioni nel tempo dei prezzi correnti Arbworld, con volume abbinato; non sono quote Back o Lay
+- `QUOTE` — prezzo corrente unico Betfair via Arbworld e volume abbinato; Back, Lay, importi disponibili e spread sono sempre N/D. Il volume abbinato è lo stesso sulle 3 selezioni 1X2 di una partita: non va sommato 3 volte
+- `STORICO_QUOTE` — rilevazioni nel tempo dei prezzi correnti Arbworld, con volume abbinato; non sono quote Back o Lay. Copre solo le 10 partite principali di Champions League: 1X2 per tutte e 10, Over/Under 2.5 solo per Aston Villa-PSG, Barcellona-Man City, Viking-Feyenoord e AEK-Galatasaray
 - `FONTI` — fonti usate e periodo di riferimento
 - `QUALITA_DATI` — dati mancanti, problemi e correzioni
 - `COPERTURA` — copertura per competizione
@@ -59,6 +67,21 @@ Vedi il foglio `QUALITA_DATI`.
   dei giocatori in un foglio dedicato, `PROBABILI_FORMAZIONI`. I dati non
   sono cambiati, solo la struttura. I CSV in `csv/` corrispondono ai fogli
   dell'xlsx dopo questa correzione.
+
+Seconda correzione, sempre 8 dicembre 2026:
+
+- `FORMA`: le 11 righe di riepilogo sono state spostate in un foglio dedicato,
+  `SINTESI_FORMA`. `FORMA` contiene ora solo le 77 partite effettive, da 2 a 5
+  per squadra. I dati non sono cambiati, solo la struttura.
+- `STATISTICHE`: aggiunta la colonna `Stato verifica statistiche`, per
+  distinguere complete e verificate, complete ma con xG UCL non riverificato,
+  e parziali.
+- `COPERTURA`: per la Champions League è ora dichiarato che, delle 10 partite
+  con statistiche, solo 2 hanno entrambe le squadre verificate.
+- `STORICO_QUOTE`: dichiarato esplicitamente che copre solo le 10 partite
+  principali di Champions League, 1X2 per 10 e Over/Under per 4.
+- `QUOTE`: aggiunto l'avvertimento a non sommare 3 volte il volume abbinato
+  ripetuto sulle selezioni 1X2.
 
 ## Aggiornamento
 
