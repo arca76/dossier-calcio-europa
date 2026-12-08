@@ -33,10 +33,11 @@ presentata come reale.
 - `CAMPIONATI` — campionati coperti, divisione, stagione, stato del progetto
 - `PARTITE` — calendario 8-10 dicembre, stadio, posizioni e punti in coppa
 - `STATISTICHE` — statistiche per squadra, con xG dove reperibile
-- `FORMA` — ultime 5 partite per squadra, con data e sede
-- `GIOCATORI` — stato, infortuni e sostituti, dove reperibile
-- `QUOTE` — quote Betfair via Arbworld, con Back, Lay, liquidità e volume
-- `STORICO_QUOTE` — rilevazioni delle quote nel tempo
+- `FORMA` — finestra mirata alle ultime 5 partite per squadra, con data e sede; in questo dossier 88 righe per 20 squadre, da 3 a 6 partite a squadra
+- `GIOCATORI` — 106 record di giocatori: stato, infortuni e sostituti, dove reperibile
+- `PROBABILI_FORMAZIONI` — 20 probabili formazioni, una per squadra, fonte Sports Mole 7 dicembre 2026; le formazioni ufficiali sono N/D, attese circa 1 ora prima del calcio d'inizio
+- `QUOTE` — prezzo corrente unico Betfair via Arbworld e volume abbinato; Back, Lay, importi disponibili e spread sono sempre N/D
+- `STORICO_QUOTE` — rilevazioni nel tempo dei prezzi correnti Arbworld, con volume abbinato; non sono quote Back o Lay
 - `FONTI` — fonti usate e periodo di riferimento
 - `QUALITA_DATI` — dati mancanti, problemi e correzioni
 - `COPERTURA` — copertura per competizione
@@ -48,6 +49,16 @@ spread. Il prezzo Arbworld è un prezzo corrente unico, da non etichettare
 come Back. Per Back/Lay serve la lettura diretta di Betfair Exchange.
 Nel dossier, Back, Lay e spread sono `N/D` dove non reperibili.
 Vedi il foglio `QUALITA_DATI`.
+
+## Correzioni — 8 dicembre 2026
+
+- `QUOTE` e `STORICO_QUOTE`: descrizioni allineate al limite noto sulle quote.
+  Arbworld fornisce solo prezzo corrente unico e volume abbinato.
+- `FORMA`: precisata la finestra effettiva, 88 righe, 3-6 partite per squadra.
+- `GIOCATORI`: le 20 probabili formazioni sono state separate dai 106 record
+  dei giocatori in un foglio dedicato, `PROBABILI_FORMAZIONI`. I dati non
+  sono cambiati, solo la struttura. I CSV in `csv/` corrispondono ai fogli
+  dell'xlsx dopo questa correzione.
 
 ## Aggiornamento
 
