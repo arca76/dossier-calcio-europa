@@ -1,0 +1,16 @@
+Campionato / Competizione,Partite individuate,Partite con calendario completo,Partite con statistiche complete,Partite con xG,Partite con quote Betfair,Percentuale di copertura,Fonti disponibili,Note
+UEFA Champions League,18,18,10 (solo le 10 partite principali),10,10 (1X2) + 4 (altre 1X2),55%,"UEFA.com, Arbworld, FBref, StatMuse, Sports Mole",Pilota - statistiche complete solo per le 20 squadre delle 10 partite principali; le altre 16 squadre UCL hanno solo calendario e quote parziali
+UEFA Europa League,18,18,0,0,8 (1X2),22%,"UEFA.com, Arbworld","Pilota - solo calendario e quote 1X2 per 8 partite; statistiche, forma e giocatori N/D"
+UEFA Conference League,18,18,0,0,4 (1X2),11%,"UEFA.com, Arbworld","Pilota - solo calendario e quote 1X2 per 4 partite; statistiche, forma e giocatori N/D"
+"La Liga (Spagna, 1ª divisione)",1,1,0,0,0,0%,"UEFA.com, LaLiga","Pilota - solo calendario (Rayo-Athletic, recupero); statistiche e quote N/D"
+"Serie A (Italia, 1ª divisione)",0,0,0,0,0,N/D,legaseriea.it,Pilota - nessuna partita 8-10 dic 2026; prossima gara 11 dic
+"Premier League (Inghilterra, 1ª divisione)",0,0,0,0,0,N/D,premierleague.com,Pilota - nessuna partita 8-10 dic 2026; prossima gara 12 dic
+"Bundesliga (Germania, 1ª divisione)",0,0,0,0,0,N/D,DFB,Pilota - nessuna partita 8-10 dic 2026; prossima gara 11 dic
+"Ligue 1 (Francia, 1ª divisione)",0,0,0,0,0,N/D,FFF,Pilota - nessuna partita 8-10 dic 2026; prossima gara 11 dic
+"Primeira Liga (Portogallo, 1ª divisione)",0,0,0,0,0,N/D,FPF,Pilota - nessuna partita 8-10 dic 2026; prossima gara 11 dic
+"Eredivisie (Paesi Bassi, 1ª divisione)",0,0,0,0,0,N/D,KNVB,Pilota - nessuna partita 8-10 dic 2026; prossima gara 12 dic
+"Pro League (Belgio, 1ª divisione)",0,0,0,0,0,N/D,RBFA,Pilota - nessuna partita 8-10 dic 2026; prossima gara 11 dic
+"Süper Lig (Turchia, 1ª divisione)",0,0,0,0,0,N/D,TFF,Pilota - nessuna partita 8-10 dic 2026; prossima gara 11 dic
+"Super League (Grecia, 1ª divisione)",0,0,0,0,0,N/D,EPO,Pilota - nessuna partita 8-10 dic 2026; prossima gara 12 dic
+"Premiership (Scozia, 1ª divisione)",0,0,0,0,0,N/D,SFA,Pilota - nessuna partita 8-10 dic 2026; prossima gara 12 dic
+TOTALE PILOTA,55,55,10,10,26 partite con quote 1X2,33%,Vedi foglio FONTI,"55 partite individuate; calendario completo per tutte le 55; statistiche complete per 10 partite (20 squadre); quote Betfair 1X2 per 26 partite; Back/Lay sempre N/D (Arbworld non li espone). Correzione 8 dic 2026: UEL/UECL calendario 0->18, La Liga 0->1, TOTALE calendario 18->55, statistiche/xG 20->10 (il 20 era il numero di squadre, non di partite)."
