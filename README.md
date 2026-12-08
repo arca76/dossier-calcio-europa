@@ -42,7 +42,7 @@ presentata come reale.
   da 2 a 5 partite a squadra; 9 squadre hanno meno di 5 partite registrate
 - `SINTESI_FORMA` — 11 sintesi di forma separate dalle partite, con il numero
   di partite effettive registrate per squadra e la nota di sintesi
-- `GIOCATORI` — 106 record di giocatori: stato, infortuni e sostituti, dove reperibile
+- `GIOCATORI` — 108 record di giocatori: stato, infortuni e sostituti, dove reperibile
 - `PROBABILI_FORMAZIONI` — 20 probabili formazioni, una per squadra, fonte Sports Mole 7 dicembre 2026; le formazioni ufficiali sono N/D, attese circa 1 ora prima del calcio d'inizio
 - `QUOTE` — prezzo corrente unico Betfair via Arbworld e volume abbinato; Back, Lay, importi disponibili e spread sono sempre N/D. Il volume abbinato è lo stesso sulle 3 selezioni 1X2 di una partita: non va sommato 3 volte
 - `STORICO_QUOTE` — rilevazioni nel tempo dei prezzi correnti Arbworld, con volume abbinato; non sono quote Back o Lay. Copre solo le 10 partite principali di Champions League: 1X2 per tutte e 10, Over/Under 2.5 solo per Aston Villa-PSG, Barcellona-Man City, Viking-Feyenoord e AEK-Galatasaray
@@ -89,6 +89,19 @@ per `FORMA` e aggiunge il resto:
   principali di Champions League, 1X2 per 10 e Over/Under per 4.
 - `QUOTE`: aggiunto l'avvertimento a non sommare 3 volte il volume abbinato
   ripetuto sulle selezioni 1X2.
+
+Aggiornamento ore 12:00, sempre 8 dicembre 2026:
+
+- `GIOCATORI`: Raúl Asencio (Real Madrid) da "In dubbio" a "Infortunato",
+  OUT per UEFA.com predicted line-ups giornata 6; aggiunti Xavi Espart
+  (Barcellona, infortunato, caviglia) e Jonas Urbig (Bayern Monaco, in
+  dubbio, commozione cerebrale, con discrepanza tra fonti). Record totali:
+  da 106 a 108.
+- `QUALITA_DATI`: registrati la correzione Asencio, le due aggiunte,
+  l'overround 105,04% di Kairat-Craiova (mercato sottile, prezzi rilevati,
+  nessuna correzione) e la nota su Lo Celso/Kean/Milla, fuori dall'ambito
+  di `GIOCATORI` (solo le 20 squadre delle 10 partite principali).
+- `FONTI`: aggiunta la pagina UEFA.com predicted line-ups giornata 6.
 
 I CSV in `csv/` corrispondono ai fogli dell'xlsx dopo l'ultima correzione.
 
