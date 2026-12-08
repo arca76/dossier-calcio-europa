@@ -60,15 +60,22 @@ Vedi il foglio `QUALITA_DATI`.
 
 ## Correzioni — 8 dicembre 2026
 
+Questa sezione è un registro storico delle correzioni. Lo stato attuale del
+dossier è quello descritto nella sezione Fogli sopra, che fa fede in caso di
+differenze con le voci storiche qui sotto.
+
+Prima correzione:
+
 - `QUOTE` e `STORICO_QUOTE`: descrizioni allineate al limite noto sulle quote.
   Arbworld fornisce solo prezzo corrente unico e volume abbinato.
-- `FORMA`: precisata la finestra effettiva, 88 righe, 3-6 partite per squadra.
 - `GIOCATORI`: le 20 probabili formazioni sono state separate dai 106 record
-  dei giocatori in un foglio dedicato, `PROBABILI_FORMAZIONI`. I dati non
-  sono cambiati, solo la struttura. I CSV in `csv/` corrispondono ai fogli
-  dell'xlsx dopo questa correzione.
+  dei giocatori in un foglio dedicato, `PROBABILI_FORMAZIONI`.
+- `FORMA`: la descrizione data in questa prima correzione è stata sostituita
+  dalla seconda correzione qui sotto. Non usare i numeri di questa voce per
+  lo stato attuale.
 
-Seconda correzione, sempre 8 dicembre 2026:
+Seconda correzione, sempre 8 dicembre 2026, che sostituisce la precedente
+per `FORMA` e aggiunge il resto:
 
 - `FORMA`: le 11 righe di riepilogo sono state spostate in un foglio dedicato,
   `SINTESI_FORMA`. `FORMA` contiene ora solo le 77 partite effettive, da 2 a 5
@@ -83,7 +90,13 @@ Seconda correzione, sempre 8 dicembre 2026:
 - `QUOTE`: aggiunto l'avvertimento a non sommare 3 volte il volume abbinato
   ripetuto sulle selezioni 1X2.
 
+I CSV in `csv/` corrispondono ai fogli dell'xlsx dopo l'ultima correzione.
+
 ## Aggiornamento
 
-Ogni giorno alle 12:00: aggiornamento dell'xlsx, esportazione dei CSV e
-nuovo commit con la data del dossier.
+Ogni giorno alle 12:00 Europe/Rome: aggiornamento dell'xlsx, esportazione
+dei CSV e nuovo commit con la data del dossier, e consegna su Telegram.
+
+L'aggiornamento è eseguito da un lavoro programmato esterno al repository,
+non da uno script o un workflow GitHub presente in questa repository. Questo
+repository è l'archivio dei dati pubblicati, non il sistema di automazione.
