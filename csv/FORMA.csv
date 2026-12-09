@@ -1,78 +1,86 @@
 Squadra,Data,Avversario,Competizione,Risultato,Casa/Trasferta,Gol fatti,Gol subiti,xG,xGA,Fonte / Note
-Aston Villa,2026-11-21,Sunderland,Premier League,0-0 P,Casa,0,0,N/D,N/D,Sky Sports
-Aston Villa,2026-11-24,Galatasaray,Champions League,0-1 S,Trasferta,0,1,N/D,N/D,Sky Sports
-Aston Villa,2026-11-28,Ipswich,Premier League,2-2 P,Trasferta,2,2,N/D,N/D,Sky Sports
-Aston Villa,2026-12-02,Everton,Premier League,2-1 V,Casa,2,1,N/D,N/D,Sky Sports
-Aston Villa,2026-12-05,Crystal Palace,Premier League,3-3 P,Casa,3,3,N/D,N/D,Sky Sports
-Paris Saint-Germain,2026-11-07,Troyes,Ligue 1,1-0 V,Casa,1,0,N/D,N/D,Sky Sports
-Paris Saint-Germain,2026-11-21,Nizza,Ligue 1,3-2 V,Trasferta,3,2,N/D,N/D,Sky Sports
-Paris Saint-Germain,2026-11-25,Roma,Champions League,2-2 P,Casa,2,2,N/D,N/D,Sky Sports
-Paris Saint-Germain,2026-11-28,Lorient,Ligue 1,2-0 V,Casa,2,0,N/D,N/D,Sky Sports
-Paris Saint-Germain,2026-12-04,Tolosa,Ligue 1,2-0 V,Trasferta,2,0,N/D,N/D,Sky Sports
-Barcellona,2026-11-22,Villarreal,La Liga,3-2 V,Casa,3,2,N/D,N/D,SportingWays/TNT Sports
-Barcellona,2026-11-25,FC Sabah,Champions League,4-1 V,Trasferta,4,1,N/D,N/D,SportingWays/TNT Sports
-Barcellona,2026-11-29,Deportivo La Coruña,La Liga,5-1 V,Trasferta,5,1,N/D,N/D,SportingWays/TNT Sports
-Barcellona,2026-12-02,Atlético Madrid,La Liga,2-1 V,Casa,2,1,N/D,N/D,SportingWays/TNT Sports
-Barcellona,2026-12-05,Celta Vigo,La Liga,4-1 V,Casa,4,1,N/D,N/D,SportingWays/TNT Sports
-Manchester City,2026-11-21,Fulham,Premier League,1-1 P,Casa,1,1,N/D,N/D,SportingWays/TNT Sports
-Manchester City,2026-11-24,Napoli,Champions League,2-2 P,Casa,2,2,N/D,N/D,SportingWays/TNT Sports
-Manchester City,2026-11-29,Arsenal,Premier League,2-2 P,Trasferta,2,2,N/D,N/D,SportingWays/TNT Sports
-Manchester City,2026-12-02,Leeds,Premier League,2-0 V,Casa,2,0,N/D,N/D,SportingWays/TNT Sports
-Manchester City,2026-12-05,Brentford,Premier League,1-1 P,Trasferta,1,1,N/D,N/D,SportingWays/TNT Sports
-Roma,2026-11-25,Paris Saint-Germain,Champions League,2-2 P,Trasferta,2,2,N/D,N/D,UEFA.com
-Roma,2026-12-04,Bologna,Serie A,0-1 S,Trasferta,0,1,N/D,N/D,UEFA.com
-Sporting CP,2026-11-25,Manchester United,Champions League,2-2 P,Casa,2,2,N/D,N/D,UEFA.com
-Sporting CP,2026-11-29,Porto,Primeira Liga,0-2 S,Trasferta,0,2,N/D,N/D,UEFA.com
-Viking,2026-11-08,KFUM Oslo,Eliteserien,5-1 V,Casa,5,1,N/D,N/D,Global Sports Archive
-Viking,2026-11-21,Tromsø,Eliteserien,2-3 S,Trasferta,2,3,N/D,N/D,Global Sports Archive
-Viking,2026-11-25,Atlético Madrid,Champions League,0-2 S,Trasferta,0,2,N/D,N/D,Global Sports Archive
-Viking,2026-11-29,Vålerenga,Eliteserien,7-2 V,Casa,7,2,N/D,N/D,Global Sports Archive
-Viking,2026-12-04,Molde,Eliteserien,5-3 V,Trasferta,5,3,N/D,N/D,Global Sports Archive
-Feyenoord,2026-11-03,Inter,Champions League,0-3 S,Casa,0,3,N/D,N/D,UEFA.com
-Feyenoord,2026-11-24,Porto,Champions League,0-1 S,Casa,0,1,N/D,N/D,UEFA.com
-Feyenoord,2026-11-29,Ajax,Eredivisie,1-1 P,Casa,1,1,N/D,N/D,UEFA.com
-Feyenoord,2026-12-05,Willem II,Eredivisie,0-1 S,Trasferta,0,1,N/D,N/D,UEFA.com
-Bayern Monaco,2026-11-20,Colonia,Bundesliga,1-1 P,Casa,1,1,N/D,N/D,Rarabet
-Bayern Monaco,2026-11-25,Lilla,Champions League,1-2 S,Trasferta,1,2,N/D,N/D,Rarabet
-Bayern Monaco,2026-11-28,Amburgo,Bundesliga,0-0 P,Trasferta,0,0,N/D,N/D,Rarabet
-Bayern Monaco,2026-12-01,Hertha Berlino,DFB-Pokal,6-1 V,Casa,6,1,N/D,N/D,Rarabet
-Bayern Monaco,2026-12-04,Paderborn,Bundesliga,1-0 V,Casa,1,0,N/D,N/D,Rarabet
-Slavia Praga,2026-11-25,Villarreal,Champions League,0-1 S,Casa,0,1,N/D,N/D,Rarabet
-Slavia Praga,2026-11-29,Baník Ostrava,Chance Liga,3-2 V,Casa,3,2,N/D,N/D,Rarabet
-Slavia Praga,2026-12-04,Pardubice,Chance Liga,1-0 V,Trasferta,1,0,N/D,N/D,Rarabet
-Manchester United,2026-11-22,Liverpool,Premier League,0-4 S,Trasferta,0,4,N/D,N/D,FotMob/Sportradar
-Manchester United,2026-11-25,Sporting CP,Champions League,2-2 P,Trasferta,2,2,N/D,N/D,LiveScore/UEFA.com
-Manchester United,2026-11-28,Brentford,Premier League,0-4 S,Casa,0,4,N/D,N/D,FotMob/Sportradar
-Manchester United,2026-12-02,Newcastle,Premier League,1-2 S,Trasferta,1,2,N/D,N/D,FotMob/Sportradar
-Manchester United,2026-12-05,Coventry,Premier League,3-1 V,Casa,3,1,N/D,N/D,TNT Sports/Sportradar
-RB Lipsia,2026-11-04,Manchester City,Champions League,2-3 S,Casa,2,3,N/D,N/D,UEFA.com
-RB Lipsia,2026-11-24,Lens,Champions League,3-1 V,Casa,3,1,N/D,N/D,UEFA.com
+AEK Atene,2026-11-01,Panathinaikos,Super League 1,0-2 S,Trasferta,0,2,N/D,N/D,FBref
+AEK Atene,2026-11-08,Levadiakos,Super League 1,2-1 V,Casa,2,1,N/D,N/D,FBref
+AEK Atene,2026-11-21,Kalamata,Super League 1,1-0 V,Trasferta,1,0,N/D,N/D,FBref
+AEK Atene,2026-11-29,PAOK,Super League 1,3-2 V,Casa,3,2,N/D,N/D,FBref
+AEK Atene,2026-12-08,Galatasaray,UEFA Champions League,3-3 P,Casa,3,3,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
 Arsenal,2026-11-21,Newcastle,Premier League,2-2 P,Trasferta,2,2,N/D,N/D,VAVEL/Sportradar
 Arsenal,2026-11-24,Borussia Dortmund,Champions League,1-1 P,Casa,1,1,N/D,N/D,UEFA.com
 Arsenal,2026-11-29,Manchester City,Premier League,2-2 P,Casa,2,2,N/D,N/D,VAVEL/Sportradar
 Arsenal,2026-12-02,Brentford,Premier League,1-1 P,Trasferta,1,1,N/D,N/D,VAVEL/Sportradar
 Arsenal,2026-12-06,Tottenham,Premier League,1-1 P,Trasferta,1,1,N/D,N/D,VAVEL/Sportradar
-Real Madrid,2026-11-04,AEK Atene,Champions League,3-2 V,Trasferta,3,2,N/D,N/D,UEFA.com
-Real Madrid,2026-11-24,PSV Eindhoven,Champions League,5-1 V,Casa,5,1,N/D,N/D,UEFA.com
-Napoli,2026-11-24,Manchester City,Champions League,2-2 P,Trasferta,2,2,N/D,N/D,UEFA.com
-Napoli,2026-12-04,Lecce,Serie A,0-1 S,Casa,0,1,N/D,N/D,UEFA.com
+Aston Villa,2026-11-24,Galatasaray,Champions League,0-1 S,Trasferta,0,1,N/D,N/D,Sky Sports
+Aston Villa,2026-11-28,Ipswich,Premier League,2-2 P,Trasferta,2,2,N/D,N/D,Sky Sports
+Aston Villa,2026-12-02,Everton,Premier League,2-1 V,Casa,2,1,N/D,N/D,Sky Sports
+Aston Villa,2026-12-05,Crystal Palace,Premier League,3-3 P,Casa,3,3,N/D,N/D,Sky Sports
+Aston Villa,2026-12-08,Paris Saint-Germain,UEFA Champions League,1-1 P,Casa,1,1,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
+Barcellona,2026-11-25,FC Sabah,Champions League,4-1 V,Trasferta,4,1,N/D,N/D,SportingWays/TNT Sports
+Barcellona,2026-11-29,Deportivo La Coruña,La Liga,5-1 V,Trasferta,5,1,N/D,N/D,SportingWays/TNT Sports
+Barcellona,2026-12-02,Atlético Madrid,La Liga,2-1 V,Casa,2,1,N/D,N/D,SportingWays/TNT Sports
+Barcellona,2026-12-05,Celta Vigo,La Liga,4-1 V,Casa,4,1,N/D,N/D,SportingWays/TNT Sports
+Barcellona,2026-12-08,Manchester City,UEFA Champions League,2-1 V,Casa,2,1,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
+Bayern Monaco,2026-11-25,Lilla,Champions League,1-2 S,Trasferta,1,2,N/D,N/D,Rarabet
+Bayern Monaco,2026-11-28,Amburgo,Bundesliga,0-0 P,Trasferta,0,0,N/D,N/D,Rarabet
+Bayern Monaco,2026-12-01,Hertha Berlino,DFB-Pokal,6-1 V,Casa,6,1,N/D,N/D,Rarabet
+Bayern Monaco,2026-12-04,Paderborn,Bundesliga,1-0 V,Casa,1,0,N/D,N/D,Rarabet
+Bayern Monaco,2026-12-08,Slavia Praga,UEFA Champions League,3-5 S,Casa,3,5,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
 Club Brugge,2026-10-21,Lens,Champions League,3-0 V,Casa,3,0,N/D,N/D,UEFA.com
 Club Brugge,2026-11-04,PSV Eindhoven,Champions League,2-1 V,Trasferta,2,1,N/D,N/D,UEFA.com
 Club Brugge,2026-11-25,Liverpool,Champions League,0-3 S,Casa,0,3,N/D,N/D,UEFA.com
-AEK Atene,2026-10-24,Panetolikos,Super League 1,5-0 V,Casa,5,0,N/D,N/D,FBref
-AEK Atene,2026-11-01,Panathinaikos,Super League 1,0-2 S,Trasferta,0,2,N/D,N/D,FBref
-AEK Atene,2026-11-08,Levadiakos,Super League 1,2-1 V,Casa,2,1,N/D,N/D,FBref
-AEK Atene,2026-11-21,Kalamata,Super League 1,1-0 V,Trasferta,1,0,N/D,N/D,FBref
-AEK Atene,2026-11-29,PAOK,Super League 1,3-2 V,Casa,3,2,N/D,N/D,FBref
-Galatasaray,2026-11-24,Aston Villa,Champions League,1-0 V,Casa,1,0,N/D,N/D,UEFA.com
-Galatasaray,2026-12-04,Rizespor,Süper Lig,3-2 V,Casa,3,2,N/D,N/D,UEFA.com
-Villarreal,2026-11-22,Barcellona,La Liga,2-3 S,Trasferta,2,3,N/D,N/D,Rarabet
-Villarreal,2026-11-25,Slavia Praga,Champions League,1-0 V,Trasferta,1,0,N/D,N/D,Rarabet
-Villarreal,2026-11-29,Celta Vigo,La Liga,2-1 V,Trasferta,2,1,N/D,N/D,Rarabet
-Villarreal,2026-12-02,Sestao River,Coppa del Rey,2-1 V,Trasferta,2,1,N/D,N/D,Rarabet
-Villarreal,2026-12-05,Real Sociedad,La Liga,3-1 V,Casa,3,1,N/D,N/D,Rarabet
-FC Sabah,2026-11-20,Sumqayit,Premyer Liqa,5-1 V,Trasferta,5,1,N/D,N/D,Rarabet
+Club Brugge,2026-12-08,Napoli,UEFA Champions League,1-2 S,Trasferta,1,2,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
 FC Sabah,2026-11-25,Barcellona,Champions League,1-4 S,Casa,1,4,N/D,N/D,Rarabet
 FC Sabah,2026-11-28,Araz,Premyer Liqa,2-0 V,Casa,2,0,N/D,N/D,Rarabet
 FC Sabah,2026-12-01,Imisli,Coppa,1-1 P,Casa,1,1,N/D,N/D,Rarabet
 FC Sabah,2026-12-04,Zira,Premyer Liqa,1-0 V,Trasferta,1,0,N/D,N/D,Rarabet
+FC Sabah,2026-12-08,Villarreal,UEFA Champions League,2-4 S,Trasferta,2,4,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
+Feyenoord,2026-11-03,Inter,Champions League,0-3 S,Casa,0,3,N/D,N/D,UEFA.com
+Feyenoord,2026-11-24,Porto,Champions League,0-1 S,Casa,0,1,N/D,N/D,UEFA.com
+Feyenoord,2026-11-29,Ajax,Eredivisie,1-1 P,Casa,1,1,N/D,N/D,UEFA.com
+Feyenoord,2026-12-05,Willem II,Eredivisie,0-1 S,Trasferta,0,1,N/D,N/D,UEFA.com
+Feyenoord,2026-12-08,Viking,UEFA Champions League,2-3 S,Trasferta,2,3,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
+Galatasaray,2026-11-24,Aston Villa,Champions League,1-0 V,Casa,1,0,N/D,N/D,UEFA.com
+Galatasaray,2026-12-04,Rizespor,Süper Lig,3-2 V,Casa,3,2,N/D,N/D,UEFA.com
+Galatasaray,2026-12-08,AEK Atene,UEFA Champions League,3-3 P,Trasferta,3,3,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
+Manchester City,2026-11-24,Napoli,Champions League,2-2 P,Casa,2,2,N/D,N/D,SportingWays/TNT Sports
+Manchester City,2026-11-29,Arsenal,Premier League,2-2 P,Trasferta,2,2,N/D,N/D,SportingWays/TNT Sports
+Manchester City,2026-12-02,Leeds,Premier League,2-0 V,Casa,2,0,N/D,N/D,SportingWays/TNT Sports
+Manchester City,2026-12-05,Brentford,Premier League,1-1 P,Trasferta,1,1,N/D,N/D,SportingWays/TNT Sports
+Manchester City,2026-12-08,Barcellona,UEFA Champions League,1-2 S,Trasferta,1,2,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
+Manchester United,2026-11-25,Sporting CP,Champions League,2-2 P,Trasferta,2,2,N/D,N/D,LiveScore/UEFA.com
+Manchester United,2026-11-28,Brentford,Premier League,0-4 S,Casa,0,4,N/D,N/D,FotMob/Sportradar
+Manchester United,2026-12-02,Newcastle,Premier League,1-2 S,Trasferta,1,2,N/D,N/D,FotMob/Sportradar
+Manchester United,2026-12-05,Coventry,Premier League,3-1 V,Casa,3,1,N/D,N/D,TNT Sports/Sportradar
+Manchester United,2026-12-08,RB Lipsia,UEFA Champions League,1-1 P,Casa,1,1,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
+Napoli,2026-11-24,Manchester City,Champions League,2-2 P,Trasferta,2,2,N/D,N/D,UEFA.com
+Napoli,2026-12-04,Lecce,Serie A,0-1 S,Casa,0,1,N/D,N/D,UEFA.com
+Napoli,2026-12-08,Club Brugge,UEFA Champions League,2-1 V,Casa,2,1,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
+Paris Saint-Germain,2026-11-21,Nizza,Ligue 1,3-2 V,Trasferta,3,2,N/D,N/D,Sky Sports
+Paris Saint-Germain,2026-11-25,Roma,Champions League,2-2 P,Casa,2,2,N/D,N/D,Sky Sports
+Paris Saint-Germain,2026-11-28,Lorient,Ligue 1,2-0 V,Casa,2,0,N/D,N/D,Sky Sports
+Paris Saint-Germain,2026-12-04,Tolosa,Ligue 1,2-0 V,Trasferta,2,0,N/D,N/D,Sky Sports
+Paris Saint-Germain,2026-12-08,Aston Villa,UEFA Champions League,1-1 P,Trasferta,1,1,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
+RB Lipsia,2026-11-04,Manchester City,Champions League,2-3 S,Casa,2,3,N/D,N/D,UEFA.com
+RB Lipsia,2026-11-24,Lens,Champions League,3-1 V,Casa,3,1,N/D,N/D,UEFA.com
+RB Lipsia,2026-12-08,Manchester United,UEFA Champions League,1-1 P,Trasferta,1,1,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
+Real Madrid,2026-11-04,AEK Atene,Champions League,3-2 V,Trasferta,3,2,N/D,N/D,UEFA.com
+Real Madrid,2026-11-24,PSV Eindhoven,Champions League,5-1 V,Casa,5,1,N/D,N/D,UEFA.com
+Roma,2026-11-25,Paris Saint-Germain,Champions League,2-2 P,Trasferta,2,2,N/D,N/D,UEFA.com
+Roma,2026-12-04,Bologna,Serie A,0-1 S,Trasferta,0,1,N/D,N/D,UEFA.com
+Roma,2026-12-08,Sporting CP,UEFA Champions League,0-0 P,Casa,0,0,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
+Slavia Praga,2026-11-25,Villarreal,Champions League,0-1 S,Casa,0,1,N/D,N/D,Rarabet
+Slavia Praga,2026-11-29,Baník Ostrava,Chance Liga,3-2 V,Casa,3,2,N/D,N/D,Rarabet
+Slavia Praga,2026-12-04,Pardubice,Chance Liga,1-0 V,Trasferta,1,0,N/D,N/D,Rarabet
+Slavia Praga,2026-12-08,Bayern Monaco,UEFA Champions League,5-3 V,Trasferta,5,3,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
+Sporting CP,2026-11-25,Manchester United,Champions League,2-2 P,Casa,2,2,N/D,N/D,UEFA.com
+Sporting CP,2026-11-29,Porto,Primeira Liga,0-2 S,Trasferta,0,2,N/D,N/D,UEFA.com
+Sporting CP,2026-12-08,Roma,UEFA Champions League,0-0 P,Trasferta,0,0,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
+Viking,2026-11-21,Tromsø,Eliteserien,2-3 S,Trasferta,2,3,N/D,N/D,Global Sports Archive
+Viking,2026-11-25,Atlético Madrid,Champions League,0-2 S,Trasferta,0,2,N/D,N/D,Global Sports Archive
+Viking,2026-11-29,Vålerenga,Eliteserien,7-2 V,Casa,7,2,N/D,N/D,Global Sports Archive
+Viking,2026-12-04,Molde,Eliteserien,5-3 V,Trasferta,5,3,N/D,N/D,Global Sports Archive
+Viking,2026-12-08,Feyenoord,UEFA Champions League,3-2 V,Casa,3,2,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"
+Villarreal,2026-11-25,Slavia Praga,Champions League,1-0 V,Trasferta,1,0,N/D,N/D,Rarabet
+Villarreal,2026-11-29,Celta Vigo,La Liga,2-1 V,Trasferta,2,1,N/D,N/D,Rarabet
+Villarreal,2026-12-02,Sestao River,Coppa del Rey,2-1 V,Trasferta,2,1,N/D,N/D,Rarabet
+Villarreal,2026-12-05,Real Sociedad,La Liga,3-1 V,Casa,3,1,N/D,N/D,Rarabet
+Villarreal,2026-12-08,FC Sabah,UEFA Champions League,4-2 V,Casa,4,2,N/D,N/D,"Risultato UCL giornata 6, 8 dic 2026 (Khel Now; fonti concordanti)"

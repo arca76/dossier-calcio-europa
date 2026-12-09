@@ -1,13 +1,13 @@
 Fonte,URL,Dati forniti,Data/ora di rilevazione,Periodo di riferimento
-UEFA.com,https://www.uefa.com/,Calendario e classifiche Champions/Europa/Conference League,2026-12-08 mattina,8-10 dicembre 2026
+UEFA.com,https://www.uefa.com/,Calendario e classifiche Champions/Europa/Conference League; risultati giornata 6 UCL 8 dic,2026-12-09 12:00 CET,9-11 dicembre 2026
 Arbworld - Moneyway 1X2,https://arbworld.net/moneyway/football/1x2,Quote e volumi Betfair Exchange 1X2,2026-12-08 07:45 CET e 08:43 CET,8-10 dicembre 2026
 Arbworld - Moneyway Over/Under 2.5,https://arbworld.net/moneyway/football/over-under-2-5,Quote e volumi Betfair Exchange Over/Under 2.5,2026-12-08 07:45 CET e 08:43 CET,8-10 dicembre 2026
 Arbworld - Combined Score / Dropping Odds 1X2,https://arbworld.net/moneyway/football/1x2,Quote di apertura Betfair e controllo coerenza volumi,2026-12-08 08:43 CET,8-9 dicembre 2026
-FBref,https://fbref.com/,"Statistiche nazionali 2026/27, classifiche, match log (dati Opta per xG)",2026-12-08 mattina,Stagione 2026/27
+FBref,https://fbref.com/,"Statistiche nazionali 2026/27, classifiche, match log (dati Opta per xG); classifiche domestiche 11 dic",2026-12-09 12:00 CET,Stagione 2026/27; 9-11 dicembre 2026
 StatMuse,https://www.statmuse.com/,xG nazionali e xG Champions League (modello non dichiarato),2026-12-08 mattina,Stagione 2026/27
 xg.football,https://xg.football/xg-tables,xG nazionali (modello proprio dichiarato sul sito),2026-12-08 mattina,Stagione 2026/27
 Statsbench / xgstats.com,https://www.statsbench.com/ - https://xgstats.com/,xG nazionali (modello non dichiarato nelle pagine consultate),2026-12-08 mattina,Stagione 2026/27
-Sports Mole,https://www.sportsmole.co.uk/,"Team news, infortuni, squalifiche, probabili formazioni",2026-12-07 / 2026-12-08,8-9 dicembre 2026
+Sports Mole,https://www.sportsmole.co.uk/,"Team news, infortuni, squalifiche, probabili formazioni",2026-12-09 12:00 CET,9 dicembre 2026
 PSG.fr,https://www.psg.fr/,Bollettino medico PSG,2026-12-03,8 dicembre 2026
 Sky Sports,https://www.skysports.com/,Forma recente Aston Villa e PSG,2026-12-08 mattina,Novembre-dicembre 2026
 UEFA.com - risultati,https://www.uefa.com/,Risultati Champions League giornata 5,2026-12-08 mattina,Novembre 2026
@@ -17,4 +17,8 @@ FootyStats,https://footystats.org/,"xG/90 giocatori 2025/26 (Kane 1,22; Mbappé 
 football-data.co.uk,https://football-data.co.uk/,SOLO quote bookmaker storiche - NON usate in questo dossier per le quote correnti; i file NON contengono colonne Betfair (verificato in v4),Verifica 2026-12-08,Stagioni storiche
 FotMob / SofaScore / Understat,https://www.fotmob.com/ - https://www.sofascore.com/ - https://understat.com/,NON usati come fonte primaria in questa sessione: le ricerche non hanno restituito pagine leggibili con i totali 2026/27 per queste squadre; Understat non verificato in questa sessione,2026-12-08 mattina,Stagione 2026/27
 Allegri / Nikolić (conferenze stampa),Conferenze stampa 7 dic 2026,Neres nuovo infortunio; De Bruyne atteso titolare; Varga in dubbio,2026-12-07,8 dicembre 2026
-UEFA.com - predicted line-ups MD6,https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/,"Team news, infortuni, squalifiche e probabili formazioni giornata 6 UCL (verifica 12:00)",2026-12-08 12:05 CET,8-9 dicembre 2026
+UEFA.com - predicted line-ups MD6,https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/,"Team news, infortuni, squalifiche e probabili formazioni giornata 6 UCL",2026-12-09 07:48 UTC (pubblicazione); lettura 2026-12-09 12:00 CET,9 dicembre 2026
+OddsPapi - Betfair Exchange internazionale (.com),https://api.oddspapi.io/,"Quote Back/Lay, importi disponibili, volume abbinato per selezione (EUR); mercati 1X2, BTTS, Over/Under 0.5/1.5/2.5/3.5/4.5, gol squadra, handicap asiatico (linea principale)",2026-12-09 12:00 CET,9-11 dicembre 2026
+Khel Now,https://khelnow.com/,Risultati Champions League giornata 6 (8 dic) e classifica league phase dopo l’8 dic,2026-12-09 12:00 CET,8 dicembre 2026
+Betfair Italia (.it) - lettura diretta Exchange,https://www.betfair.it/exchange/plus/it/calcio/champions-league-scommesse-228,Quote Punta/Banca e volume abbinato .it (senza login) per Arsenal-Real Madrid e Liverpool-Porto; controllo divergenza vs .com,2026-12-09 12:10-12:11 CET,9 dicembre 2026
+Siti ufficiali leghe / Sportradar / TheStatsAPI,https://www.bundesliga.com/ - https://www.sportradar.com/,"Calendario e classifiche campionati nazionali per le partite dell’11 dic (Serie A, LaLiga, Bundesliga, Ligue 1, Primeira Liga, Pro League, Süper Lig)",2026-12-09 12:00 CET,11 dicembre 2026

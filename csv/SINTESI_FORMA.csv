@@ -1,12 +1,21 @@
 Squadra,Partite effettive registrate,Sintesi forma
-Roma,2,Ultime 3 gare: N/D con data certa in questa sessione - sintesi base 3V 1P 1S non verificata per intero
-Sporting CP,2,Ultime 3 gare: N/D con data certa - sintesi base V-V-P-N-V parziale
-Feyenoord,4,5ª gara: N/D - sintesi base 0V 1P 4S plausibile
-Slavia Praga,3,Ultime 2 gare: N/D con data certa - sintesi base V-V-P-V-V parziale
-Manchester United,5,"Ultime 5 complete: 1V 1P 3S CONFERMATA (verifica 8 dic 2026, FotMob/Sportradar/TNT Sports). Le gare Roma 3-2 (3 nov) e Aston Villa 4-4 (8 nov) sono la 6a e 7a piu recenti, fuori dalle ultime 5. Coventry corretta: 5 dic in casa, non 6 dic in trasferta."
-RB Lipsia,2,Ultime 3 gare: N/D con data certa - sintesi base 3V 1P 1S non verificata per intero
-Arsenal,5,"Ultime 5 complete: 0V 5P 0S - sequenza di 5 pareggi CONFERMATA (verifica 8 dic 2026, VAVEL/Sportradar). La precedente smentita era ERRATA: Slavia Praga-Arsenal 1-2 del 4 nov è la 6a gara, fuori dalle ultime 5. Man City 2-2 corretta: in casa all'Emirates, non in trasferta."
-Real Madrid,2,Ultime 3 gare: N/D con data certa - sintesi base 3V 1P 1S non verificata per intero
-Napoli,2,Ultime 3 gare: N/D con data certa - sintesi base 1V 3P 1S parziale
-Club Brugge,3,Ultime 2 gare: N/D - sintesi base 1V 1P 3S parziale; in campionato forma diversa (L-W-D-W-W a 13 gare)
-Galatasaray,2,"Ultime 3 gare: N/D con data certa - sintesi base 4V 1P parziale. Nota: AEK 4V 1S vale in campionato, non in tutte le competizioni (con UCL: Como-AEK 1-0 il 24 nov)"
+AEK Atene,5,Ultime 5 gare effettive in FORMA: 3V 1P 1S. Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Arsenal,5,Ultime 5 gare effettive in FORMA: 0V 5P 0S. Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Aston Villa,5,Ultime 5 gare effettive in FORMA: 1V 3P 1S. Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Barcellona,5,Ultime 5 gare effettive in FORMA: 5V 0P 0S. Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Bayern Monaco,5,Ultime 5 gare effettive in FORMA: 2V 1P 2S. Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Club Brugge,4,Ultime 4 gare effettive in FORMA: 2V 0P 2S (finestra parziale: 4 di 5 gare con data certa). Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+FC Sabah,5,Ultime 5 gare effettive in FORMA: 2V 1P 2S. Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Feyenoord,5,Ultime 5 gare effettive in FORMA: 0V 1P 4S. Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Galatasaray,3,Ultime 3 gare effettive in FORMA: 2V 1P 0S (finestra parziale: 3 di 5 gare con data certa). Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Manchester City,5,Ultime 5 gare effettive in FORMA: 1V 3P 1S. Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Manchester United,5,Ultime 5 gare effettive in FORMA: 1V 2P 2S. Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Napoli,3,Ultime 3 gare effettive in FORMA: 1V 1P 1S (finestra parziale: 3 di 5 gare con data certa). Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Paris Saint-Germain,5,Ultime 5 gare effettive in FORMA: 3V 2P 0S. Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+RB Lipsia,3,Ultime 3 gare effettive in FORMA: 1V 1P 1S (finestra parziale: 3 di 5 gare con data certa). Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Real Madrid,2,Ultime 2 gare effettive in FORMA: 2V 0P 0S (finestra parziale: 2 di 5 gare con data certa). Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Roma,3,Ultime 3 gare effettive in FORMA: 0V 2P 1S (finestra parziale: 3 di 5 gare con data certa). Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Slavia Praga,4,Ultime 4 gare effettive in FORMA: 3V 0P 1S (finestra parziale: 4 di 5 gare con data certa). Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Sporting CP,3,Ultime 3 gare effettive in FORMA: 0V 2P 1S (finestra parziale: 3 di 5 gare con data certa). Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Viking,5,Ultime 5 gare effettive in FORMA: 3V 0P 2S. Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.
+Villarreal,5,Ultime 5 gare effettive in FORMA: 5V 0P 0S. Risultati 8 dic 2026: Khel Now / fonti concordanti; altre gare: verifica 8 dic 2026.

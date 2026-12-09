@@ -1,16 +1,16 @@
 Campionato / Competizione,Partite individuate,Partite con calendario completo,Partite con statistiche complete,Partite con xG,Partite con quote Betfair,Percentuale di copertura,Fonti disponibili,Note
-UEFA Champions League,18,18,"10 (solo le 10 partite principali; 2 con entrambe le squadre verificate, 8 parziali o non riverificate)",10 (xG UCL verificato per 6 squadre su 20),10 (1X2) + 4 (altre 1X2),55%,"UEFA.com, Arbworld, FBref, StatMuse, Sports Mole","Pilota - statistiche per le 20 squadre delle 10 partite principali; 6 squadre verificate, 11 complete ma con xG UCL non riverificato, 3 parziali (Viking, Slavia Praga, FC Sabah)"
-UEFA Europa League,18,18,0,0,8 (1X2),22%,"UEFA.com, Arbworld","Pilota - solo calendario e quote 1X2 per 8 partite; statistiche, forma e giocatori N/D"
-UEFA Conference League,18,18,0,0,4 (1X2),11%,"UEFA.com, Arbworld","Pilota - solo calendario e quote 1X2 per 4 partite; statistiche, forma e giocatori N/D"
-"La Liga (Spagna, 1ª divisione)",1,1,0,0,0,0%,"UEFA.com, LaLiga","Pilota - solo calendario (Rayo-Athletic, recupero); statistiche e quote N/D"
-"Serie A (Italia, 1ª divisione)",0,0,0,0,0,N/D,legaseriea.it,Pilota - nessuna partita 8-10 dic 2026; prossima gara 11 dic
-"Premier League (Inghilterra, 1ª divisione)",0,0,0,0,0,N/D,premierleague.com,Pilota - nessuna partita 8-10 dic 2026; prossima gara 12 dic
-"Bundesliga (Germania, 1ª divisione)",0,0,0,0,0,N/D,DFB,Pilota - nessuna partita 8-10 dic 2026; prossima gara 11 dic
-"Ligue 1 (Francia, 1ª divisione)",0,0,0,0,0,N/D,FFF,Pilota - nessuna partita 8-10 dic 2026; prossima gara 11 dic
-"Primeira Liga (Portogallo, 1ª divisione)",0,0,0,0,0,N/D,FPF,Pilota - nessuna partita 8-10 dic 2026; prossima gara 11 dic
-"Eredivisie (Paesi Bassi, 1ª divisione)",0,0,0,0,0,N/D,KNVB,Pilota - nessuna partita 8-10 dic 2026; prossima gara 12 dic
-"Pro League (Belgio, 1ª divisione)",0,0,0,0,0,N/D,RBFA,Pilota - nessuna partita 8-10 dic 2026; prossima gara 11 dic
-"Süper Lig (Turchia, 1ª divisione)",0,0,0,0,0,N/D,TFF,Pilota - nessuna partita 8-10 dic 2026; prossima gara 11 dic
-"Super League (Grecia, 1ª divisione)",0,0,0,0,0,N/D,EPO,Pilota - nessuna partita 8-10 dic 2026; prossima gara 12 dic
-"Premiership (Scozia, 1ª divisione)",0,0,0,0,0,N/D,SFA,Pilota - nessuna partita 8-10 dic 2026; prossima gara 12 dic
-TOTALE PILOTA,55,55,10,10,26 partite con quote 1X2,33%,Vedi foglio FONTI,"55 partite individuate; calendario completo per tutte le 55; statistiche per 10 partite (20 squadre): 2 partite con entrambe le squadre verificate, 8 parziali o non riverificate; quote Betfair 1X2 per 26 partite; Back/Lay sempre N/D (Arbworld non li espone)."
+UEFA Champions League,9,9,1,1,9 (1X2; 9 con mercati completi),56%,"UEFA.com, Khel Now, OddsPapi (.com), FBref, Sports Mole",Pilota - statistiche complete solo per Arsenal-Real Madrid (entrambe verificate); quote complete 1X2/BTTS/O-U/gol squadra/AH per tutte e 9; posizioni/punti dopo l’8 dic 2026.
+UEFA Europa League,18,18,0,0,18 (1X2; 18 con mercati completi),50%,"UEFA.com, OddsPapi (.com)","Pilota - solo calendario e quote; statistiche, forma e giocatori N/D."
+UEFA Conference League,18,18,0,0,18 (1X2; 18 con mercati completi),50%,"UEFA.com, OddsPapi (.com)","Pilota - solo calendario e quote; statistiche, forma e giocatori N/D."
+"La Liga (Spagna, 1ª divisione)",2,2,0,0,1 (1X2; 1 con mercati completi),25%,"LaLiga, OddsPapi (.com)","Rayo-Athletic (9 dic, recupero) senza quote OddsPapi; Elche-Siviglia (11 dic) con mercati completi."
+"Serie A (Italia, 1ª divisione)",1,1,0,0,1 (1X2; 1 con mercati completi),50%,"legaseriea.it, OddsPapi (.com)",Udinese-Frosinone 11 dic.
+"Premier League (Inghilterra, 1ª divisione)",0,0,0,0,0,N/D,premierleague.com,Nessuna partita 9-11 dic 2026; prossima gara 12 dic.
+"Bundesliga (Germania, 1ª divisione)",1,1,0,0,1 (1X2; 1 con mercati completi),50%,"DFB, OddsPapi (.com)",Amburgo-Schalke 11 dic.
+"Ligue 1 (Francia, 1ª divisione)",1,1,0,0,1 (1X2; 1 con mercati completi),50%,"FFF, OddsPapi (.com)",Auxerre-Tolosa 11 dic.
+"Primeira Liga (Portogallo, 1ª divisione)",1,1,0,0,1 (solo 1X2),50%,"FPF, OddsPapi (.com)","Viseu-Arouca 11 dic: solo 1X2, altri mercati N/D."
+"Eredivisie (Paesi Bassi, 1ª divisione)",0,0,0,0,0,N/D,KNVB,Nessuna partita 9-11 dic 2026; prossima gara 12 dic.
+"Pro League (Belgio, 1ª divisione)",1,1,0,0,1 (solo 1X2),50%,"RBFA, OddsPapi (.com)","Genk-OH Leuven 11 dic: solo 1X2, altri mercati N/D."
+"Süper Lig (Turchia, 1ª divisione)",1,1,0,0,1 (solo 1X2),50%,"TFF, OddsPapi (.com)","Çorum-Amedspor 11 dic: solo 1X2, altri mercati N/D."
+"Super League (Grecia, 1ª divisione)",0,0,0,0,0,N/D,EPO,Nessuna partita 9-11 dic 2026; prossima gara 12 dic.
+"Premiership (Scozia, 1ª divisione)",0,0,0,0,0,N/D,SFA,Nessuna partita 9-11 dic 2026; prossima gara 12 dic.
+TOTALE PILOTA,53,53,1,1,52 partite con quote 1X2 (49 con mercati completi),50%,Vedi foglio FONTI,"53 partite individuate (9-11 dic); calendario completo per tutte le 53; statistiche per 1 partita (Arsenal-Real Madrid, entrambe verificate); quote Betfair .com via OddsPapi per 52 partite; Back/Lay/volume solo nella versione completa (Telegram/locale), esclusi dalla versione pubblica."
