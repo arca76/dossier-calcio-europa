@@ -14,65 +14,61 @@ Questo repository contiene, oltre all'xlsx, una copia in testo dei dati, in
 fedele dei fogli dell'xlsx; dove un dato manca è indicato `N/D`, mai una stima
 presentata come reale.
 
-## Stato: pilota — 10 dicembre 2026
+## Stato: pilota — 11 dicembre 2026
 
-- Partite: 83, del 10, 11 e 12 dicembre 2026
-  - UEFA Europa League: 18 (10 dic)
-  - UEFA Conference League: 18 (10 dic)
-  - La Liga: 5, Bundesliga: 6, Ligue 1: 6, Pro League: 5, Serie A: 4,
-    Premier League: 4, Primeira Liga: 4, Süper Lig: 4, Eredivisie: 3,
-    Super League greca: 3, Premiership scozzese: 3
-  - UEFA Champions League: nessuna partita 10-12 dic; la classifica dopo
-    la 6ª giornata (9 dic) è registrata in `QUALITA_DATI` (Real Madrid 1º,
-    18 pt; AEK Atene 4 punti, 33ª — correzione confermata)
-- Copertura complessiva: 56%
-  - Europa League: 75%
-  - Conference League: 53%
-  - Campionati nazionali: 50% ciascuno
-- Statistiche per le 20 squadre delle 10 partite principali di Europa
-  League e Conference League del 10 dicembre: 4 squadre con statistiche
-  complete e verificate, 11 complete ma con xG UCL non riverificato,
-  5 parziali. Nella finestra 10-12 dicembre 10 partite hanno entrambe le
-  squadre in STATISTICHE (9 UEL + 1 UECL). xG/xGA UCL N/D per tutte le 20
-  (nessuna gioca in Champions League).
+- Partite: 87, dell'11, 12 e 13 dicembre 2026 (7 + 40 + 40)
+  - La Liga: 9, Premier League: 9, Bundesliga: 9, Ligue 1: 9, Pro League: 9,
+    Serie A: 8, Primeira Liga: 8, Eredivisie: 8, Süper Lig: 8,
+    Super League greca: 6, Premiership scozzese: 4
+  - Coppe UEFA: nessuna partita 11-13 dic. Europa League giornata 6 e
+    Conference League giornata 5 giocate il 10 dic (Juventus 1ª EL con
+    16 pt; Monaco e St. Truiden 13 pt in UECL); classifiche registrate in
+    `QUALITA_DATI`
+  - Twente-Sparta Rotterdam (Eredivisie, 13 dic) rinviata al 6 febbraio
+    2027 ed esclusa dalla finestra
+- Copertura complessiva: 54%
+  - Campionati con partita focus l'11 dic: 56% ciascuno
+  - Premier League, Eredivisie, Super League greca, Premiership: 50%
+- Statistiche per le 14 squadre delle 7 partite dell'11 dicembre:
+  12 squadre complete e verificate, 1 completa con xG non riverificato
+  (Genk), 1 parziale (Arouca, posizione in classifica N/D per fonti
+  discordanti). 7 partite hanno entrambe le squadre in STATISTICHE.
 
 ## Fogli
 
 - `CAMPIONATI` — campionati coperti, divisione, stagione, stato del progetto
-- `PARTITE` — calendario 10-12 dicembre, stadio, posizioni e punti in coppa
-  (UEL dopo 5 turni, UECL dopo 4 turni) o in campionato (gare dell'11 e
-  12 dic)
+- `PARTITE` — calendario 11-13 dicembre, stadio, posizioni e punti in
+  campionato prima della giornata in programma
 - `STATISTICHE` — statistiche per squadra, con xG dove reperibile, e colonna
-  `Stato verifica statistiche`: completa e verificata (4 squadre), completa
-  ma xG UCL non riverificato (11), parziale (5)
-- `FORMA` — 100 partite effettive, finestra mirata alle ultime 5 per squadra
-  (20 squadre); i risultati di Champions League del 9 dicembre sono inclusi
-  e la gara più vecchia è uscita dalla finestra
-- `SINTESI_FORMA` — 20 sintesi di forma separate dalle partite, con il numero
-  di partite effettive registrate per squadra e la nota di sintesi
-- `GIOCATORI` — 312 record di giocatori: stato, infortuni e sostituti, dove reperibile
-  (180 del 9 dic + 132 nuovi per le 20 squadre focus del 10 dic)
-- `PROBABILI_FORMAZIONI` — 20 probabili formazioni (gare 10 dic), fonte
-  Sports Mole; UEFA.com non ha pubblicato predicted line-ups per UEL/UECL;
-  le formazioni ufficiali sono N/D, attese circa 1 ora prima del calcio
-  d'inizio
-- `QUOTE` — 1183 righe. Nella versione completa (Telegram/locale): quota Back
+  `Stato verifica statistiche`: completa e verificata (12 squadre),
+  completa con xG non riverificato (1), parziale (1)
+- `FORMA` — 70 partite effettive, ultime 5 ufficiali per ciascuna delle
+  14 squadre focus dell'11 dicembre, con xG/xGA dove reperibili (N/D nelle
+  gare di coppa nazionale)
+- `SINTESI_FORMA` — 14 sintesi di forma separate dalle partite
+- `GIOCATORI` — 392 record di giocatori: stato, infortuni e sostituti, dove
+  reperibile (312 fino al 10 dic + 80 nuovi per le 14 squadre focus
+  dell'11 dic, 46 con discrepanza tra fonti registrata)
+- `PROBABILI_FORMAZIONI` — 14 probabili formazioni (gare 11 dic) da fonte
+  nominata (Sports Mole primaria per 10 squadre); le formazioni ufficiali
+  sono N/D, attese circa 1 ora prima del calcio d'inizio
+- `QUOTE` — 1307 righe. Nella versione completa (Telegram/locale): quota Back
   e Lay, importi disponibili, volume abbinato per selezione e spread da
   OddsPapi, Betfair Exchange internazionale (.com), in EUR. Nella versione
   pubblica di questo repository queste colonne sono `N/D` (vedi sotto).
-  Il prezzo corrente Arbworld è `N/D` (nessuna lettura Arbworld il 10 dic),
-  così come Moneyway. Overround 1X2 tra 100,07% e 105,64% (3 partite sopra
-  105%, mercati sottili, prezzi rilevati). Solo 1X2 per 18 partite del
-  12 dic. Handicap asiatico: solo la linea principale. Gol squadra: solo
-  per Elche-Siviglia e Villarreal-Rayo. Il volume abbinato OddsPapi è per
+  Il prezzo corrente Arbworld è `N/D` (nessuna lettura Arbworld l'11 dic),
+  così come Moneyway. Overround 1X2 tra 100,18% e 104,72%, nessuna partita
+  sopra 105%. Solo 1X2 per 20 partite; mercati completi per 67.
+  Handicap asiatico: solo la linea principale. Gol squadra: solo per
+  9 partite (LaLiga 5, Premier League 4). Il volume abbinato OddsPapi è per
   singola selezione: non va sommato sulle 3 selezioni 1X2
-- `STORICO_QUOTE` — 218 righe. 89 storiche (38 gare 8 dic con rilevazioni
-  Arbworld; 51 gare 9 dic con rilevazione 1 Arbworld 8 dic e rilevazione 2
-  OddsPapi 9 dic 12:00) e 129 nuove: rilevazione 1 = OddsPapi 9 dic 12:00,
-  rilevazione 2 = OddsPapi 10 dic 12:00 (entrambe miglior Back, volume per
-  selezione in EUR). Le partite del 12 dic non sono in `STORICO_QUOTE`
-  (nessuna seconda rilevazione). Nella versione pubblica le rilevazioni
-  OddsPapi sono `N/D`; le 38 righe Arbworld restano
+- `STORICO_QUOTE` — 359 righe, solo 1X2 delle partite rilevate in due
+  giorni consecutivi, non tutte le quote. 141 nuove righe (partite 11-12
+  dic): rilevazione 1 = OddsPapi 10 dic 12:00, rilevazione 2 = OddsPapi
+  11 dic 12:00 (miglior Back, volume per selezione in EUR). Le partite del
+  13 dic non sono in `STORICO_QUOTE` (nessuna seconda rilevazione). Nella
+  versione pubblica le rilevazioni OddsPapi sono `N/D`; le 38 righe
+  Arbworld restano
 - `FONTI` — fonti usate e periodo di riferimento
 - `QUALITA_DATI` — dati mancanti, problemi e correzioni
 - `COPERTURA` — copertura per competizione
@@ -83,12 +79,11 @@ Le quote Back/Lay, gli importi disponibili e il volume abbinato di questo
 dossier vengono da OddsPapi e sono Betfair Exchange internazionale (.com),
 NON Betfair Italia (.it) e NON eseguibili su .it. Gli importi sono in EUR.
 La commissione Betfair .it di Arca (5% sulla vincita) non è nel dato API.
-Un controllo diretto su betfair.it il 10 dic 2026 (ore 12:07 CET, senza
-login) per Milan-Sunderland, Hapoel Be'er Sheva-Juventus e Benfica-OFI
-Creta mostra prezzi vicini a .com ma non identici (es. Sunderland 2: Back
-.it 4,40 = .com 4,40; X .it 3,75 vs .com 3,65; Juventus 2: Back .it 1,29
-= .com 1,29) e liquidità .it molto inferiore (volumi totali €13.787,
-€12.624 e €1.265 contro decine di migliaia di euro per selezione su .com).
+Un controllo diretto su betfair.it l'11 dic 2026 (ore 12:03-12:04 CET,
+senza login) per Udinese-Frosinone, Elche-Siviglia e Manchester
+City-Chelsea mostra prezzi quasi identici a .com in questa rilevazione
+(es. Udinese-Frosinone Back .it 3,15/3,85/2,34 = .com) ma liquidità .it
+molto inferiore (volumi totali mercato €28.277, €10.679 e €807).
 Dettagli nel foglio `QUALITA_DATI`.
 
 Arbworld non espone quote Back e Lay separate, né importi disponibili, né
