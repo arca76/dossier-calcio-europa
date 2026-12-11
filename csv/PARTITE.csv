@@ -1,40 +1,4 @@
 Data,Ora (CET),Casa,Ospite,Competizione,Divisione,Paese casa,Stadio,Pos. casa (coppa),Punti casa (coppa),Pos. ospite (coppa),Punti ospite (coppa),Note
-2026-12-10,16:30,Kairat Almaty,Universitatea Craiova,UEFA Conference League,League phase - giornata 5,Kazakistan,"Central Stadium, Almaty",23,5,15,7,
-2026-12-10,18:45,FC Copenhagen,Lugano,UEFA Conference League,League phase - giornata 5,Danimarca,"Parken, Copenaghen",12,7,6,9,
-2026-12-10,18:45,Getafe,Inter Club d'Escaldes,UEFA Conference League,League phase - giornata 5,Spagna,"Coliseum Alfonso Pérez, Getafe",34,1,28,3,
-2026-12-10,18:45,Iberia 1999,Crvena Zvezda,UEFA Conference League,League phase - giornata 5,Georgia,"Mikheil Meskhi Stadium, Tbilisi",24,4,19,5,
-2026-12-10,18:45,KuPS,CSKA Sofia,UEFA Conference League,League phase - giornata 5,Finlandia,"Vare Areena / Kuopio Football Stadium, Kuopio",36,1,32,1,
-2026-12-10,18:45,Lincoln Red Imps,Midtjylland,UEFA Conference League,League phase - giornata 5,Gibilterra,"Victoria Stadium, Gibilterra",29,3,25,4,Stadio: fonte prevalente; una fonte indica Europa Point Stadium
-2026-12-10,18:45,Riga FC,Atalanta,UEFA Conference League,League phase - giornata 5,Lettonia,"Skonto Stadium, Riga",27,3,14,7,
-2026-12-10,18:45,SC Freiburg,Panathinaikos,UEFA Conference League,League phase - giornata 5,Germania,"Europa-Park-Stadion, Friburgo",9,9,5,9,
-2026-12-10,18:45,SK Brann,SC Braga,UEFA Conference League,League phase - giornata 5,Norvegia,"Brann Stadion, Bergen",13,7,10,7,
-2026-12-10,18:45,Trabzonspor,Jablonec,UEFA Conference League,League phase - giornata 5,Turchia,"Papara Park, Trabzon",8,9,18,5,
-2026-12-10,18:45,AZ Alkmaar,Sturm Graz,UEFA Europa League,League phase - giornata 6,Paesi Bassi,"AFAS Stadion, Alkmaar",10,9,31,4,
-2026-12-10,18:45,Anderlecht,Hoffenheim,UEFA Europa League,League phase - giornata 6,Belgio,"Lotto Park, Bruxelles",11,9,15,7,
-2026-12-10,18:45,Ararat-Armenia,NEC Nijmegen,UEFA Europa League,League phase - giornata 6,Armenia,"Vazgen Sargsyan Republican Stadium, Erevan",36,0,8,10,
-2026-12-10,18:45,Celje,Olympiacos,UEFA Europa League,League phase - giornata 6,Slovenia,"Stadion Z'dežele, Celje",28,5,9,10,Orario 18:45 confermato da UEFA/Sportradar; una fonte indicava 21:00
-2026-12-10,18:45,Hapoel Be'er Sheva,Juventus,UEFA Europa League,League phase - giornata 6,Romania (campo neutro),"Superbet Arena-Giulești, Bucarest",35,1,2,13,Campo neutro a Bucarest
-2026-12-10,18:45,Jagiellonia Białystok,Crystal Palace,UEFA Europa League,League phase - giornata 6,Polonia,"Stadion Miejski, Białystok",30,4,12,8,
-2026-12-10,18:45,Olympique Marsiglia,Celta Vigo,UEFA Europa League,League phase - giornata 6,Francia,"Orange Vélodrome, Marsiglia",24,6,32,3,
-2026-12-10,18:45,Omonia Nicosia,Celtic,UEFA Europa League,League phase - giornata 6,Cipro,"Neo GSP Stadium, Nicosia",26,6,25,6,
-2026-12-10,18:45,Rennes,Dinamo Zagabria,UEFA Europa League,League phase - giornata 6,Francia,"Roazhon Park, Rennes",22,6,17,7,
-2026-12-10,21:00,AGF Aarhus,Twente,UEFA Conference League,League phase - giornata 5,Danimarca,"Vejlby Stadion, Aarhus",17,5,7,9,"Stadio: fonte prevalente; una fonte indica Cepheus Park, Randers"
-2026-12-10,21:00,Brighton,Monaco,UEFA Conference League,League phase - giornata 5,Inghilterra,"American Express Stadium, Brighton",2,10,1,12,
-2026-12-10,21:00,Egnatia,Kauno Žalgiris,UEFA Conference League,League phase - giornata 5,Albania,"Demrozi Stadium, Rrogozhinë",21,5,31,3,"Stadio: fonte prevalente; una fonte indica Air Albania Stadium, Tirana"
-2026-12-10,21:00,FC Thun,Gent,UEFA Conference League,League phase - giornata 5,Svizzera,"Stockhorn Arena, Thun",30,3,22,5,
-2026-12-10,21:00,Hajduk Split,Nordsjælland,UEFA Conference League,League phase - giornata 5,Croazia,"Stadion Poljud, Spalato",16,6,20,5,
-2026-12-10,21:00,Heart of Midlothian,Borac Banja Luka,UEFA Conference League,League phase - giornata 5,Scozia,"Tynecastle Park, Edimburgo",33,1,26,3,
-2026-12-10,21:00,Mjällby AIF,Pafos,UEFA Conference League,League phase - giornata 5,Svezia,"Olympia, Helsingborg",11,7,35,1,"Stadio: fonte prevalente; una fonte indica Strandvallen, Hällevik (stadio abituale Mjällby)"
-2026-12-10,21:00,St. Truiden,Ajax,UEFA Conference League,League phase - giornata 5,Belgio,"Daio Wasabi Stayen Stadium, Sint-Truiden",3,10,4,9,
-2026-12-10,21:00,Bayer Leverkusen,Beşiktaş,UEFA Europa League,League phase - giornata 6,Germania,"BayArena, Leverkusen",4,12,7,10,
-2026-12-10,21:00,Benfica,OFI Creta,UEFA Europa League,League phase - giornata 6,Portogallo,"Estádio da Luz, Lisbona",5,12,21,6,
-2026-12-10,21:00,Bournemouth,Viktoria Plzeň,UEFA Europa League,League phase - giornata 6,Inghilterra,"Vitality Stadium, Bournemouth",1,15,19,6,
-2026-12-10,21:00,Lech Poznań,Ferencváros,UEFA Europa League,League phase - giornata 6,Polonia,"Enea Stadion, Poznań",34,2,3,13,
-2026-12-10,21:00,Levski Sofia,Lillestrøm,UEFA Europa League,League phase - giornata 6,Bulgaria,"Vasil Levski National Stadium, Sofia",16,7,33,2,Stadio: fonte prevalente; una fonte indica Georgi Asparuhov
-2026-12-10,21:00,Milan,Sunderland,UEFA Europa League,League phase - giornata 6,Italia,"Stadio Giuseppe Meazza (San Siro), Milano",20,6,13,8,
-2026-12-10,21:00,Lione,Union Saint-Gilloise,UEFA Europa League,League phase - giornata 6,Francia,"Parc Olympique Lyonnais, Lione",14,8,6,11,
-2026-12-10,21:00,RB Salzburg,Sparta Praga,UEFA Europa League,League phase - giornata 6,Austria,"Red Bull Arena, Salisburgo",18,7,29,4,
-2026-12-10,21:00,Real Sociedad,Torreense,UEFA Europa League,League phase - giornata 6,Spagna,"Reale Arena, San Sebastián",27,5,23,6,
 2026-12-11,18:00,Çorum FK,Amedspor,Süper Lig,1ª divisione - giornata 15,Turchia,"Çorum Şehir Stadyumu, Çorum",11,16,4,27,Posizioni dopo 14 giornate.
 2026-12-11,20:30,Amburgo,Schalke 04,Bundesliga,1ª divisione - giornata 13,Germania,"Volksparkstadion, Amburgo",11,16,16,7,Posizioni dopo 12 giornate.
 2026-12-11,20:45,Auxerre,Tolosa,Ligue 1,1ª divisione - giornata 14,Francia,"Stade de l'Abbé-Deschamps, Auxerre",15,12,12,17,Posizioni dopo 13 giornate.
@@ -82,3 +46,43 @@ Data,Ora (CET),Casa,Ospite,Competizione,Divisione,Paese casa,Stadio,Pos. casa (c
 2026-12-12,21:00,PEC Zwolle,Excelsior,Eredivisie,1ª divisione - giornata 16,Paesi Bassi,"MAC³PARK Stadion, Zwolle",12,17,13,17,"Posizioni dopo 15 giornate (Excelsior 14 gare, rinvio ADO-Excelsior del 6 dic). Discrepanza: a pari punti (17) alcune fonti invertono le due squadre; adottato ordinamento FBref per differenza reti."
 2026-12-12,21:00,Real Betis,Racing Santander,La Liga,1ª divisione - giornata 16,Spagna,"Estadio La Cartuja, Siviglia",4,30,10,20,Posizioni dopo 15 giornate.
 2026-12-12,21:30,Gil Vicente,Sporting CP,Primeira Liga,1ª divisione - giornata 14,Portogallo,"Estádio Cidade de Barcelos, Barcelos",5,21,3,27,"Posizioni dopo 13 giornate. Discrepanza: Gil Vicente, Braga e Arouca a 21 punti; adottato ordinamento FBref (Gil Vicente 5º). L'Arouca gioca l'11 dic e la posizione può cambiare."
+2026-12-13,11:30,Kocaelispor,Gençlerbirliği,Süper Lig,1ª divisione - giornata 15,Turchia,"Turka Araç Muayene Kocaeli Stadyumu, İzmit",8,24,12,15,Posizioni dopo 14 giornate. Stadio indicato anche col precedente nome Yıldız Entegre Kocaeli Stadyumu.
+2026-12-13,12:15,PSV Eindhoven,Telstar,Eredivisie,1ª divisione - giornata 16,Paesi Bassi,"Philips Stadion, Eindhoven",1,35,16,11,Posizioni dopo 15 giornate.
+2026-12-13,12:30,Lazio,Roma,Serie A,1ª divisione - giornata 15,Italia,"Stadio Olimpico, Roma",1,36,2,33,Posizioni dopo 14 giornate.
+2026-12-13,13:30,Anderlecht,Charleroi,Pro League,1ª divisione - giornata 14,Belgio,"Lotto Park, Bruxelles",5,25,3,29,"Posizioni dopo 13 giornate. Anderlecht: 26 pt sul campo, -1 di penalizzazione = 25 ufficiali; FBref mostra ancora 26."
+2026-12-13,14:00,Atletico Madrid,Valencia,La Liga,1ª divisione - giornata 16,Spagna,"Riyadh Air Metropolitano, Madrid",3,34,15,16,"Posizioni prima della 16ª giornata (Atletico 16 gare, anticipo 23ª già giocato; Valencia 15)."
+2026-12-13,14:00,Göztepe,Konyaspor,Süper Lig,1ª divisione - giornata 15,Turchia,"Isonem Park Gürsel Aksel Stadyumu, İzmir",10,19,14,14,Posizioni dopo 14 giornate.
+2026-12-13,14:00,Çaykur Rizespor,İstanbul Başakşehir,Süper Lig,1ª divisione - giornata 15,Turchia,"Çaykur Didi Stadyumu, Rize",9,20,6,24,"Posizioni dopo 14 giornate. Discrepanza: Başakşehir e Fenerbahçe entrambe 24 pt, 5ª/6ª invertite tra maggioranza fonti (Fenerbahçe 5ª per DR) e FBref/GSA."
+2026-12-13,14:30,Groningen,Feyenoord,Eredivisie,1ª divisione - giornata 16,Paesi Bassi,"Euroborg / Hitachi Capital Mobility Stadion, Groningen",11,17,6,26,Posizioni dopo 15 giornate. Discrepanza ordinamento gruppo a 17 pt: FotMob Groningen 11ª/NEC 12ª; FBref Groningen 10ª/NEC 11ª.
+2026-12-13,14:30,Willem II,ADO Den Haag,Eredivisie,1ª divisione - giornata 16,Paesi Bassi,"Koning Willem II Stadion, Tilburg",18,7,17,9,"Posizioni dopo 15 giornate (ADO 14 gare, rinvio ADO-Excelsior del 6 dic)."
+2026-12-13,15:00,Lorient,Lille,Ligue 1,1ª divisione - giornata 14,Francia,"Stade du Moustoir, Lorient",10,19,6,22,Posizioni dopo 13 giornate.
+2026-12-13,15:00,Arsenal,Bournemouth,Premier League,1ª divisione - giornata 15,Inghilterra,"Emirates Stadium, Londra",1,31,8,22,Posizioni dopo 14 giornate.
+2026-12-13,15:00,Brighton,Everton,Premier League,1ª divisione - giornata 15,Inghilterra,"American Express Stadium, Brighton",4,24,13,18,Posizioni dopo 14 giornate.
+2026-12-13,15:00,Sunderland,Nottingham Forest,Premier League,1ª divisione - giornata 15,Inghilterra,"Stadium of Light, Sunderland",18,12,15,14,Posizioni dopo 14 giornate.
+2026-12-13,15:00,Inter,Torino,Serie A,1ª divisione - giornata 15,Italia,"Stadio Giuseppe Meazza (San Siro), Milano",3,33,13,15,Posizioni dopo 14 giornate.
+2026-12-13,15:30,Mainz,Friburgo,Bundesliga,1ª divisione - giornata 13,Germania,"MEWA ARENA, Magonza",9,16,4,24,Posizioni dopo 12 giornate.
+2026-12-13,16:00,Heart of Midlothian,Motherwell,Premiership Scozia,1ª divisione - giornata 18,Scozia,"Tynecastle Park, Edimburgo",3,32,8,17,Posizioni dopo 17 giornate (Hearts 16 gare).
+2026-12-13,16:00,Club Brugge,Westerlo,Pro League,1ª divisione - giornata 14,Belgio,"Jan Breydelstadion, Bruges",2,31,11,14,Posizioni dopo 13 giornate.
+2026-12-13,16:00,Atromitos,Olympiacos,Super League Grecia,1ª divisione - giornata 14,Grecia,"Peristeri Stadium, Peristeri (Atene)",12,7,2,29,"Posizioni prima della 14ª giornata (entrambe 12 gare, 13ª nominale incompleta per arretrati)."
+2026-12-13,16:15,Deportivo La Coruña,Athletic Bilbao,La Liga,1ª divisione - giornata 16,Spagna,"Estadio ABANCA-Riazor, A Coruña",12,18,6,23,Posizioni prima della 16ª giornata (15 gare; Athletic 6° dopo il recupero Rayo-Athletic 0-5 del 9 dic).
+2026-12-13,16:30,Casa Pia,Nacional Madeira,Primeira Liga,1ª divisione - giornata 14,Portogallo,"Estádio Municipal de Rio Maior, Rio Maior",15,10,13,13,"Posizioni dopo 13 giornate. Casa Pia gioca a Rio Maior, non a Lisbona."
+2026-12-13,16:30,Moreirense,Famalicão,Primeira Liga,1ª divisione - giornata 14,Portogallo,"Parque de Jogos Comendador Joaquim de Almeida Freitas, Moreira de Cónegos",11,14,10,16,Posizioni dopo 13 giornate. Discrepanza: Moreirense ed Estrela entrambe 14 pt; aggregatori per DR invertono 11ª/12ª.
+2026-12-13,16:45,AZ Alkmaar,NEC Nijmegen,Eredivisie,1ª divisione - giornata 16,Paesi Bassi,"AFAS Stadion, Alkmaar",5,27,12,17,Posizioni dopo 15 giornate. Discrepanza ordinamento gruppo a 17 pt (vedi Groningen-Feyenoord).
+2026-12-13,17:00,Fenerbahçe,Trabzonspor,Süper Lig,1ª divisione - giornata 15,Turchia,"Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu, Istanbul",5,24,2,34,Posizioni dopo 14 giornate. Discrepanza 5ª/6ª a pari punti con Başakşehir (vedi Rizespor-Başakşehir).
+2026-12-13,17:15,Rennes,Monaco,Ligue 1,1ª divisione - giornata 14,Francia,"Roazhon Park, Rennes",9,20,5,23,Posizioni dopo 13 giornate.
+2026-12-13,17:30,Hoffenheim,Bayern Monaco,Bundesliga,1ª divisione - giornata 13,Germania,"SNP Arena, Sinsheim",15,13,2,26,Posizioni dopo 12 giornate. Stadio indicato anche col vecchio nome PreZero Arena.
+2026-12-13,17:30,Coventry,Aston Villa,Premier League,1ª divisione - giornata 15,Inghilterra,"Coventry Building Society Arena, Coventry",14,15,11,19,Posizioni dopo 14 giornate.
+2026-12-13,18:00,Parma,Fiorentina,Serie A,1ª divisione - giornata 15,Italia,"Stadio Ennio Tardini, Parma",20,8,16,12,Posizioni dopo 14 giornate.
+2026-12-13,18:00,AEK Atene,Volos,Super League Grecia,1ª divisione - giornata 14,Grecia,"Allwyn Arena (Agia Sophia), Nea Filadelfeia, Atene",3,26,14,1,"Posizioni prima della 14ª giornata (AEK 11 gare; Volos 13 gare, 4 pt sul campo -3 penalizzazione = 1 ufficiale; FBref/GSA mostrano 4)."
+2026-12-13,18:30,Real Sociedad,Getafe,La Liga,1ª divisione - giornata 16,Spagna,"Reale Arena (Anoeta), Donostia-San Sebastián",7,22,17,13,"Posizioni prima della 16ª giornata (Real Sociedad 16 gare, anticipo 23ª; Getafe 15)."
+2026-12-13,18:30,KV Mechelen,Union Saint-Gilloise,Pro League,1ª divisione - giornata 14,Belgio,"AFAS Stadion - Achter de Kazerne, Mechelen",16,12,1,35,Posizioni dopo 13 giornate.
+2026-12-13,18:30,PAOK,Panathinaikos,Super League Grecia,1ª divisione - giornata 14,Grecia,"Toumba Stadium, Salonicco",4,25,1,36,Posizioni prima della 14ª giornata (13 gare).
+2026-12-13,19:00,Vitória Guimarães,Alverca,Primeira Liga,1ª divisione - giornata 14,Portogallo,"Estádio D. Afonso Henriques, Guimarães",14,11,9,18,Posizioni dopo 13 giornate.
+2026-12-13,19:15,Gent,St. Truiden,Pro League,1ª divisione - giornata 14,Belgio,"Planet Group Arena, Gent",4,28,13,13,Posizioni dopo 13 giornate. Stadio indicato anche col precedente nome Ghelamco Arena.
+2026-12-13,19:30,Werder Brema,Bayer Leverkusen,Bundesliga,1ª divisione - giornata 13,Germania,"Weserstadion, Brema",6,19,3,25,Posizioni dopo 12 giornate.
+2026-12-13,20:00,Ajax,Cambuur,Eredivisie,1ª divisione - giornata 16,Paesi Bassi,"Johan Cruijff ArenA, Amsterdam",2,32,9,19,Posizioni dopo 15 giornate.
+2026-12-13,20:00,Crystal Palace,Manchester United,Premier League,1ª divisione - giornata 15,Inghilterra,"Selhurst Park, Londra",20,8,19,11,Posizioni dopo 14 giornate.
+2026-12-13,20:45,Lione,Marsiglia,Ligue 1,1ª divisione - giornata 14,Francia,"Groupama Stadium (Parc Olympique Lyonnais), Décines-Charpieu",4,23,2,24,Posizioni dopo 13 giornate. Discrepanza: Global Sports Archive inverte Marsiglia/Paris FC 2ª/3ª a pari punti (24).
+2026-12-13,20:45,Napoli,Milan,Serie A,1ª divisione - giornata 15,Italia,"Stadio Diego Armando Maradona, Napoli",9,19,4,33,Posizioni dopo 14 giornate.
+2026-12-13,21:00,Real Madrid,Osasuna,La Liga,1ª divisione - giornata 16,Spagna,"Estadio Santiago Bernabéu, Madrid",2,37,11,19,"Posizioni prima della 16ª giornata (Real Madrid 16 gare, anticipo 23ª; Osasuna 15)."
+2026-12-13,21:30,Porto,Estrela Amadora,Primeira Liga,1ª divisione - giornata 14,Portogallo,"Estádio do Dragão, Porto",1,37,12,14,Posizioni dopo 13 giornate. Discrepanza ordinamento Estrela/Moreirense a 14 pt (vedi Moreirense-Famalicão).

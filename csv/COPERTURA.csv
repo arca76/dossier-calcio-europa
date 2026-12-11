@@ -1,16 +1,16 @@
 Campionato / Competizione,Partite individuate,Partite con calendario completo,Partite con statistiche complete,Partite con xG,Partite con quote Betfair,Percentuale di copertura,Fonti disponibili,Note
-UEFA Champions League,0,0,0,0,0,N/D,"UEFA.com, standingstoday.com","Nessuna partita 10-12 dic 2026. Classifica dopo giornata 6 completa registrata in QUALITA_DATI (Real Madrid 1º, 18 pt; AEK 4 pt, 33ª)."
-UEFA Europa League,18,18,9,9,18 (1X2; 18 con mercati completi),75%,"UEFA.com, OddsPapi (.com), FBref, Sports Mole",Pilota - statistiche complete per 9 partite focus (18 squadre); forma e giocatori per le 20 squadre focus; le altre 9 partite solo calendario e quote.
-UEFA Conference League,18,18,1,1,18 (1X2; 18 con mercati completi),53%,"UEFA.com, OddsPapi (.com), FBref, Sports Mole",Pilota - statistiche complete per Riga-Atalanta; le altre 17 partite solo calendario e quote.
-"La Liga (Spagna, 1ª divisione)",5,5,0,0,5 (1X2; 5 con mercati completi),50%,"LaLiga, OddsPapi (.com)",Elche-Siviglia (11 dic) e 4 gare del 12 dic; gol squadra solo per Elche-Siviglia e Villarreal-Rayo.
-"Serie A (Italia, 1ª divisione)",4,4,0,0,4 (1X2; 4 con mercati completi),50%,"legaseriea.it, OddsPapi (.com)",Udinese-Frosinone 11 dic; 3 gare del 12 dic.
-"Premier League (Inghilterra, 1ª divisione)",4,4,0,0,4 (1X2; 4 con mercati completi),50%,"premierleague.com, OddsPapi (.com)",4 gare del 12 dic.
-"Bundesliga (Germania, 1ª divisione)",6,6,0,0,6 (1X2; 6 con mercati completi),50%,"DFB, OddsPapi (.com)",Amburgo-Schalke 11 dic; 5 gare del 12 dic.
-"Ligue 1 (Francia, 1ª divisione)",6,6,0,0,6 (1X2; 6 con mercati completi),50%,"FFF, OddsPapi (.com)",Auxerre-Tolosa 11 dic; 5 gare del 12 dic.
-"Primeira Liga (Portogallo, 1ª divisione)",4,4,0,0,4 (solo 1X2),50%,"FPF, OddsPapi (.com)","Viseu-Arouca 11 dic e 3 gare del 12 dic: solo 1X2, altri mercati N/D."
-"Eredivisie (Paesi Bassi, 1ª divisione)",3,3,0,0,3 (solo 1X2),50%,"KNVB, OddsPapi (.com)","3 gare del 12 dic: solo 1X2, altri mercati N/D."
-"Pro League (Belgio, 1ª divisione)",5,5,0,0,5 (solo 1X2),50%,"RBFA, OddsPapi (.com)","Genk-OH Leuven 11 dic e 4 gare del 12 dic: solo 1X2, altri mercati N/D."
-"Süper Lig (Turchia, 1ª divisione)",4,4,0,0,4 (solo 1X2),50%,"TFF, OddsPapi (.com)","Çorum-Amedspor 11 dic e 3 gare del 12 dic: solo 1X2, altri mercati N/D."
-"Super League (Grecia, 1ª divisione)",3,3,0,0,3 (solo 1X2),50%,"EPO, OddsPapi (.com)","3 gare del 12 dic: solo 1X2, altri mercati N/D."
-"Premiership (Scozia, 1ª divisione)",3,3,0,0,3 (solo 1X2),50%,"SFA, OddsPapi (.com)","3 gare del 12 dic: solo 1X2, altri mercati N/D."
-TOTALE PILOTA,83,83,10,10,83 partite con quote 1X2 (65 con mercati completi),56%,Vedi foglio FONTI,"83 partite individuate (10-12 dic); calendario completo per tutte le 83; statistiche per 10 partite (le focus del 10 dic, entrambe le squadre verificate); quote Betfair .com via OddsPapi per 83 partite; Back/Lay/volume solo nella versione completa (Telegram/locale), esclusi dalla versione pubblica."
+UEFA Champions League,0,0,0,0,0,N/D,"UEFA.com, standingstoday.com","Nessuna partita 11-13 dic 2026. Classifica dopo giornata 6 in QUALITA_DATI (Real Madrid 1º, 18 pt)."
+UEFA Europa League,0,0,0,0,0,N/D,"UEFA.com, Sportpress, LiveScore","Nessuna partita 11-13 dic 2026. Giornata 6 giocata il 10 dic: Juventus 1ª, 16 pt (classifica completa in hidden_files/2026-12-11/risultati_10dic.md)."
+UEFA Conference League,0,0,0,0,0,N/D,"UEFA.com, Sportpress, LiveScore",Nessuna partita 11-13 dic 2026. Giornata 5 giocata il 10 dic: Monaco e St. Truiden 13 pt.
+"La Liga (Spagna, 1ª divisione)",9,9,1,1,9 (1X2; 9 con mercati completi),56%,"LaLiga, OddsPapi (.com)","Elche-Siviglia 11 dic (focus statistiche), 4 gare 12 dic, 4 gare 13 dic. Gol squadra per 5 partite."
+"Serie A (Italia, 1ª divisione)",8,8,1,1,8 (1X2; 8 con mercati completi),56%,"legaseriea.it, OddsPapi (.com)","Udinese-Frosinone 11 dic (focus), 3 gare 12 dic, 4 gare 13 dic."
+"Premier League (Inghilterra, 1ª divisione)",9,9,0,0,9 (1X2; 9 con mercati completi),50%,"premierleague.com, OddsPapi (.com)","4 gare 12 dic, 5 gare 13 dic. Gol squadra per 4 partite."
+"Bundesliga (Germania, 1ª divisione)",9,9,1,1,9 (1X2; 9 con mercati completi),56%,"DFB, OddsPapi (.com)","Amburgo-Schalke 11 dic (focus), 5 gare 12 dic, 3 gare 13 dic."
+"Ligue 1 (Francia, 1ª divisione)",9,9,1,1,9 (1X2; 9 con mercati completi),56%,"FFF, OddsPapi (.com)","Auxerre-Tolosa 11 dic (focus), 5 gare 12 dic, 3 gare 13 dic."
+"Primeira Liga (Portogallo, 1ª divisione)",8,8,1,1,8 (1X2; 4 con mercati completi),56%,"FPF, OddsPapi (.com)","Viseu-Arouca 11 dic (focus), 3 gare 12 dic, 4 gare 13 dic; 4 partite solo 1X2."
+"Eredivisie (Paesi Bassi, 1ª divisione)",8,8,0,0,8 (1X2; 3 con mercati completi),50%,"KNVB, OddsPapi (.com)","3 gare 12 dic, 5 gare 13 dic; Twente-Sparta rinviata al 6 feb 2027, esclusa. 5 partite solo 1X2."
+"Pro League (Belgio, 1ª divisione)",9,9,1,1,9 (1X2; 5 con mercati completi),56%,"RBFA, OddsPapi (.com)","Genk-OH Leuven 11 dic (focus), 4 gare 12 dic, 4 gare 13 dic; 4 partite solo 1X2."
+"Süper Lig (Turchia, 1ª divisione)",8,8,1,1,8 (1X2; 5 con mercati completi),56%,"TFF, OddsPapi (.com)","Çorum-Amedspor 11 dic (focus), 3 gare 12 dic, 4 gare 13 dic; 3 partite solo 1X2."
+"Super League (Grecia, 1ª divisione)",6,6,0,0,6 (1X2; 3 con mercati completi),50%,"EPO, OddsPapi (.com)","3 gare 12 dic, 3 gare 13 dic; 3 partite solo 1X2."
+"Premiership (Scozia, 1ª divisione)",4,4,0,0,4 (1X2; 3 con mercati completi),50%,"SFA, OddsPapi (.com)","3 gare 12 dic, 1 gara 13 dic; 1 partita solo 1X2."
+TOTALE PILOTA,87,87,7,7,87 partite con quote 1X2 (67 con mercati completi),54%,Vedi foglio FONTI,"87 partite individuate (11-13 dic); calendario completo per tutte le 87; statistiche e xG per 7 partite (le focus dell'11 dic, 14 squadre); quote Betfair .com via OddsPapi per 87 partite; Back/Lay/volume solo nella versione completa (Telegram/locale), esclusi dalla versione pubblica. STORICO_QUOTE copre solo 1X2 delle partite rilevate in due giorni consecutivi, non tutte le quote."
