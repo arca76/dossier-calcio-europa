@@ -1,15 +1,15 @@
 Paese,Federazione,Nome campionato,Divisione,Stagione,Copertura statistica,Disponibilità quote,Livello di completezza,Stato progetto
-Italia,FIGC,Serie A,1ª divisione,2026/27,Alta,Betfair,"Pilota - 2 partite 18 dic (Frosinone-Lazio, Lecce-Inter)",Pilota
-Inghilterra,FA,Premier League,1ª divisione,2026/27,Alta,Betfair,Pilota - partite 16-18 dic: nessuna (riprende 19 dic),Pilota
-Spagna,RFEF,La Liga,1ª divisione,2026/27,Alta,Betfair,Pilota - partite 16-18 dic: nessuna (riprende 19 dic),Pilota
-Germania,DFB,Bundesliga,1ª divisione,2026/27,Alta,Betfair,Pilota - 1 partita 18 dic (Bayern Monaco-Werder Brema),Pilota
-Francia,FFF,Ligue 1,1ª divisione,2026/27,Alta,Betfair,Pilota - partite 16-18 dic: nessuna (pausa invernale fino al 2-3 gen 2027),Pilota
-Portogallo,FPF,Primeira Liga,1ª divisione,2026/27,Alta,Betfair,Pilota - partite 16-18 dic: nessuna (riprende 19 dic),Pilota
-Paesi Bassi,KNVB,Eredivisie,1ª divisione,2026/27,Alta,Betfair,Pilota - 1 partita 18 dic (Telstar-Willem II),Pilota
-Belgio,RBFA,Pro League,1ª divisione,2026/27,Alta,Betfair,Pilota - 1 partita 18 dic (Anversa-OH Leuven),Pilota
-Turchia,TFF,Süper Lig,1ª divisione,2026/27,Alta,Betfair,"Pilota - 2 partite 18 dic (Kasımpaşa-Fenerbahçe, Amedspor-Göztepe)",Pilota
-Grecia,EPO,Super League,1ª divisione,2026/27,Media,Betfair,"Pilota - 1 partita (Atromitos-AEK Atene, 16 dic, recupero 7ª giornata)",Pilota
-Scozia,SFA,Premiership,1ª divisione,2026/27,Media,Betfair,Pilota - partite 16-18 dic: nessuna (riprende 19 dic),Pilota
+Italia,FIGC,Serie A,1ª divisione,2026/27,Alta,Betfair,Pilota - 5 partite 18-19 dic (giornata 16),Pilota
+Inghilterra,FA,Premier League,1ª divisione,2026/27,Alta,Betfair,Pilota - 5 partite 19 dic (giornata 16),Pilota
+Spagna,RFEF,La Liga,1ª divisione,2026/27,Alta,Betfair,Pilota - 4 partite 19 dic (giornata 17),Pilota
+Germania,DFB,Bundesliga,1ª divisione,2026/27,Alta,Betfair,Pilota - 6 partite 18-19 dic (giornata 14),Pilota
+Francia,FFF,Ligue 1,1ª divisione,2026/27,Alta,Betfair,Pilota - partite 17-19 dic: nessuna (pausa invernale fino al 2-3 gen 2027),Pilota
+Portogallo,FPF,Primeira Liga,1ª divisione,2026/27,Alta,Betfair,Pilota - 2 partite 19 dic (giornata 15),Pilota
+Paesi Bassi,KNVB,Eredivisie,1ª divisione,2026/27,Alta,Betfair,Pilota - 4 partite 18-19 dic (giornata 17),Pilota
+Belgio,RBFA,Pro League,1ª divisione,2026/27,Alta,Betfair,Pilota - 5 partite 18-19 dic (giornata 15),Pilota
+Turchia,TFF,Süper Lig,1ª divisione,2026/27,Alta,Betfair,Pilota - 5 partite 18-19 dic (giornata 16),Pilota
+Grecia,EPO,Super League,1ª divisione,2026/27,Media,Betfair,Pilota - 3 partite 19 dic (giornata 15); recupero Atromitos-AEK 0-3 il 16 dic,Pilota
+Scozia,SFA,Premiership,1ª divisione,2026/27,Media,Betfair,Pilota - 4 partite 19 dic (giornata 19),Pilota
 Austria,ÖFB,Bundesliga,1ª divisione,2026/27,Media,Betfair,Architettura pronta - non ancora raccolta,Fase 2
 Svizzera,ASF,Super League,1ª divisione,2026/27,Media,Betfair,Architettura pronta - non ancora raccolta,Fase 2
 Danimarca,DBU,Superliga,1ª divisione,2026/27,Media,Betfair,Architettura pronta - non ancora raccolta,Fase 2
@@ -52,9 +52,9 @@ Andorra,FAF,Primera Divisió,1ª divisione,2026/27,Bassa,N/D,Architettura pronta
 Isole Faroe,FSF,Premier League,1ª divisione,2026,Bassa,N/D,Architettura pronta - non ancora raccolta,Fase 2
 San Marino,FSGC,Campionato Sammarinese,1ª divisione,2026/27,Bassa,N/D,Architettura pronta - non ancora raccolta,Fase 2
 Gibilterra,GFA,Gibraltar Football League,1ª divisione,2026/27,Bassa,N/D,Architettura pronta - non ancora raccolta,Fase 2
-UEFA,UEFA,Champions League,Coppa - league phase,2026/27,Alta,Betfair,Pilota - 18 partite 8-9 dic 2026,Pilota
-UEFA,UEFA,Europa League,Coppa - league phase,2026/27,Alta,Betfair,Pilota - 18 partite 10 dic 2026,Pilota
-UEFA,UEFA,Conference League,Coppa - league phase,2026/27,Media,Betfair,Pilota - 18 partite 10 dic 2026,Pilota
+UEFA,UEFA,Champions League,Coppa - league phase,2026/27,Alta,Betfair,Pilota - partite 17-19 dic: nessuna (prossima giornata 19-20 gen 2027),Pilota
+UEFA,UEFA,Europa League,Coppa - league phase,2026/27,Alta,Betfair,Pilota - partite 17-19 dic: nessuna (prossima giornata 21 gen 2027),Pilota
+UEFA,UEFA,Conference League,Coppa - league phase,2026/27,Media,Betfair,"Pilota - 18 partite 17 dic (giornata 6, ultima della fase campionato)",Pilota
 Italia,FIGC,Serie B,2ª divisione,2026/27,Media,Betfair,Architettura pronta - non ancora raccolta,Fase 2
 Inghilterra,FA,Championship,2ª divisione,2026/27,Alta,Betfair,Architettura pronta - non ancora raccolta,Fase 2
 Spagna,RFEF,Segunda División,2ª divisione,2026/27,Media,Betfair,Architettura pronta - non ancora raccolta,Fase 2

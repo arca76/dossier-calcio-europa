@@ -197,14 +197,14 @@ Juventus,Edon Zhegrova,Attaccante,Non disponibile,Non in lista UEFA della Juvent
 Juventus,Daniele Rugani,Difensore,Non disponibile,Non in lista UEFA della Juventus,N/D,N/D,N/D,"Football Italia, 10 dic 2026",2026-12-10 12:00 CET
 Riga FC,Kenan Pirić,Portiere,Squalificato,"Cartellino rosso vs Kauno Žalgiris, squalifica UEFA di una giornata",N/D,N/D,N/D,"Sports Mole; Sofascore, 10 dic 2026",2026-12-10 12:00 CET
 Riga FC,Iago Siqueira,Centrocampista,Squalificato,"Cartellino rosso vs Kauno Žalgiris, squalifica UEFA di una giornata",N/D,N/D,N/D,"Sports Mole; Sofascore, 10 dic 2026",2026-12-10 12:00 CET
-Riga FC,Renārs Varslavāns,Centrocampista,Infortunato,Lesione del legamento crociato,N/D,N/D,N/D,"Sofascore; Superpronostici, 10 dic 2026",2026-12-10 12:00 CET
+Riga FC,Renārs Varslavāns,Centrocampista,Infortunato,Infortunio al legamento crociato,N/D,N/D,N/D,The Pundit 17/12/2026; Bawler 17/12/2026,2026-12-17 12:00 CET
 Riga FC,Emīls Birka,N/D,Infortunato,Indisponibile / out; tipo di infortunio N/D,N/D,N/D,N/D,"Tuttomercatoweb; Superpronostici, 10 dic 2026",2026-12-10 12:00 CET
 Riga FC,Abner,N/D,Non disponibile,Fuori rosa; motivo N/D,N/D,N/D,N/D,"Superpronostici, 10 dic 2026",2026-12-10 12:00 CET
 Riga FC,Krišjānis Zviedris,N/D,Non disponibile,Fuori rosa; motivo N/D,N/D,N/D,N/D,"Superpronostici, 10 dic 2026",2026-12-10 12:00 CET
-Atalanta,Marco Carnesecchi,Portiere,Infortunato,Ginocchio / menisco,N/D,N/D,N/D,"Sports Mole; Sofascore, 10 dic 2026",2026-12-10 12:00 CET
-Atalanta,Isak Hien,Difensore,Infortunato,Muscolare,N/D,N/D,N/D,"Sports Mole; Superpronostici; Atalantini, 10 dic 2026",2026-12-10 12:00 CET
-Atalanta,Giacomo Raspadori,Attaccante,In dubbio,"Elongazione al bicipite femorale / noie muscolari al flessore; non convocato, rimasto a Bergamo. DISCREPANZA: Sofascore/Superpronostici OUT, William Hill/Bet365 in dubbio",N/D,N/D,N/D,"Sofascore; Superpronostici; William Hill; Bet365; KissKiss; Tuttomercatoweb, 10 dic 2026",2026-12-10 12:00 CET
-Atalanta,Franck Kessié,Centrocampista,Infortunato,"Schiena / lombalgia, terapie; non convocato. DISCREPANZA GRAVE: Sports Mole lo dà disponibile (in panchina), tutte le altre fonti OUT",N/D,N/D,N/D,"Sofascore; Superpronostici; Atalantini; KissKiss; Sports Mole, 10 dic 2026",2026-12-10 12:00 CET
+Atalanta,Marco Carnesecchi,Portiere,Infortunato,"Problema fisico, fuori",N/D,N/D,N/D,Tuttomercatoweb 17/12/2026; qmvn preview,2026-12-17 12:00 CET
+Atalanta,Isak Hien,Difensore,Infortunato,"Problema fisico, fuori",N/D,N/D,N/D,Tuttomercatoweb 17/12/2026,2026-12-17 12:00 CET
+Atalanta,Giacomo Raspadori,Attaccante,In dubbio,TMW: tra assenze/non al meglio; altra preview: allenato ma non da titolare,N/D,N/D,N/D,Tuttomercatoweb vs qmvn,2026-12-17 12:00 CET
+Atalanta,Franck Kessié,Centrocampista,In dubbio,Crampi vs Genoa; al massimo spezzone,N/D,N/D,N/D,Tuttomercatoweb,2026-12-17 12:00 CET
 Atalanta,Thomas Pompei,Portiere,Non disponibile,Fuori rosa / indisponibile; motivo N/D,N/D,N/D,N/D,"Superpronostici; William Hill, 10 dic 2026",2026-12-10 12:00 CET
 Atalanta,Nicola Zalewski,Centrocampista,In dubbio,DISCREPANZA NON RISOLTA: Sports Mole e Tuttomercatoweb lo includono titolare; Atalantini scrive che è rimasto a Zingonia con Hien; FootballPredictions: escluso per infortunio; KissKiss non lo include nell'XI,N/D,N/D,N/D,"Sports Mole; Tuttomercatoweb; Atalantini; FootballPredictions; KissKiss, 10 dic 2026",2026-12-10 12:00 CET
 AZ Alkmaar,Jizz Hornkamp,Attaccante,Infortunato,Infortunio; tipo N/D,N/D,N/D,N/D,"Sports Mole, 10 dic 2026",2026-12-10 12:00 CET
@@ -502,3 +502,193 @@ AEK Atene,Kaan Kairinen,Centrocampista centrale,Disponibile,"Aggiornamento 16/12
 AEK Atene,Lovro Majer,Centrocampista,Disponibile,"Era in dubbio prima del Volos (13/12) ma è entrato nel secondo tempo: disponibile. Non è nella probabile formazione Betsson.gr del 15/12, presente invece in altre probabili di database (vedi discrepanze formazioni).",N/D,N/D,N/D,Inside Football 15/12/2026,2026-12-15 12:00 CET
 AEK Atene,Milán Vitális,Centrocampista centrale,Disponibile,"Conferma 16/12: resta Disponibile. La segnalazione singola del 14/12 di una squalifica da scontare non è corroborata da nessuna fonte del 15 sera/16; probabile titolare in mediana. Ammonito vs Volos 13/12, nessuna squalifica per questa partita nelle fonti consultate.",N/D,N/D,N/D,Athletiko 16/12/2026 11:15 EET https://www.athletiko.gr/choris-perithoria-i-aek-sto-peristeri-gia-na-plisiasei-tin-koryfi-122798 ; Betsson.gr agg. 16/12/2026 https://www.betsson.gr/el/blog/podosfairo/superleague/atromitos-aek-prognostika-16-12-2026/,2026-12-16 12:00 CET
 Atromitos,Juan José Perea,Attaccante,Disponibile,"Nuovo dettaglio 16/12: uscito con fastidi prima del finale vs Olympiacos 13/12, ma atteso normalmente disponibile; nessuna assenza segnalata il 16/12, probabile titolare.",N/D,N/D,N/D,MatchMoney 15/12/2026 22:18 EET https://www.matchmoney.com.gr/analuseis-agonon/atromitos-aek-prognostika-17-10-2026/ ; Monobala 16/12/2026 https://monobala.gr/atromitos-me-epistrofi-mounte-kai-stocho-tin-antidrasi-apenanti-stin-aek/,2026-12-16 12:00 CET
+Ajax,Kasper Dolberg,Attaccante,Infortunato,Ginocchio/crociato; fuori,N/D,N/D,N/D,Sports Mole 15/12/2026; FootballPredictions,2026-12-17 12:00 CET
+Ajax,Jorthy Mokio,Difensore,Infortunato,Frattura gamba/perone,N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Ajax,Owen Wijndal,Difensore,Infortunato,Ginocchio,N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Ajax,Marc-André ter Stegen,Portiere,In dubbio,Sports Mole: fuori per infortunio muscolare; Tipsters: questionable/possibile rientro. Discrepanza registrata,N/D,N/D,N/D,Sports Mole vs Tipsters.net 15/12/2026,2026-12-17 12:00 CET
+Ajax,Marcos Leonardo,Attaccante,In dubbio,Sports Mole: fuori; Tipsters: questionable,N/D,N/D,N/D,Sports Mole vs Tipsters.net,2026-12-17 12:00 CET
+Ajax,Rayane Bounida,Attaccante,In dubbio,Sports Mole: fuori per infortunio; altre anteprime lo davano titolare vs Cambuur 13/12 e in XI precedente. Discrepanza,N/D,N/D,N/D,Sports Mole vs goals2score,2026-12-17 12:00 CET
+Ajax,Daley Blind,Difensore,In dubbio,"Colpo/knock; Sports Mole lo mette in XI probabile, altre fonti fuori/in dubbio",N/D,N/D,N/D,Sports Mole; Tipsters.net; goals2score,2026-12-17 12:00 CET
+Ajax,Steven Berghuis,Centrocampista,In dubbio,Muscolare/inattivo; dubbio,N/D,N/D,N/D,Tipsters.net; FootballPredictions,2026-12-17 12:00 CET
+Ajax,Yusuf Bissouma,Centrocampista,Infortunato,Non registrato in lista UEFA secondo Tipsters (stato assimilato a indisponibile; non infortunio),N/D,N/D,N/D,Tipsters.net 15/12/2026,2026-12-17 12:00 CET
+Getafe,Christantus Uche,Attaccante,Infortunato,"Crociato, lungo stop",N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Getafe,Juanmi,Attaccante,Infortunato,Ginocchio,N/D,N/D,N/D,Sports Mole,2026-12-17 12:00 CET
+Getafe,Dani Carvajal,Difensore,Infortunato,Muscolare,N/D,N/D,N/D,Sports Mole,2026-12-17 12:00 CET
+Getafe,Djené Dakonam,Difensore,Infortunato,Muscolare,N/D,N/D,N/D,Sports Mole,2026-12-17 12:00 CET
+Getafe,Kiko Femenía,Difensore,Infortunato,Inguine,N/D,N/D,N/D,Sports Mole; goals2score,2026-12-17 12:00 CET
+Getafe,Ramón Terrats,Centrocampista,In dubbio,Forte dubbio: uscito nel 1° tempo vs Real Sociedad 13/12 (flessore secondo una fonte),N/D,N/D,N/D,Sports Mole; Estadio Deportivo 17/12,2026-12-17 12:00 CET
+Getafe,Orel Mangala,Centrocampista,In dubbio,Sports Mole: fuori; Tipsters/SportsBuddy: dubbio/non confermato. Discrepanza,N/D,N/D,N/D,Sports Mole vs Tipsters.net,2026-12-17 12:00 CET
+Getafe,Sebastián Boselli,Difensore,Disponibile,"Squalifica scontata in La Liga, NON vale in Europa: disponibile (alcune anteprime lo elencano squalificato senza distinguere competizione)",N/D,N/D,N/D,Tipsters.net; Sports Mole XI,2026-12-17 12:00 CET
+Atalanta,Gianluca Gaetano,Centrocampista,Disponibile,"Guarito da febbre, tornato in gruppo",N/D,N/D,N/D,Tuttomercatoweb 17/12/2026,2026-12-17 12:00 CET
+Atalanta,Jonathan Rowe,Attaccante,In dubbio,Saltato ultimo allenamento per influenza (una sola fonte),N/D,N/D,N/D,qmvn preview 17/12,2026-12-17 12:00 CET
+Mjällby,Timo Stavitski,Centrocampista,Infortunato,"Schiena, fermo da maggio",N/D,N/D,N/D,Tuttomercatoweb 17/12/2026,2026-12-17 12:00 CET
+Mjällby,Villum Dalsgaard,Difensore,Infortunato,Fuori da inizio settembre,N/D,N/D,N/D,Tuttomercatoweb,2026-12-17 12:00 CET
+Mjällby,Tony Miettinen,Difensore,Infortunato,Unico assente secondo una preview (oltre ai lungodegenti),N/D,N/D,N/D,qmvn preview,2026-12-17 12:00 CET
+Mjällby,Dennis Hadžićadunić,Difensore,In dubbio,Golmates lo indica squalificato (rosso ultima giornata); TMW: nessuno squalificato. Discrepanza non risolta: verificare lista UEFA,N/D,N/D,N/D,golmates.com vs Tuttomercatoweb,2026-12-17 12:00 CET
+Braga,Gustaf Lagerbielke,Difensore,Infortunato,Muscolare,N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Braga,Sikou Niakaté,Difensore,Infortunato,Rottura tendine d'Achille,N/D,N/D,N/D,Sports Mole,2026-12-17 12:00 CET
+Braga,Adrian Barišić,Difensore,In dubbio,"Uscito infortunato 1° tempo vs Benfica; Sports Mole dubbio, altre fonti fuori o titolare. Discrepanza",N/D,N/D,N/D,Sports Mole; Bawler; ScoreBat,2026-12-17 12:00 CET
+Braga,Jonas Wind,Attaccante,Infortunato,Assente da 3 gare; indisponibile,N/D,N/D,N/D,Sports Mole; SportsBuddy,2026-12-17 12:00 CET
+Braga,Tomás Marqués,N/D,In dubbio,Dubbio secondo Bawler/SportsBuddy,N/D,N/D,N/D,Bawler 17/12,2026-12-17 12:00 CET
+Braga,Gabri Martínez,Attaccante,Disponibile,"Rientra da squalifica domestica, disponibile in Europa",N/D,N/D,N/D,Sports Mole,2026-12-17 12:00 CET
+Egnatia,Eljon Sota,Difensore,Infortunato,Infortunio (alcune fonti lo mettono in XI probabile: discrepanza),N/D,N/D,N/D,Sports Mole vs PlaymakerStats,2026-12-17 12:00 CET
+Egnatia,Soumaila Bakayoko,Centrocampista,Infortunato,"Crociato, rientro stimato aprile",N/D,N/D,N/D,Sports Mole,2026-12-17 12:00 CET
+Egnatia,Deivid Hoxha,N/D,Infortunato,"Non in lista UEFA league phase (ineleggibile, non infortunio)",N/D,N/D,N/D,Sports Mole,2026-12-17 12:00 CET
+Egnatia,Bjorni Duka,N/D,Infortunato,Non in lista UEFA (ineleggibile),N/D,N/D,N/D,Sports Mole; ToffeeWeb,2026-12-17 12:00 CET
+Egnatia,Reis Bakalli,Centrocampista,Infortunato,Non in lista UEFA (ineleggibile); ha giocato in campionato 13/12,N/D,N/D,N/D,Sports Mole; PlaymakerStats,2026-12-17 12:00 CET
+Egnatia,Zyber Cullhaj,N/D,Infortunato,Non in lista UEFA (ineleggibile),N/D,N/D,N/D,Sports Mole,2026-12-17 12:00 CET
+Gent,Christian Burgess,Difensore,Infortunato,Frattura tibia,N/D,N/D,N/D,Tipsters.net; Legalbet 15/12,2026-12-17 12:00 CET
+Gent,Mouhamed Ngom,Centrocampista,Infortunato,Crociato,N/D,N/D,N/D,Tipsters.net; Legalbet,2026-12-17 12:00 CET
+Gent,Tibe De Vlieger,Centrocampista,Infortunato,Flessore,N/D,N/D,N/D,Tipsters.net; Legalbet,2026-12-17 12:00 CET
+Gent,Michel-Ange Balikwisha,Attaccante,In dubbio,Tipsters: infortunato; Legalbet: dubbio. Discrepanza,N/D,N/D,N/D,Tipsters.net vs Legalbet,2026-12-17 12:00 CET
+Gent,Hannes Vernemmen,N/D,Infortunato,Intervento chirurgico secondo una fonte,N/D,N/D,N/D,Tipsters.net; footballscorechat,2026-12-17 12:00 CET
+Gent,Siebe Van der Heyden,Difensore,In dubbio,"Infortunato nell'ultima di campionato; questionable, ma in XI probabile di altre fonti. Una fonte lo elenca anche squalificato per gialli: discrepanza",N/D,N/D,N/D,Tipsters.net; Legalbet; footballscorechat,2026-12-17 12:00 CET
+Gent,Pieter Gerkens,Centrocampista,Infortunato,Omitted/non in lista UEFA secondo Tipsters (ineleggibile),N/D,N/D,N/D,Tipsters.net,2026-12-17 12:00 CET
+Gent,Max Dean,Attaccante,Infortunato,Non in lista UEFA (ineleggibile),N/D,N/D,N/D,Tipsters.net,2026-12-17 12:00 CET
+Gent,Tom Vandenberghe,Portiere,Infortunato,Non in lista UEFA (ineleggibile),N/D,N/D,N/D,Tipsters.net,2026-12-17 12:00 CET
+Brann,Nana Kwame Boakye,Attaccante,Infortunato,Ginocchio,N/D,N/D,N/D,Tipsters.net; FootballPredictions,2026-12-17 12:00 CET
+Brann,Sondre Tronstad,Centrocampista,Infortunato,Crociato ACL,N/D,N/D,N/D,Tipsters.net; Legalbet,2026-12-17 12:00 CET
+Brann,Sakarias Opsahl,Centrocampista,Infortunato,Piede,N/D,N/D,N/D,Tipsters.net; Legalbet,2026-12-17 12:00 CET
+Brann,Kjartan Már Kjartansson,Difensore,Infortunato,Ginocchio/menisco,N/D,N/D,N/D,Tipsters.net; FootballPredictions,2026-12-17 12:00 CET
+Brann,Fredrik Pallesen Knudsen,Difensore,In dubbio,Tipsters/Legalbet: dubbio (concussione); altre fonti fuori. Discrepanza,N/D,N/D,N/D,Tipsters.net vs driftvortex,2026-12-17 12:00 CET
+Brann,Jonas Torsvik,Difensore,In dubbio,Dubbio,N/D,N/D,N/D,Tipsters.net; Legalbet,2026-12-17 12:00 CET
+Brann,Thore Pedersen,Difensore,In dubbio,Tipsters: dubbio; Legalbet: infortunato fuori,N/D,N/D,N/D,Tipsters.net vs Legalbet,2026-12-17 12:00 CET
+Brann,Jacob Sørensen,Centrocampista,In dubbio,Caviglia; dubbio/fuori a seconda fonte,N/D,N/D,N/D,Tipsters.net; Legalbet,2026-12-17 12:00 CET
+Brann,Jesper Lægreid,Difensore,In dubbio,Una sola fonte: squalificato per gialli; altre: nessuna squalifica/panchina probabile. Discrepanza,N/D,N/D,N/D,FootballPredictions vs TipsKick,2026-12-17 12:00 CET
+Lugano,Hannes Delcroix,Difensore,Infortunato,Stiramento muscolare; fuori,N/D,N/D,N/D,FootballPredictions 16/12; BananaGoal,2026-12-17 12:00 CET
+Lugano,Anto Grgić,Centrocampista,In dubbio,FootballPredictions: fuori; ScoreBat lo mette in XI probabile. Discrepanza,N/D,N/D,N/D,FootballPredictions vs ScoreBat,2026-12-17 12:00 CET
+Lugano,David von Ballmoos,Portiere,In dubbio,Fitness doubt secondo BananaGoal; titolare in altre probabili,N/D,N/D,N/D,BananaGoal vs ScoreBat,2026-12-17 12:00 CET
+Lugano,Kevin Behrens,Attaccante,Infortunato,Stiramento muscolare (una fonte modello),N/D,N/D,N/D,BananaGoal,2026-12-17 12:00 CET
+St. Truiden,Frederic Soelle Soelle,Attaccante,Infortunato,Indisponibile (una fonte modello); altre: nessuna assenza. Discrepanza,N/D,N/D,N/D,BananaGoal vs TipsKick,2026-12-17 12:00 CET
+St. Truiden,Nelson Ishiwatari,Centrocampista,Disponibile,"Rientra da squalifica Jupiler, disponibile in Europa",N/D,N/D,N/D,FootballPredictions,2026-12-17 12:00 CET
+Monaco,Paris Brunner,Attaccante,Infortunato,"Flessore/muscolare, confermato in conferenza",N/D,N/D,N/D,FootballPredictions 16/12; SportsBuddy,2026-12-17 12:00 CET
+Monaco,Vanderson,Difensore,In dubbio,Conferenza: assente; fonti divise tra infortunio polpaccio e squalifica gialli. Discrepanza sul motivo,N/D,N/D,N/D,FootballPredictions; ToffeeWeb; footballscorechat,2026-12-17 12:00 CET
+Monaco,Aleksandr Golovin,Centrocampista,Infortunato,"Polpaccio, non ancora in forma",N/D,N/D,N/D,GetFrenchFN/L'Équipe 17/12; FootballPredictions,2026-12-17 12:00 CET
+Monaco,Ansu Fati,Attaccante,Infortunato,Ineleggibile/non in lista per la gara (non infortunio dichiarato),N/D,N/D,N/D,GetFrenchFN 17/12; FootballPredictions,2026-12-17 12:00 CET
+Lincoln Red Imps,Ethan Jolley,N/D,In dubbio,"Problema a una gamba, decisione in giornata (una fonte)",N/D,N/D,N/D,SportsBuddy,2026-12-17 12:00 CET
+Lincoln Red Imps,Bernardo Lopes,Difensore,In dubbio,"Lieve colpo domestico, potrebbe essere disponibile",N/D,N/D,N/D,SportsBuddy,2026-12-17 12:00 CET
+Lincoln Red Imps,Nano,Difensore,In dubbio,"Lieve colpo domestico, potrebbe essere disponibile",N/D,N/D,N/D,SportsBuddy,2026-12-17 12:00 CET
+Midtjylland,Júnior Brumado,Attaccante,Infortunato,Problema al ginocchio; alcune fonti lo danno anche non registrato in lista UEFA,N/D,N/D,N/D,ToffeeWeb/Tipsters 15-16/12/2026,2026-12-17 12:00 CET
+Midtjylland,Denil Castillo,Centrocampista,Infortunato,Infortunio alla caviglia,N/D,N/D,N/D,FreeTips 15/12/2026; Tipsters 15/12/2026,2026-12-17 12:00 CET
+Midtjylland,David Martínez,Difensore,Infortunato,Problema muscolare,N/D,N/D,N/D,Tipsters/FreeTips 15/12/2026,2026-12-17 12:00 CET
+Midtjylland,Andreas Maxsø,Difensore,Infortunato,"Non disponibile/non registrato secondo Legalbet e Tipsters; altre anteprime (TipsKick) lo includono nella probabile: discrepanza, non usato nella probabile qui riportata",N/D,N/D,N/D,Legalbet 15/12/2026; Tipsters 15/12/2026,2026-12-17 12:00 CET
+Hajduk Split,Dennis Hadžikadunić,Difensore,Squalificato,Espulso nella giornata 5 contro Nordsjælland,N/D,N/D,N/D,The Pundit 14/12/2026; ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Hajduk Split,Roko Brajković,Attaccante,Infortunato,Rottura del legamento crociato,N/D,N/D,N/D,The Pundit 14/12/2026,2026-12-17 12:00 CET
+Hajduk Split,Marin Šotiček,Attaccante,Infortunato,Legamento crociato; alcune probabili lo includono: discrepanza,N/D,N/D,N/D,ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Hajduk Split,Abdoulie Sanyang,Attaccante,Infortunato,Spalla,N/D,N/D,N/D,ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Hajduk Split,Marko Livaja,Attaccante,Infortunato,"Schiena, rientro stimato inizio gennaio 2027",N/D,N/D,N/D,FreeTips 15/12/2026,2026-12-17 12:00 CET
+Hajduk Split,Ivica Ivušić,Portiere,Infortunato,Indisponibile/malattia secondo fonti discordanti; in dubbio per Tipsters,N/D,N/D,N/D,ToffeeWeb/Tipsters 15-16/12/2026,2026-12-17 12:00 CET
+Nordsjælland,Souleymane Alio,Attaccante,Infortunato,"Non in lista UEFA, infortunio di lungo periodo",N/D,N/D,N/D,OhMyTip 16/12/2026; Tipsters 15/12/2026,2026-12-17 12:00 CET
+Nordsjælland,Araphat Mohammed,Centrocampista,Infortunato,"Non in lista UEFA, infortunio di lungo periodo",N/D,N/D,N/D,OhMyTip 16/12/2026,2026-12-17 12:00 CET
+Nordsjælland,Alexander Lind,Attaccante,Disponibile,"Problemi recenti dichiarati conclusi, titolare in Coppa 14/12",N/D,N/D,N/D,FreeOddsTips 15/12/2026,2026-12-17 12:00 CET
+KuPS,Petteri Pennanen,Centrocampista,Squalificato,"Capitano, squalificato dopo secondo giallo contro CSKA Sofia (UEFA match report via OhMyTip)",N/D,N/D,N/D,OhMyTip 16/12/2026; FreeOddsTips 15/12/2026,2026-12-17 12:00 CET
+KuPS,Aaro Toivonen,Centrocampista,Infortunato,Non registrato in lista UEFA (non squalifica confermata),N/D,N/D,N/D,Tipsters/OhMyTip 15-16/12/2026,2026-12-17 12:00 CET
+KuPS,Calvin Kabuye,Attaccante,Infortunato,Non registrato in lista UEFA,N/D,N/D,N/D,Tipsters 15/12/2026,2026-12-17 12:00 CET
+KuPS,Eemil Tanninen,Centrocampista,Infortunato,Non registrato in lista UEFA,N/D,N/D,N/D,Tipsters 15/12/2026,2026-12-17 12:00 CET
+KuPS,Kasperi Silén,Portiere,Infortunato,Non registrato in lista UEFA,N/D,N/D,N/D,Tipsters/OhMyTip 15-16/12/2026,2026-12-17 12:00 CET
+KuPS,Jorginho,Attaccante,Disponibile,"Rientrato da riabilitazione, subentrato contro CSKA Sofia",N/D,N/D,N/D,FreeOddsTips 15/12/2026,2026-12-17 12:00 CET
+Panathinaikos,Sverrir Ingi Ingason,Difensore,Infortunato,Legamenti del ginocchio/crociato,N/D,N/D,N/D,Sports Mole/TNT Sports 15/12/2026,2026-12-17 12:00 CET
+Panathinaikos,Azzedine Ounahi,Centrocampista,Infortunato,Tendine del bicipite femorale (una fonte indica crociato: discrepanza),N/D,N/D,N/D,Sports Mole/TNT Sports 15/12/2026,2026-12-17 12:00 CET
+Panathinaikos,Pavlos Pantelidis,Difensore,Infortunato,Frattura caviglia/perone secondo TNT; altre fonti: botta,N/D,N/D,N/D,Sports Mole/TNT Sports 15/12/2026,2026-12-17 12:00 CET
+Panathinaikos,Santino Andino,Attaccante,Infortunato,Legamento crociato,N/D,N/D,N/D,Sports Mole/TNT Sports 15/12/2026,2026-12-17 12:00 CET
+Panathinaikos,Stavros Ioannou,Difensore,Infortunato,Infortunio non specificato,N/D,N/D,N/D,Sports Mole/TNT Sports 15/12/2026,2026-12-17 12:00 CET
+Panathinaikos,Rick van Drongelen,Difensore,Infortunato,"Muscolare; TNT lo dà in dubbio, Sports Mole/VAVEL fuori: prevale fuori",N/D,N/D,N/D,Sports Mole/VAVEL/TNT 15-16/12/2026,2026-12-17 12:00 CET
+Panathinaikos,Sotiris Kontouris,Centrocampista,Infortunato,"Muscolare/distorsione; TNT in dubbio, altre fonti fuori",N/D,N/D,N/D,Sports Mole/TNT 15/12/2026,2026-12-17 12:00 CET
+Panathinaikos,Anass Salah-Eddine,Difensore,Infortunato,Non in lista UEFA del Panathinaikos (non infortunio),N/D,N/D,N/D,TNT Sports 15/12/2026,2026-12-17 12:00 CET
+Panathinaikos,Facundo Pellistri,Attaccante,Disponibile,"Disponibile, ha giocato a Friburgo",N/D,N/D,N/D,TNT Sports 15/12/2026,2026-12-17 12:00 CET
+Brighton,Lewis Dunk,Difensore,Infortunato,"Inguine/anca; TNT in dubbio, Sports Mole/VAVEL fuori",N/D,N/D,N/D,Sports Mole/VAVEL/TNT 15-16/12/2026,2026-12-17 12:00 CET
+Brighton,Kaoru Mitoma,Attaccante,Infortunato,Bicipite femorale/intervento,N/D,N/D,N/D,TNT Sports/Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Brighton,Evan Ferguson,Attaccante,Infortunato,Caviglia,N/D,N/D,N/D,TNT Sports/Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Brighton,Malick Yalcouyé,Centrocampista,Infortunato,"Ginocchio (una fonte: appendicite, discrepanza)",N/D,N/D,N/D,TNT Sports/Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Brighton,Stefanos Tzimas,Attaccante,Infortunato,"Legamento crociato, anche non registrato",N/D,N/D,N/D,TNT Sports 15/12/2026,2026-12-17 12:00 CET
+Brighton,Zadok Yohanna,Attaccante,Infortunato,Muscolare; anche non in lista UEFA secondo VAVEL,N/D,N/D,N/D,TNT Sports/VAVEL 15-16/12/2026,2026-12-17 12:00 CET
+Brighton,Mats Wieffer,Centrocampista,Infortunato,Non in lista UEFA (non infortunio): alcune probabili lo includono erroneamente,N/D,N/D,N/D,TNT Sports 15/12/2026,2026-12-17 12:00 CET
+Brighton,Yankuba Minteh,Attaccante,Infortunato,Non in lista UEFA fino alla fase a eliminazione,N/D,N/D,N/D,TNT Sports/VAVEL 15-16/12/2026,2026-12-17 12:00 CET
+Brighton,Chema Andrés,Centrocampista,Disponibile,"Squalifica Premier League scontata, non vale in Europa",N/D,N/D,N/D,Sports Mole/TNT 15/12/2026,2026-12-17 12:00 CET
+Stella Rossa,Mihailo Ristić,Difensore,Infortunato,Non disponibile,N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Stella Rossa,Omri Glazer,Portiere,Infortunato,Non disponibile,N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Stella Rossa,Bamba Dieng,Attaccante,Infortunato,Non disponibile,N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Stella Rossa,Adem Avdić,Difensore,Infortunato,Non disponibile,N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Stella Rossa,Timi Max Elšnik,Centrocampista,In dubbio,Potrebbe rientrare da infortunio recente,N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Trabzonspor,Mohamed Salah,Attaccante,Infortunato,"Coscia, aggravato contro Fenerbahçe 13/12; rientro stimato inizio gennaio",N/D,N/D,N/D,Sports Mole/Soccernet 15-16/12/2026,2026-12-17 12:00 CET
+Trabzonspor,Fabinho,Centrocampista,Infortunato,Fuori fino a inizio gennaio secondo una fonte; Soccernet lo dà in dubbio: discrepanza,N/D,N/D,N/D,The Touchline Atlas 16/12/2026; Soccernet 16/12/2026,2026-12-17 12:00 CET
+Trabzonspor,Okay Yokuşlu,Centrocampista,Infortunato,Fuori fino a fine dicembre,N/D,N/D,N/D,Soccernet/The Touchline Atlas 16/12/2026,2026-12-17 12:00 CET
+Trabzonspor,Arseniy Batagov,Difensore,In dubbio,Tornato ad allenarsi; Soccernet lo dà non disponibile,N/D,N/D,N/D,The Touchline Atlas/Soccernet 16/12/2026,2026-12-17 12:00 CET
+Trabzonspor,Franculino Djú,Attaccante,Infortunato,Non disponibile,N/D,N/D,N/D,Soccernet 16/12/2026,2026-12-17 12:00 CET
+Trabzonspor,Aral Şimşir,Attaccante,Disponibile,Tornato in contention,N/D,N/D,N/D,Soccernet 16/12/2026,2026-12-17 12:00 CET
+Twente,Wout Weghorst,Attaccante,Infortunato,"Indisponibile; Weghorst/van Rooij/Adelgaard non giocano più nel 2026, Nijstad ginocchio fino a primavera (Sports Mole)",N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Twente,Bart van Rooij,Difensore,Infortunato,"Indisponibile; Weghorst/van Rooij/Adelgaard non giocano più nel 2026, Nijstad ginocchio fino a primavera (Sports Mole)",N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Twente,Aske Adelgaard,Difensore,Infortunato,"Indisponibile; Weghorst/van Rooij/Adelgaard non giocano più nel 2026, Nijstad ginocchio fino a primavera (Sports Mole)",N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Twente,Ruud Nijstad,Difensore,Infortunato,"Indisponibile; Weghorst/van Rooij/Adelgaard non giocano più nel 2026, Nijstad ginocchio fino a primavera (Sports Mole)",N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Twente,Lars Unnerstall,Portiere,Infortunato,"Indisponibile; Weghorst/van Rooij/Adelgaard non giocano più nel 2026, Nijstad ginocchio fino a primavera (Sports Mole)",N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Twente,Max Bruns,Difensore,Infortunato,"Indisponibile; Weghorst/van Rooij/Adelgaard non giocano più nel 2026, Nijstad ginocchio fino a primavera (Sports Mole)",N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Twente,Filip Thorvaldsen,Attaccante,Infortunato,"Indisponibile; Weghorst/van Rooij/Adelgaard non giocano più nel 2026, Nijstad ginocchio fino a primavera (Sports Mole)",N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Twente,Thomas van den Belt,Centrocampista,Infortunato,"Indisponibile; Weghorst/van Rooij/Adelgaard non giocano più nel 2026, Nijstad ginocchio fino a primavera (Sports Mole)",N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Twente,Stav Lemkin,Difensore,Disponibile,Appena rientrato da infortunio,N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Kairat Almaty,Yerkin Tapalov,Difensore,Infortunato,"Contratto scaduto, non più in rosa (non infortunio)",N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Kairat Almaty,Lev Kurgin,Difensore,Infortunato,"Contratto scaduto, non più in rosa (non infortunio)",N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
+Universitatea Craiova,Vladimir Screciu,Difensore,Squalificato,"Espulso, squalificato (The Pundit/Tipsters); alcune probabili lo includono: discrepanza",N/D,N/D,N/D,The Pundit 17/12/2026; Tipsters 16/12/2026,2026-12-17 12:00 CET
+Universitatea Craiova,Oleksandr Romanchuk,Difensore,Squalificato,Squalifica per somma di ammonizioni,N/D,N/D,N/D,Legalbet/Tipsters 16/12/2026,2026-12-17 12:00 CET
+Universitatea Craiova,Baptiste Roux,Difensore,Infortunato,Infortunato,N/D,N/D,N/D,Legalbet 16/12/2026,2026-12-17 12:00 CET
+Universitatea Craiova,Pavel Isenko,Portiere,Infortunato,Infortunato/non registrato secondo fonti discordanti,N/D,N/D,N/D,Legalbet/Tipsters 16/12/2026,2026-12-17 12:00 CET
+Copenaghen,Ákos Markgráf,Difensore,Squalificato,"The Pundit/ToffeeWeb: squalificato dopo rosso; Tipsters: rientra da squalifica. Discrepanza irrisolta, escluso dalla probabile qui riportata",N/D,N/D,N/D,The Pundit 17/12/2026; Tipsters 16/12/2026,2026-12-17 12:00 CET
+Copenaghen,Asger Sørensen,Difensore,Infortunato,Infortunato,N/D,N/D,N/D,Legalbet/Tipsters 16/12/2026,2026-12-17 12:00 CET
+Copenaghen,Magnus Mattsson,Centrocampista,Infortunato,Crociato secondo 7msport; Legalbet lo dà in dubbio,N/D,N/D,N/D,7msport 17/12/2026; Legalbet 16/12/2026,2026-12-17 12:00 CET
+Copenaghen,Andreas Cornelius,Attaccante,In dubbio,"Polpaccio/in dubbio; Legalbet lo mette titolare, Tipsters Dadason",N/D,N/D,N/D,Legalbet/Tipsters 16/12/2026,2026-12-17 12:00 CET
+Copenaghen,Diant Ramaj,Portiere,Infortunato,Infortunato secondo Legalbet,N/D,N/D,N/D,Legalbet 16/12/2026,2026-12-17 12:00 CET
+Borac Banja Luka,Sebastián Herrera,Difensore,Squalificato,Sospeso dopo cartellino rosso (The Pundit 17/12); Bawler 17/12 conferma squalifica. DISCREPANZA: SquadMind/Goals2Score lo danno disponibile/titolare,N/D,N/D,N/D,The Pundit 17/12/2026; Bawler 17/12/2026,2026-12-17 12:00 CET
+Borac Banja Luka,Abel Pascual,Difensore,Squalificato,Sospeso dopo cartellino rosso; altre fonti lo includono nella probabile,N/D,N/D,N/D,The Pundit 17/12/2026,2026-12-17 12:00 CET
+Borac Banja Luka,Stefan Savić,Centrocampista,Infortunato,Infortunio al tendine d'Achille; assenza non riportata da SquadMind,N/D,N/D,N/D,The Pundit 17/12/2026,2026-12-17 12:00 CET
+Borac Banja Luka,Luka Juricic,Attaccante,In dubbio,"Bawler lo dà infortunato, ma ScoreBat lo mette titolare probabile e ricorda che ha iniziato tutte le 5 gare europee: discrepanza non risolta",N/D,N/D,N/D,Bawler 17/12/2026 vs ScoreBat (anteprima 17/12),2026-12-17 12:00 CET
+Riga FC,Antonijs Černomordijs,Difensore,In dubbio,In dubbio secondo Bawler; altre fonti nessuna assenza,N/D,N/D,N/D,Bawler 17/12/2026,2026-12-17 12:00 CET
+CSKA Sofia,Léo Pereira,Attaccante,Infortunato,Infortunato/fuori lista UEFA secondo le fonti; TipsKick/SquadMind nessuna assenza,N/D,N/D,N/D,ToffeeWeb/TheFootballFaithful 16/12/2026; Tipsters.net,2026-12-17 12:00 CET
+CSKA Sofia,Barry Cotter,Difensore,Squalificato,Squalificato secondo ToffeeWeb; Tipsters lo dà fuori lista. Discrepanza sul motivo,N/D,N/D,N/D,ToffeeWeb 16/12/2026; Tipsters.net,2026-12-17 12:00 CET
+CSKA Sofia,Stefano Sensi,Centrocampista,In dubbio,"In dubbio (Tipsters/BananaGoal); ScoreBat lo mette titolare probabile, altre probabili lo escludono",N/D,N/D,N/D,Tipsters.net; BananaGoal 17/12/2026; ScoreBat,2026-12-17 12:00 CET
+Thun,Jan Bamert,Difensore centrale,Infortunato,Infortunato,N/D,N/D,N/D,Tipsters.net; ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Thun,Fabio Saiz,Centrocampista difensivo,Infortunato,Problema al ginocchio (BananaGoal),N/D,N/D,N/D,Tipsters.net; BananaGoal 17/12/2026,2026-12-17 12:00 CET
+Thun,Lucien Dähler,Terzino,Infortunato,Stiramento muscolare,N/D,N/D,N/D,Tipsters.net; BananaGoal 17/12/2026,2026-12-17 12:00 CET
+Thun,Noah Christoffersson,Attaccante,Infortunato,Infortunato/non disponibile,N/D,N/D,N/D,Tipsters.net; ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Thun,Mats Seiler,Difensore centrale,Infortunato,Infortunato o fuori lista UEFA a seconda della fonte,N/D,N/D,N/D,Tipsters.net; ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Thun,Genís Montolio,Difensore,Infortunato,Infortunato o fuori lista UEFA a seconda della fonte,N/D,N/D,N/D,Tipsters.net; Legalbet; ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Thun,Ashvin Balaruban,Terzino sinistro,In dubbio,In dubbio per condizione fisica; ToffeeWeb lo dà tra gli infortunati,N/D,N/D,N/D,BananaGoal 17/12/2026; ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Thun,Mattias Käit,Centrocampista,In dubbio,In dubbio per condizione fisica; ToffeeWeb lo dà infortunato,N/D,N/D,N/D,BananaGoal 17/12/2026; ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Thun,Justin Roth,Centrocampista difensivo,In dubbio,In dubbio ma presente in diverse probabili; ToffeeWeb lo elenca infortunato pur mettendolo titolare: discrepanza interna,N/D,N/D,N/D,Tipsters.net; ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Inter Club d'Escaldes,Nessun indisponibile riportato,N/D,Disponibile,Nessuna assenza riportata dalle anteprime reperite; non è conferma ufficiale di rosa completa,N/D,N/D,N/D,TipsKick agg. 16/12/2026; ScoreBat,2026-12-17 12:00 CET
+AGF Aarhus,Jesper Hansen,Portiere,Infortunato,Fuori secondo The Pundit (dettaglio parziale nella fonte); TipsKick nessuna assenza,N/D,N/D,N/D,The Pundit 17/12/2026,2026-12-17 12:00 CET
+AGF Aarhus,Frederik Tingager,Difensore,Infortunato,Citato tra gli assenti da The Pundit (testo troncato in anteprima); da riverificare,N/D,N/D,N/D,The Pundit 17/12/2026,2026-12-17 12:00 CET
+Jablonec,Martin Cedidla,Difensore,Infortunato,Infortunio muscolare,N/D,N/D,N/D,PulseLiveScore/ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Jablonec,Kevin-Prince Milla,Attaccante,Infortunato,Gamba rotta; alcune fonti lo danno anche fuori lista,N/D,N/D,N/D,PulseLiveScore; ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Jablonec,Eduard Sobol,Difensore,Squalificato,Squalificato/fuori lista UEFA a seconda della fonte,N/D,N/D,N/D,ToffeeWeb/TheFootballFaithful 16/12/2026; PulseLiveScore,2026-12-17 12:00 CET
+Jablonec,Roman Horák,Centrocampista,Squalificato,Squalificato/fuori lista UEFA,N/D,N/D,N/D,ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Jablonec,Filip Vecheta,Attaccante,Squalificato,Squalificato/fuori lista UEFA,N/D,N/D,N/D,ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Jablonec,Hugo Ahl,N/D,Squalificato,Squalificato/fuori lista UEFA,N/D,N/D,N/D,ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Jablonec,Nassim Innocenti,Difensore,Squalificato,Squalificato/fuori lista UEFA,N/D,N/D,N/D,ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Jablonec,Michal Kukučka,N/D,Squalificato,Squalificato/non eleggibile,N/D,N/D,N/D,ToffeeWeb 16/12/2026; FootballScoreChat,2026-12-17 12:00 CET
+Jablonec,K. Karban,N/D,Infortunato,Infortunato (nome completo non reperito),N/D,N/D,N/D,ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Iberia 1999,Andria Bartishvili,N/D,Infortunato,Lesione legamentosa (sindesmosi) secondo FootballScoreChat,N/D,N/D,N/D,ToffeeWeb 16/12/2026; FootballScoreChat,2026-12-17 12:00 CET
+Iberia 1999,Giorgi Beridze,Attaccante,Squalificato,Squalificato/fuori lista UEFA,N/D,N/D,N/D,ToffeeWeb 16/12/2026,2026-12-17 12:00 CET
+Iberia 1999,Vakho Bedoshvili,N/D,Squalificato,Squalificato; PulseLiveScore lo dà inattivo/fuori lista,N/D,N/D,N/D,ToffeeWeb 16/12/2026; PulseLiveScore,2026-12-17 12:00 CET
+Iberia 1999,Giorgi Kobuladze,Difensore,In dubbio,"PulseLiveScore lo dà inattivo, ScoreBat lo mette titolare probabile: discrepanza",N/D,N/D,N/D,PulseLiveScore vs ScoreBat,2026-12-17 12:00 CET
+Kauno Žalgiris,Lirim Kastrati,Terzino,Squalificato,Espulso contro Egnatia la settimana precedente,N/D,N/D,N/D,Sports Mole (anteprima dic 2026); Bulinews 16/12/2026; Tipsters.net,2026-12-17 12:00 CET
+Kauno Žalgiris,Fedor Černych,Attaccante,Disponibile,"Capitano, ultima gara con il club prima della scadenza contrattuale a fine anno secondo Sports Mole",N/D,N/D,N/D,Sports Mole (anteprima dic 2026),2026-12-17 12:00 CET
+Friburgo,Derry Scherhant,Ala,Infortunato,"Infortunio a un dito del piede, rientro atteso dopo la pausa invernale",N/D,N/D,N/D,Sports Mole; Bulinews 16/12/2026,2026-12-17 12:00 CET
+Friburgo,Florent Muslija,Centrocampista offensivo,Infortunato,"Problema al ginocchio, assenza di lungo periodo/non in lista UEFA secondo Tipsters",N/D,N/D,N/D,Sports Mole; Bulinews 16/12/2026; Tipsters.net,2026-12-17 12:00 CET
+Friburgo,Igor Matanović,Attaccante,In dubbio,Sports Mole/Bulinews lo danno titolare; BananaGoal segnala problema al piede: discrepanza,N/D,N/D,N/D,Sports Mole; Bulinews 16/12/2026 vs BananaGoal 17/12/2026,2026-12-17 12:00 CET
+Pafos,Bruno,Difensore,Infortunato,Infortunio muscolare,N/D,N/D,N/D,Tipsters.net; FreeTips 15/12/2026,2026-12-17 12:00 CET
+Pafos,Ivan Šunjić,Centrocampista,Infortunato,Infortunio muscolare; CyprusNewsDigest cita Dragomir o Šunjić a seconda della fonte,N/D,N/D,N/D,Tipsters.net; CyprusNewsDigest 17/12/2026,2026-12-17 12:00 CET
+Pafos,Vlad Dragomir,Centrocampista,In dubbio,"In recupero, possibile convocazione ma improbabile titolare; altre fonti lo danno ancora fuori",N/D,N/D,N/D,Tipsters.net vs FreeTips 15/12/2026,2026-12-17 12:00 CET
+Pafos,Nikolas Ioannou,Difensore,In dubbio,In recupero; altre fonti lo danno ancora fuori,N/D,N/D,N/D,Tipsters.net vs FreeTips 15/12/2026,2026-12-17 12:00 CET
+Pafos,Jajá,Attaccante,Infortunato,Rottura del crociato secondo 7msport; FreeTips lo dà fuori per infortunio,N/D,N/D,N/D,FreeTips 15/12/2026; 7msport 17/12/2026,2026-12-17 12:00 CET
+Pafos,Nicolas Moumi Ngamaleu,Attaccante,Infortunato,Fuori per infortunio/non in lista a seconda della fonte,N/D,N/D,N/D,FreeTips 15/12/2026; Tipsters.net,2026-12-17 12:00 CET
+Pafos,Jay Gorter,Portiere,Infortunato,Citato tra gli infortunati da una sola fonte secondaria,N/D,N/D,N/D,DriftVortex (anteprima dic 2026),2026-12-17 12:00 CET
+Hearts,Ageu,Centrocampista,Infortunato,"Problema al polpaccio, fuori alcune settimane; inoltre non in lista Conference League",N/D,N/D,N/D,Edinburgh Evening News via The Celtic Star 15/12/2026; Sports Mole,2026-12-17 12:00 CET
+Hearts,Calvin Miller,Difensore,Infortunato,Infortunato,N/D,N/D,N/D,Sports Mole; Terrace90,2026-12-17 12:00 CET
+Hearts,Harry Milne,Difensore,Infortunato,Infortunato,N/D,N/D,N/D,Sports Mole; Terrace90,2026-12-17 12:00 CET
+Hearts,Stephen Kingsley,Difensore,Infortunato,Infortunato,N/D,N/D,N/D,Sports Mole; Terrace90,2026-12-17 12:00 CET
+Hearts,Craig Halkett,Difensore centrale,Infortunato,Infortunato/non in lista a seconda della fonte,N/D,N/D,N/D,Sports Mole; Tipsters.net,2026-12-17 12:00 CET
+Hearts,Oisin McEntee,Centrocampista/difensore,Disponibile,"Rientrato dopo infortunio al polpaccio, atteso in gruppo; minutaggio limitato 45-60' secondo Vrancken",N/D,N/D,N/D,Edinburgh Evening News via The Celtic Star/Terrace90,2026-12-17 12:00 CET
+Hearts,Tomas Magnusson,Centrocampista,In dubbio,50/50 per problema al polpaccio; una fonte lo dà squalificato: discrepanza,N/D,N/D,N/D,Edinburgh Evening News via Terrace90; Nerdytips,2026-12-17 12:00 CET
+Hearts,Sabri Guendouz,Centrocampista,In dubbio,"Problema alla schiena, atteso in viaggio ma da valutare",N/D,N/D,N/D,Edinburgh Evening News via Terrace90/Dave.sport,2026-12-17 12:00 CET
+Hearts,Rogers Mato,Attaccante,In dubbio,"Atteso recuperabile, da valutare",N/D,N/D,N/D,Edinburgh Evening News via Terrace90,2026-12-17 12:00 CET
+Hearts,Malachi Fagan-Walcott,Difensore,Squalificato,Non in lista UEFA (non infortunio): indisponibile per la gara europea,N/D,N/D,N/D,Terrace90; FreeTips 15/12/2026,2026-12-17 12:00 CET
+Hearts,Leart Kabashi,Centrocampista,Squalificato,Non in lista UEFA: indisponibile per la gara europea,N/D,N/D,N/D,FreeTips 15/12/2026; Tipsters.net,2026-12-17 12:00 CET
