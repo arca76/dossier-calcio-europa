@@ -14,69 +14,67 @@ Questo repository contiene, oltre all'xlsx, una copia in testo dei dati, in
 fedele dei fogli dell'xlsx; dove un dato manca è indicato `N/D`, mai una stima
 presentata come reale.
 
-## Stato: pilota — 17 dicembre 2026
+## Stato: pilota — 18 dicembre 2026
 
-- Partite: 61, del 17, 18 e 19 dicembre 2026 (18 + 7 + 36)
-  - UEFA Conference League: 18 (giornata 6, ultima della fase campionato,
-    17 dic tutte alle 21:00 CET; posizioni dopo 5 giornate, classifica
-    1-36 completa; nessun rinvio rilevato al 17 dic) — partite focus con
-    statistiche, forma, giocatori e probabili formazioni per le 36 squadre
-  - Domestiche 18 dic: 7 (Serie A Frosinone-Lazio e Lecce-Inter;
+- Partite: 81, del 18, 19 e 20 dicembre 2026 (7 + 36 + 38)
+  - Domestiche 18 dic (focus): 7 (Serie A Frosinone-Lazio e Lecce-Inter;
     Bundesliga Bayern Monaco-Werder Brema; Eredivisie Telstar-Willem II;
-    Pro League Anversa-OH Leuven; Süper Lig Kasımpaşa-Fenerbahçe e
-    Amedspor-Göztepe), posizioni dopo le giornate 12-14 dic
+    Pro League Anversa-OH Leuven; Süper Lig Amedspor-Göztepe e
+    Kasımpaşa-Fenerbahçe), con statistiche, forma, giocatori e probabili
+    formazioni per le 14 squadre
   - Domestiche 19 dic: 36 (Serie A 3, Premier League 5, La Liga 4,
     Bundesliga 5, Primeira Liga 2, Eredivisie 3, Pro League 4, Süper Lig 3,
-    Super League greca 3, Premiership scozzese 4), posizioni prima
-    dell'intera giornata in corso (anticipi del 18 dic esclusi)
-  - Champions League ed Europa League ferme fino al 19-21 gennaio 2027;
+    Super League greca 3, Premiership scozzese 4)
+  - Domestiche 20 dic: 38 (Serie A 5, Premier League 4, La Liga 5,
+    Bundesliga 3, Primeira Liga 3, Eredivisie 5, Pro League 4, Süper Lig 3,
+    Super League greca 4, Premiership scozzese 2)
+  - Posizioni prima dell'intera giornata in corso (anticipi esclusi e
+    dichiarati in Note); Champions League ed Europa League ferme fino al
+    19-21 gennaio 2027, Conference League fase campionato chiusa il 17 dic,
     Ligue 1 in pausa invernale fino al 2-3 gennaio 2027
-  - Recupero greco del 16 dic: Atromitos-AEK Atene 0-3 (AEK 2ª a 32 pt,
-    Atromitos 13ª a 7 pt)
   - Il dossier del 13 e del 14 dicembre non è stato prodotto per
     esaurimento dei crediti settimanali gratuiti; le rilevazioni di quei
     giorni mancano e non sono recuperabili (vedi `QUALITA_DATI`)
-- Copertura complessiva: 65%
-- Focus statistiche: le 18 partite di Conference League del 17 dicembre,
-  36 squadre (2 complete con xG non riverificato, 34 parziali con xG non
-  riverificato; xG per entrambe le squadre in 5 partite su 18, nessuna
-  squadra con xG verificato da seconda fonte). Le 43 domestiche 18-19 dic
-  hanno calendario e quote.
+- Copertura complessiva: 54%
+- Focus statistiche: le 7 partite del 18 dicembre, 14 squadre (9 complete
+  e verificate, 4 complete con xG non riverificato, 1 parziale con xG non
+  riverificato; xG per entrambe le squadre in 7 partite su 7). Le 74
+  domestiche 19-20 dic hanno calendario e quote.
 
 ## Fogli
 
 - `CAMPIONATI` — campionati coperti, divisione, stagione, stato del progetto
-- `PARTITE` — calendario 17-19 dicembre, stadio, posizioni e punti
-  (Conference League dopo 5 giornate; domestiche prima dell'intera
-  giornata in corso, anticipi esclusi e dichiarati in Note)
-- `STATISTICHE` — statistiche per squadra focus, con xG dove reperibile
-  (19/36 squadre), e colonna `Stato verifica statistiche`
-- `FORMA` — 180 partite effettive, ultime 5 ufficiali per ciascuna delle
-  36 squadre focus, con xG/xGA dove reperibili
-- `SINTESI_FORMA` — 36 sintesi di forma separate dalle partite
-- `GIOCATORI` — 693 record di giocatori: stato, infortuni e sostituti, dove
-  reperibile (503 fino al 16 dic + 190 nuovi per le squadre Conference
-  League, 5 esistenti aggiornati al 17 dic; discrepanze tra fonti registrate)
-- `PROBABILI_FORMAZIONI` — 36 probabili formazioni (squadre Conference
-  League) da fonti nominate aggiornate al 17 dic; le formazioni ufficiali
-  sono N/D, attese circa 1 ora prima del calcio d'inizio
-- `QUOTE` — 809 righe per 61 partite. Nella versione completa
+- `PARTITE` — calendario 18-20 dicembre, stadio, posizioni e punti
+  (domestiche prima dell'intera giornata in corso, anticipi esclusi e
+  dichiarati in Note)
+- `STATISTICHE` — statistiche per squadra focus, con xG (14/14 squadre) e
+  colonna `Stato verifica statistiche`
+- `FORMA` — 70 partite effettive, ultime 5 ufficiali per ciascuna delle
+  14 squadre focus, con xG/xGA dove reperibili
+- `SINTESI_FORMA` — 14 sintesi di forma separate dalle partite
+- `GIOCATORI` — 765 record di giocatori: stato, infortuni e sostituti, dove
+  reperibile (693 fino al 17 dic + 72 nuovi per le squadre focus del
+  18 dic, 19 esistenti aggiornati; discrepanze tra fonti registrate)
+- `PROBABILI_FORMAZIONI` — 14 probabili formazioni (squadre focus 18 dic)
+  da fonti nominate; le formazioni ufficiali sono N/D, attese circa 1 ora
+  prima del calcio d'inizio
+- `QUOTE` — 1233 righe per 81 partite. Nella versione completa
   (Telegram/locale): quota Back e Lay, importi disponibili, volume
   abbinato per selezione e spread da OddsPapi, Betfair Exchange
   internazionale (.com), in EUR. Nella versione pubblica di questo
   repository queste colonne sono `N/D` (vedi sotto). Il prezzo corrente
-  Arbworld è `N/D` (nessuna lettura Arbworld il 17 dic), così come
-  Moneyway. Overround 1X2 tra 100,16% e 104,90%. Mercati completi per
-  43 partite; solo 1X2 per 12 partite del 19 dic, 1X2+BTTS+handicap
-  asiatico per altre 6; volume abbinato €0,00 su tutte le selezioni 1X2
-  di Asteras Tripolis-PAOK e Beveren-Mechelen. Gol squadra: assente nel
-  feed per tutte le 61 partite. Il volume abbinato OddsPapi è per singola
-  selezione: non va sommato sulle 3 selezioni 1X2
-- `STORICO_QUOTE` — 728 righe, solo 1X2 delle partite rilevate in due
-  giorni consecutivi, non tutte le quote. Il 17 dicembre aggiunte 75
-  righe (25 partite, rilevazione 1 del 16 dic e rilevazione 2 del 17 dic
+  Arbworld è `N/D` (nessuna lettura Arbworld il 18 dic), così come
+  Moneyway. Overround 1X2 tra 100,13% e 108,46% (7 partite sopra 105%,
+  mercati sottili, valori come rilevati). Mercati completi per 63
+  partite; solo 1X2 per 18 partite del 20 dic. Gol squadra: presente
+  solo per 9 partite del 19 dic (Premier League e La Liga). Il volume
+  abbinato OddsPapi è per singola selezione: non va sommato sulle
+  3 selezioni 1X2
+- `STORICO_QUOTE` — 857 righe, solo 1X2 delle partite rilevate in due
+  giorni consecutivi, non tutte le quote. Il 18 dicembre aggiunte 129
+  righe (43 partite, rilevazione 1 del 17 dic e rilevazione 2 del 18 dic
   ore 12:00). Nella versione pubblica le rilevazioni OddsPapi sono `N/D`;
-  le 38 righe Arbworld restano
+  le rilevazioni Arbworld dell'8 dic restano
 - `FONTI` — fonti usate e periodo di riferimento
 - `QUALITA_DATI` — dati mancanti, problemi e correzioni
 - `COPERTURA` — copertura per competizione
@@ -87,12 +85,12 @@ Le quote Back/Lay, gli importi disponibili e il volume abbinato di questo
 dossier vengono da OddsPapi e sono Betfair Exchange internazionale (.com),
 NON Betfair Italia (.it) e NON eseguibili su .it. Gli importi sono in EUR.
 La commissione Betfair .it di Arca (5% sulla vincita) non è nel dato API.
-Il controllo diretto su betfair.it del 17 dic 2026 (tentativo 12:03 CET,
-senza login, per Ajax-Getafe, Panathinaikos-Brighton e Roma-Juventus) non
-è stato possibile: il sito era irraggiungibile dalla rotta di rete
-disponibile (pagina "Restricted"), quindi i prezzi .it sono `N/D` e la
-divergenza .it/.com non è misurabile per questa rilevazione. Dettagli nel
-foglio `QUALITA_DATI`.
+Il controllo diretto su betfair.it del 18 dic 2026 (tentativo 12:05-12:06
+CET, senza login, per Lecce-Inter, Bayern Monaco-Werder Brema e
+Roma-Juventus) non è stato possibile: il sito era irraggiungibile dalla
+rotta di rete disponibile (pagina "Restricted"), quindi i prezzi .it sono
+`N/D` e la divergenza .it/.com non è misurabile per questa rilevazione.
+Dettagli nel foglio `QUALITA_DATI`.
 
 Arbworld non espone quote Back e Lay separate, né importi disponibili, né
 spread. Il prezzo Arbworld è un prezzo corrente unico, da non etichettare
