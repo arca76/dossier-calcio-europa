@@ -1,181 +1,71 @@
 Squadra,Data,Avversario,Competizione,Risultato,Casa/Trasferta,Gol fatti,Gol subiti,xG,xGA,Fonte / Note
-AGF Aarhus,2026-11-29,Silkeborg,Superliga,3-0 V,Trasferta,3,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-AGF Aarhus,2026-12-02,Brabrand IF,DBU Pokalen,2-2 P,Trasferta,2,2,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-AGF Aarhus,2026-12-05,Randers FC,Superliga,2-2 P,Casa,2,2,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-AGF Aarhus,2026-12-10,Twente,Conference League,1-0 V,Casa,1,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-AGF Aarhus,2026-12-13,Brabrand IF,DBU Pokalen,4-0 V,Casa,4,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Ajax,2026-11-29,Feyenoord,Eredivisie,1-1 P,Trasferta,1,1,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Ajax,2026-12-03,Den Bosch,KNVB Beker,5-2 V,Casa,5,2,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Ajax,2026-12-06,Utrecht,Eredivisie,4-0 V,Casa,4,0,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Ajax,2026-12-10,St. Truiden,Conference League,0-2 S,Trasferta,0,2,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Ajax,2026-12-13,Cambuur,Eredivisie,2-1 V,Casa,2,1,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Atalanta,2026-11-26,Borac Banja Luka,Conference League,3-2 V,Trasferta,3,2,2.78,1.56,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: statz.ai (fornitore non dichiarato, non riverificato)"
-Atalanta,2026-11-30,Lecce,Serie A,2-1 V,Trasferta,2,1,1.8,1.67,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: statz.ai (fornitore non dichiarato, non riverificato)"
-Atalanta,2026-12-06,Lazio,Serie A,2-2 P,Trasferta,2,2,1.97,1.07,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: statz.ai (fornitore non dichiarato, non riverificato)"
-Atalanta,2026-12-10,Riga FC,Conference League,6-1 V,Trasferta,6,1,3.65,1.98,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: statz.ai (fornitore non dichiarato, non riverificato)"
-Atalanta,2026-12-14,Genoa,Serie A,3-0 V,Casa,3,0,2.89,0.99,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: statz.ai (fornitore non dichiarato, non riverificato)"
-Borac Banja Luka,2026-11-29,FK Sarajevo,Premijer Liga,3-2 V,Casa,3,2,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Borac Banja Luka,2026-12-02,Zrinjski Mostar,Premijer Liga,1-1 P,Trasferta,1,1,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Borac Banja Luka,2026-12-06,Široki Brijeg,Premijer Liga,1-0 V,Casa,1,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Borac Banja Luka,2026-12-10,Hearts,Conference League,0-1 S,Trasferta,0,1,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Borac Banja Luka,2026-12-13,BSK Banja Luka,Premijer Liga,1-0 V,Trasferta,1,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Braga,2026-11-26,KuPS,Conference League,4-0 V,Casa,4,0,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Braga,2026-11-30,Casa Pia,Primeira Liga,1-1 P,Trasferta,1,1,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Braga,2026-12-05,Arouca,Primeira Liga,3-2 V,Casa,3,2,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Braga,2026-12-10,Brann,Conference League,0-1 S,Trasferta,0,1,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Braga,2026-12-14,Benfica,Primeira Liga,2-3 S,Trasferta,2,3,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Brann,2026-11-26,AGF Aarhus,Conference League,1-4 S,Casa,1,4,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Brann,2026-11-29,Kristiansund,Eliteserien,2-0 V,Casa,2,0,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Brann,2026-12-06,Sarpsborg 08,Eliteserien,2-3 S,Trasferta,2,3,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Brann,2026-12-10,Braga,Conference League,1-0 V,Casa,1,0,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Brann,2026-12-13,Aalesund,Eliteserien,0-2 S,Casa,0,2,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Brighton,2026-11-29,Newcastle,Premier League,0-1 S,Casa,0,1,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Brighton,2026-12-02,Bournemouth,Premier League,0-0 P,Trasferta,0,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Brighton,2026-12-05,Nottingham Forest,Premier League,0-0 P,Trasferta,0,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Brighton,2026-12-10,Monaco,Conference League,2-2 P,Casa,2,2,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Brighton,2026-12-13,Everton,Premier League,2-1 V,Casa,2,1,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-CSKA Sofia,2026-11-22,Botev Plovdiv,First League,3-3 P,Trasferta,3,3,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-CSKA Sofia,2026-11-26,Trabzonspor,Conference League,1-2 S,Casa,1,2,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-CSKA Sofia,2026-12-05,Septemvri Sofia,First League,1-0 V,Casa,1,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-CSKA Sofia,2026-12-10,KuPS,Conference League,1-0 V,Trasferta,1,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-CSKA Sofia,2026-12-14,Slavia Sofia,Coppa di Bulgaria,4-0 V,Trasferta,4,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Copenaghen,2026-11-29,Midtjylland,Superliga,0-0 P,Casa,0,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Copenaghen,2026-12-02,Midtjylland,DBU Pokalen,0-2 S,Casa,0,2,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Copenaghen,2026-12-06,AC Horsens,Superliga,2-2 P,Trasferta,2,2,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Copenaghen,2026-12-10,Lugano,Conference League,1-1 P,Casa,1,1,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Copenaghen,2026-12-13,Midtjylland,DBU Pokalen,0-3 S,Trasferta,0,3,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Egnatia,2026-11-29,AF Elbasani,Superliga,2-1 V,Casa,2,1,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Egnatia,2026-12-03,Partizani Tirana,Superliga,3-0 V,Trasferta,3,0,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Egnatia,2026-12-06,Laçi,Superliga,0-0 P,Casa,0,0,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Egnatia,2026-12-10,Kauno Žalgiris,Conference League,3-1 V,Casa,3,1,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Egnatia,2026-12-13,Vllaznia Shkodër,Superliga,2-2 P,Trasferta,2,2,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Friburgo,2026-11-29,RB Lipsia,Bundesliga,2-2 P,Casa,2,2,N/D,N/D,FotMob/PitchLab; xG partita N/D (nessuna fonte nominata affidabile reperita)
-Friburgo,2026-12-02,Kaiserslautern,DFB-Pokal,2-1 V,Trasferta,2,1,N/D,N/D,FotMob/PitchLab; xG partita N/D (nessuna fonte nominata affidabile reperita)
-Friburgo,2026-12-05,Hoffenheim,Bundesliga,1-1 P,Casa,1,1,N/D,N/D,FotMob/PitchLab; xG partita N/D (nessuna fonte nominata affidabile reperita)
-Friburgo,2026-12-10,Panathinaikos,Conference League,2-1 V,Casa,2,1,N/D,N/D,FotMob/PitchLab; xG partita N/D (nessuna fonte nominata affidabile reperita)
-Friburgo,2026-12-13,Mainz 05,Bundesliga,4-1 V,Trasferta,4,1,N/D,N/D,FotMob/PitchLab; xG partita N/D (nessuna fonte nominata affidabile reperita)
-Gent,2026-11-22,SK Beveren,Jupiler Pro League,0-1 S,Trasferta,0,1,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Gent,2026-11-26,Crvena Zvezda,Conference League,1-1 P,Casa,1,1,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Gent,2026-11-29,Union St. Gilloise,Jupiler Pro League,1-3 S,Trasferta,1,3,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Gent,2026-12-10,Thun,Conference League,3-2 V,Trasferta,3,2,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Gent,2026-12-13,St. Truiden,Jupiler Pro League,2-2 P,Casa,2,2,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Getafe,2026-11-30,Espanyol,La Liga,0-0 P,Trasferta,0,0,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Getafe,2026-12-03,Real Ávila,Copa del Rey,0-1 S,Trasferta,0,1,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Getafe,2026-12-06,Valencia,La Liga,0-3 S,Casa,0,3,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Getafe,2026-12-10,Inter Club d'Escaldes,Conference League,4-1 V,Casa,4,1,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Getafe,2026-12-13,Real Sociedad,La Liga,0-2 S,Trasferta,0,2,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Hajduk Split,2026-11-26,Sint-Truiden,Conference League,0-2 S,Casa,0,2,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Hajduk Split,2026-11-29,Rudeš,HNL,4-1 V,Casa,4,1,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Hajduk Split,2026-12-02,Slavonija Požega,Coppa di Croazia,4-0 V,Trasferta,4,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Hajduk Split,2026-12-10,Nordsjælland,Conference League,0-4 S,Casa,0,4,0.11,2.12,"xG Sportytrader anteprima 15/12/2026, non riverificato"
-Hajduk Split,2026-12-13,Rijeka,HNL,0-2 S,Casa,0,2,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Hearts,2026-11-29,Celtic,Premiership,3-1 V,Casa,3,1,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Hearts,2026-12-02,Aberdeen,Premiership,4-1 V,Casa,4,1,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Hearts,2026-12-05,St. Mirren,Premiership,5-0 V,Trasferta,5,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Hearts,2026-12-10,Borac Banja Luka,Conference League,1-0 V,Casa,1,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Hearts,2026-12-13,Motherwell,Premiership,3-0 V,Casa,3,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Iberia 1999,2026-11-21,Samgurali,Erovnuli Liga,1-0 V,Trasferta,1,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Iberia 1999,2026-11-26,Getafe,Conference League,1-0 V,Casa,1,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Iberia 1999,2026-12-01,Dinamo Batumi,Erovnuli Liga,0-0 P,Casa,0,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Iberia 1999,2026-12-05,Rustavi,Erovnuli Liga,0-3 S,Casa,0,3,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Iberia 1999,2026-12-10,Crvena Zvezda,Conference League,0-1 S,Casa,0,1,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Inter Club d'Escaldes,2026-11-26,FC Copenhagen,Conference League,2-0 V,Casa,2,0,N/D,N/D,"SportyTrader/DailySports/Global Sports Archive; esclusa gara Getafe 10/12? No: vedi nota - ultime 5 ufficiali includono Getafe, correzione in note; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Inter Club d'Escaldes,2026-11-29,Casa de Portugal,Primera Divisió,1-1 P,Casa,1,1,N/D,N/D,"SportyTrader/DailySports/Global Sports Archive; esclusa gara Getafe 10/12? No: vedi nota - ultime 5 ufficiali includono Getafe, correzione in note; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Inter Club d'Escaldes,2026-12-06,FC Santa Coloma,Primera Divisió,0-2 S,Casa,0,2,N/D,N/D,"SportyTrader/DailySports/Global Sports Archive; esclusa gara Getafe 10/12? No: vedi nota - ultime 5 ufficiali includono Getafe, correzione in note; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Inter Club d'Escaldes,2026-12-10,Getafe,Conference League,1-4 S,Trasferta,1,4,N/D,N/D,"SportyTrader/DailySports/Global Sports Archive; esclusa gara Getafe 10/12? No: vedi nota - ultime 5 ufficiali includono Getafe, correzione in note; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Inter Club d'Escaldes,2026-12-12,CE Carroi,Primera Divisió,3-1 V,Trasferta,3,1,N/D,N/D,"SportyTrader/DailySports/Global Sports Archive; esclusa gara Getafe 10/12? No: vedi nota - ultime 5 ufficiali includono Getafe, correzione in note; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Jablonec,2026-11-21,Artis Brno,Chance Liga,1-3 S,Trasferta,1,3,N/D,N/D,"DuckyOdds/SportyTrader; Bohemians 13/12 rinviata per campo impraticabile (CzechLeague/iSport 13/12), alcune fonti danno erroneamente 0-0; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Jablonec,2026-11-26,Lugano,Conference League,2-0 V,Casa,2,0,N/D,N/D,"DuckyOdds/SportyTrader; Bohemians 13/12 rinviata per campo impraticabile (CzechLeague/iSport 13/12), alcune fonti danno erroneamente 0-0; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Jablonec,2026-11-29,Pardubice,Chance Liga,1-0 V,Casa,1,0,N/D,N/D,"DuckyOdds/SportyTrader; Bohemians 13/12 rinviata per campo impraticabile (CzechLeague/iSport 13/12), alcune fonti danno erroneamente 0-0; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Jablonec,2026-12-05,Slovácko,Chance Liga,2-1 V,Trasferta,2,1,N/D,N/D,"DuckyOdds/SportyTrader; Bohemians 13/12 rinviata per campo impraticabile (CzechLeague/iSport 13/12), alcune fonti danno erroneamente 0-0; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Jablonec,2026-12-10,Trabzonspor,Conference League,0-2 S,Trasferta,0,2,N/D,N/D,"DuckyOdds/SportyTrader; Bohemians 13/12 rinviata per campo impraticabile (CzechLeague/iSport 13/12), alcune fonti danno erroneamente 0-0; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Kairat Almaty,2026-10-25,Aktobe,Premier League Kazakistan,2-2 P,Trasferta,2,2,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Kairat Almaty,2026-10-31,Altay Oskemen,Premier League Kazakistan,1-1 P,Casa,1,1,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Kairat Almaty,2026-11-05,Atalanta,Conference League,1-1 P,Trasferta,1,1,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Kairat Almaty,2026-11-26,Mjällby,Conference League,1-0 V,Casa,1,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Kairat Almaty,2026-12-10,Universitatea Craiova,Conference League,0-3 S,Casa,0,3,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Kauno Žalgiris,2026-10-31,Hegelmann,A Lyga,4-1 V,Trasferta,4,1,N/D,N/D,FotMob/PitchLab; amichevole KuPS 3/12 (1-2) esclusa perché non ufficiale; xG partita N/D (nessuna fonte nominata affidabile reperita)
-Kauno Žalgiris,2026-11-05,Lugano,Conference League,0-3 S,Trasferta,0,3,N/D,N/D,FotMob/PitchLab; amichevole KuPS 3/12 (1-2) esclusa perché non ufficiale; xG partita N/D (nessuna fonte nominata affidabile reperita)
-Kauno Žalgiris,2026-11-08,TransINVEST Vilnius,A Lyga,1-4 S,Trasferta,1,4,N/D,N/D,FotMob/PitchLab; amichevole KuPS 3/12 (1-2) esclusa perché non ufficiale; xG partita N/D (nessuna fonte nominata affidabile reperita)
-Kauno Žalgiris,2026-11-26,Riga FC,Conference League,2-0 V,Casa,2,0,N/D,N/D,FotMob/PitchLab; amichevole KuPS 3/12 (1-2) esclusa perché non ufficiale; xG partita N/D (nessuna fonte nominata affidabile reperita)
-Kauno Žalgiris,2026-12-10,Egnatia,Conference League,1-3 S,Trasferta,1,3,N/D,N/D,FotMob/PitchLab; amichevole KuPS 3/12 (1-2) esclusa perché non ufficiale; xG partita N/D (nessuna fonte nominata affidabile reperita)
-KuPS,2026-10-22,Borac Banja Luka,Conference League,0-2 S,Trasferta,0,2,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-KuPS,2026-11-05,Gent,Conference League,0-0 P,Casa,0,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-KuPS,2026-11-08,Inter Turku,Veikkausliiga,0-2 S,Casa,0,2,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-KuPS,2026-11-26,Braga,Conference League,0-4 S,Trasferta,0,4,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-KuPS,2026-12-10,CSKA Sofia,Conference League,0-1 S,Casa,0,1,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Lincoln Red Imps,2026-11-26,Egnatia,Conference League,1-2 S,Trasferta,1,2,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Lincoln Red Imps,2026-11-29,Europa Point,Gibraltar Football League,0-1 S,Trasferta,0,1,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Lincoln Red Imps,2026-12-04,Glacis United,Gibraltar Football League,2-0 V,Casa,2,0,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Lincoln Red Imps,2026-12-10,Midtjylland,Conference League,0-4 S,Casa,0,4,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Lincoln Red Imps,2026-12-13,St Joseph's,Gibraltar Football League,0-0 P,Trasferta,0,0,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Lugano,2026-11-29,Luzern,Swiss Super League,2-2 P,Trasferta,2,2,1.87,2.08,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: Forepitch (fornitore non dichiarato, non riverificato)"
-Lugano,2026-12-02,St. Gallen,Coppa Svizzera,2-1 V,Trasferta,2,1,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Lugano,2026-12-05,FC Zürich,Swiss Super League,1-1 P,Trasferta,1,1,2.17,1.66,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: Forepitch (fornitore non dichiarato, non riverificato)"
-Lugano,2026-12-10,FC København,Conference League,1-1 P,Trasferta,1,1,0.65,1.31,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: Forepitch (fornitore non dichiarato, non riverificato)"
-Lugano,2026-12-13,Thun,Swiss Super League,2-1 V,Casa,2,1,2.05,1.04,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: Forepitch (fornitore non dichiarato, non riverificato)"
-Midtjylland,2026-11-29,Copenaghen,Superliga,0-0 P,Trasferta,0,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Midtjylland,2026-12-02,Copenaghen,DBU Pokalen,2-0 V,Trasferta,2,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Midtjylland,2026-12-06,Silkeborg,Superliga,3-1 V,Casa,3,1,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Midtjylland,2026-12-10,Lincoln Red Imps,Conference League,4-0 V,Trasferta,4,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Midtjylland,2026-12-13,Copenaghen,DBU Pokalen,3-0 V,Casa,3,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Mjällby,2026-11-08,Brommapojkarna,Allsvenskan,0-0 P,Trasferta,0,0,0.47,1.33,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: Forepitch (fornitore non dichiarato, non riverificato)"
-Mjällby,2026-11-21,Malmö FF,Allsvenskan,1-1 P,Casa,1,1,0.59,1.12,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: Forepitch (fornitore non dichiarato, non riverificato)"
-Mjällby,2026-11-26,Kairat Almaty,Conference League,0-1 S,Trasferta,0,1,1.95,0.84,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: Forepitch (fornitore non dichiarato, non riverificato)"
-Mjällby,2026-11-29,Halmstad,Allsvenskan,1-2 S,Trasferta,1,2,0.34,1.74,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: Forepitch (fornitore non dichiarato, non riverificato)"
-Mjällby,2026-12-10,Pafos,Conference League,0-1 S,Casa,0,1,1.23,1.5,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: Forepitch (fornitore non dichiarato, non riverificato)"
-Monaco,2026-11-26,Hearts,Conference League,3-2 V,Trasferta,3,2,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Monaco,2026-11-29,Lyon,Ligue 1,3-1 V,Trasferta,3,1,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Monaco,2026-12-05,Angers,Ligue 1,2-1 V,Casa,2,1,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Monaco,2026-12-10,Brighton,Conference League,2-2 P,Trasferta,2,2,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Monaco,2026-12-13,Rennes,Ligue 1,2-4 S,Trasferta,2,4,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-Nordsjælland,2026-11-30,OB Odense,Superliga,1-2 S,Trasferta,1,2,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Nordsjælland,2026-12-03,Lyngby,DBU Pokalen,0-4 S,Trasferta,0,4,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Nordsjælland,2026-12-06,Lyngby,Superliga,0-0 P,Casa,0,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Nordsjælland,2026-12-10,Hajduk Split,Conference League,4-0 V,Trasferta,4,0,2.12,0.11,"xG Sportytrader anteprima 15/12/2026 (Hajduk 0,11 - Nordsjælland 2,12), non riverificato"
-Nordsjælland,2026-12-14,Lyngby,DBU Pokalen,2-3 S,Casa,2,3,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Pafos,2026-11-29,Aris Limassol,First Division,0-1 S,Casa,0,1,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Pafos,2026-12-03,Omonia Nicosia,First Division,0-0 P,Trasferta,0,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Pafos,2026-12-06,Krasava Ypsonas,First Division,2-0 V,Casa,2,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Pafos,2026-12-10,Mjällby,Conference League,1-0 V,Trasferta,1,0,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Pafos,2026-12-14,Karmiotissa,First Division,7-1 V,Casa,7,1,N/D,N/D,"Risultati concordi su almeno due fonti tra DuckyOdds, ScoreBat, FotMob, PitchLab, SportyTrader (dic 2026); xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Panathinaikos,2026-11-29,Atromitos,Super League Grecia,4-0 V,Trasferta,4,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Panathinaikos,2026-12-02,Olympiacos,Coppa di Grecia,0-3 S,Trasferta,0,3,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Panathinaikos,2026-12-06,Aris Salonicco,Super League Grecia,2-0 V,Casa,2,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Panathinaikos,2026-12-10,Friburgo,Conference League,1-2 S,Trasferta,1,2,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Panathinaikos,2026-12-13,PAOK,Super League Grecia,2-1 V,Trasferta,2,1,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Riga FC,2026-11-01,Ogre United,Virslīga,0-0 P,Trasferta,0,0,N/D,N/D,"DuckyOdds/ScoreAxis 17/12/2026; inclusa Coppa 20/11, alcune fonti la omettono e inseriscono Riga-RFS 0-0 dell'8/11; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Riga FC,2026-11-05,Jablonec,Conference League,1-1 P,Casa,1,1,N/D,N/D,"DuckyOdds/ScoreAxis 17/12/2026; inclusa Coppa 20/11, alcune fonti la omettono e inseriscono Riga-RFS 0-0 dell'8/11; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Riga FC,2026-11-20,Auda,Coppa di Lettonia,0-2 S,Trasferta,0,2,N/D,N/D,"DuckyOdds/ScoreAxis 17/12/2026; inclusa Coppa 20/11, alcune fonti la omettono e inseriscono Riga-RFS 0-0 dell'8/11; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Riga FC,2026-11-26,Kauno Žalgiris,Conference League,0-2 S,Trasferta,0,2,N/D,N/D,"DuckyOdds/ScoreAxis 17/12/2026; inclusa Coppa 20/11, alcune fonti la omettono e inseriscono Riga-RFS 0-0 dell'8/11; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Riga FC,2026-12-10,Atalanta,Conference League,1-6 S,Casa,1,6,N/D,N/D,"DuckyOdds/ScoreAxis 17/12/2026; inclusa Coppa 20/11, alcune fonti la omettono e inseriscono Riga-RFS 0-0 dell'8/11; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-St. Truiden,2026-11-26,Hajduk Split,Conference League,2-0 V,Trasferta,2,0,1.65,1.22,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: Forepitch (fornitore non dichiarato, non riverificato)"
-St. Truiden,2026-11-29,Genk,Jupiler Pro League,3-3 P,Casa,3,3,1.96,1.36,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: Forepitch (fornitore non dichiarato, non riverificato)"
-St. Truiden,2026-12-05,Charleroi,Coppa del Belgio,1-2 S,Trasferta,1,2,N/D,N/D,Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026)
-St. Truiden,2026-12-10,Ajax,Conference League,2-0 V,Casa,2,0,1.89,1.46,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: Forepitch (fornitore non dichiarato, non riverificato)"
-St. Truiden,2026-12-13,Gent,Jupiler Pro League,2-2 P,Trasferta,2,2,1.33,0.59,"Risultato: PreviaXI/DuckyOdds/FotMob/PitchLab/Transfermarkt concordi (17/12/2026); xG partita: Forepitch (fornitore non dichiarato, non riverificato)"
-Stella Rossa,2026-11-26,Gent,Conference League,1-1 P,Trasferta,1,1,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Stella Rossa,2026-11-29,Novi Pazar,SuperLiga Serbia,3-0 V,Trasferta,3,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Stella Rossa,2026-12-02,Sloven Ruma,Coppa di Serbia,3-2 V,Trasferta,3,2,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Stella Rossa,2026-12-05,Železničar Pančevo,SuperLiga Serbia,3-0 V,Casa,3,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Stella Rossa,2026-12-10,Iberia 1999,Conference League,1-0 V,Trasferta,1,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Thun,2026-11-29,St. Gallen,Super League,2-0 V,Casa,2,0,N/D,N/D,"DuckyOdds/Statarea; Coppa 2/12: 2-2 nei regolamentari, 3-2 dopo supplementari secondo Statarea/DailySports; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Thun,2026-12-02,Yverdon-Sport,Coppa Svizzera,3-2 V,Trasferta,3,2,N/D,N/D,"DuckyOdds/Statarea; Coppa 2/12: 2-2 nei regolamentari, 3-2 dopo supplementari secondo Statarea/DailySports; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Thun,2026-12-05,Luzern,Super League,3-3 P,Casa,3,3,N/D,N/D,"DuckyOdds/Statarea; Coppa 2/12: 2-2 nei regolamentari, 3-2 dopo supplementari secondo Statarea/DailySports; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Thun,2026-12-10,Gent,Conference League,2-3 S,Casa,2,3,N/D,N/D,"DuckyOdds/Statarea; Coppa 2/12: 2-2 nei regolamentari, 3-2 dopo supplementari secondo Statarea/DailySports; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Thun,2026-12-13,Lugano,Super League,1-2 S,Trasferta,1,2,N/D,N/D,"DuckyOdds/Statarea; Coppa 2/12: 2-2 nei regolamentari, 3-2 dopo supplementari secondo Statarea/DailySports; xG partita N/D (nessuna fonte nominata affidabile reperita)"
-Trabzonspor,2026-11-26,CSKA Sofia,Conference League,2-1 V,Trasferta,2,1,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Trabzonspor,2026-11-30,Göztepe,Süper Lig,1-0 V,Trasferta,1,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Trabzonspor,2026-12-06,Çorum FK,Süper Lig,3-0 V,Casa,3,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Trabzonspor,2026-12-10,Jablonec,Conference League,2-0 V,Casa,2,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Trabzonspor,2026-12-13,Fenerbahçe,Süper Lig,1-3 S,Trasferta,1,3,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Twente,2026-11-26,Friburgo,Conference League,1-2 S,Trasferta,1,2,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Twente,2026-11-29,NEC Nijmegen,Eredivisie,1-0 V,Trasferta,1,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Twente,2026-12-02,Fortuna Sittard,KNVB Beker,0-1 S,Trasferta,0,1,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Twente,2026-12-06,Go Ahead Eagles,Eredivisie,2-3 S,Trasferta,2,3,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Twente,2026-12-10,Aarhus,Conference League,0-1 S,Trasferta,0,1,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Universitatea Craiova,2026-11-26,Brighton,Conference League,0-4 S,Trasferta,0,4,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Universitatea Craiova,2026-11-30,Dinamo Bucarest,Liga I,3-1 V,Casa,3,1,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Universitatea Craiova,2026-12-03,Dinamo Bucarest,Coppa di Romania,3-0 V,Casa,3,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Universitatea Craiova,2026-12-06,Petrolul Ploiești,Liga I,1-0 V,Trasferta,1,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
-Universitatea Craiova,2026-12-10,Kairat Almaty,Conference League,3-0 V,Trasferta,3,0,N/D,N/D,"Risultati da fonti concordanti (Sportytrader/FotMob/UEFA.com/Sports Mole, rilevati 17/12/2026); xG partita N/D salvo nota in note"
+Amedspor,2026-11-21,Çaykur Rizespor,Süper Lig,0-2 P,Casa,0,2,0.58,0.94,PitchLab/SofaScore; xG Sportmetrics
+Amedspor,2026-11-28,Gaziantep FK,Süper Lig,2-1 V,Trasferta,2,1,1.34,1.64,PitchLab/SofaScore; xG Sportmetrics/xgEdge (Gaziantep xG 1.64-1.83 secondo fonte)
+Amedspor,2026-12-02,Karşıyaka,Türkiye Kupası,3-0 V,Casa,3,0,N/D,N/D,"PitchLab (Coppa, 4o turno); xG non reperito da fonte nominata"
+Amedspor,2026-12-05,Alanyaspor,Süper Lig,1-1 S,Casa,1,1,1.81,0.75,PitchLab; xG Sportmetrics
+Amedspor,2026-12-11,Çorum FK,Süper Lig,4-0 V,Trasferta,4,0,2.37,1.03,PitchLab/SofaScore; xG FotMob via xG Lab 13/12/2026
+Anversa,2026-11-07,Lommel SK,Pro League,2-2 P,Casa,2,2,3.02,2.17,Risultato FotMob; xG/xGA serie xgEdge/TheStatsAPI via Forepitch (altri fornitori danno valori diversi)
+Anversa,2026-11-21,Zulte Waregem,Pro League,2-2 P,Trasferta,2,2,1.12,3.92,Risultato FotMob; xG/xGA xgEdge/TheStatsAPI (concordanti PredictStats/PhantomStat)
+Anversa,2026-11-29,Anderlecht,Pro League,0-1 S,Casa,0,1,0.2,1.59,Risultato FotMob; xG/xGA xgEdge/TheStatsAPI (concordanti Flashscore/PredictStats)
+Anversa,2026-12-06,OH Leuven,Coppa del Belgio (ottavi),1-2 S,Casa,1,2,N/D,N/D,Risultato FotMob; xG di Coppa non reperito da fonte nominata concordante
+Anversa,2026-12-12,RAAL La Louvière,Pro League,2-2 P,Trasferta,2,2,2.02,0.68,"Risultato FotMob; xG/xGA xgEdge/TheStatsAPI, lettura provvisoria 15/12/2026"
+Bayern Monaco,2026-11-28,Hamburger SV,Bundesliga,0-0 S,Trasferta,0,0,N/D,N/D,Global Sports Archive/UniqueScores; xG non reperito
+Bayern Monaco,2026-12-01,Hertha BSC,DFB-Pokal,6-1 V,Casa,6,1,N/D,N/D,Global Sports Archive/UniqueScores; xG non reperito
+Bayern Monaco,2026-12-04,SC Paderborn 07,Bundesliga,1-0 V,Casa,1,0,2.52,2.34,Global Sports Archive/UniqueScores; Moneyball xG partita
+Bayern Monaco,2026-12-08,Slavia Praha,UEFA Champions League,3-5 P,Casa,3,5,N/D,N/D,Global Sports Archive/UniqueScores; xG non reperito da fonte nominata
+Bayern Monaco,2026-12-13,TSG Hoffenheim,Bundesliga,1-3 P,Trasferta,1,3,0.95,4.09,Global Sports Archive/UniqueScores risultato; Moneyball xG partita
+Fenerbahçe,2026-11-25,Shakhtar Donetsk,Champions League,1-0 V,Trasferta,1,0,1.69,0.5,PulseLiveScore risultato; xG Forepitch
+Fenerbahçe,2026-11-29,Erzurumspor FK,Süper Lig,3-0 V,Casa,3,0,3.41,0.07,PulseLiveScore/Ajansspor risultato; xG Forepitch
+Fenerbahçe,2026-12-05,İstanbul Başakşehir,Süper Lig,2-2 S,Trasferta,2,2,3.08,1.99,PulseLiveScore/Ajansspor risultato; xG Forepitch
+Fenerbahçe,2026-12-09,LASK Linz,Champions League,2-2 S,Trasferta,2,2,2.54,1.95,PulseLiveScore risultato; xG Forepitch
+Fenerbahçe,2026-12-13,Trabzonspor,Süper Lig,3-1 V,Casa,3,1,2.56,0.94,"PulseLiveScore/Ajansspor risultato; xG Forepitch, concordante SportMetrics/GoalSoon 2.56-0.94"
+Frosinone,2026-11-07,Cagliari,Serie A,0-1 P,Trasferta,0,1,2.3,0.97,FotMob/Sky Sports; xG TheFootballTube
+Frosinone,2026-11-22,Milan,Serie A,1-5 P,Trasferta,1,5,1.09,2.58,FotMob/Sky Sports; xG TheFootballTube
+Frosinone,2026-11-28,Parma,Serie A,3-0 V,Casa,3,0,2.05,0.68,"FotMob/Sky Sports; xG TheFootballTube. Nota: DAZN 18/12 scrive erroneamente 4-0, smentito da FotMob/Sky/StatsNext"
+Frosinone,2026-12-05,Inter,Serie A,4-4 S,Casa,4,4,2.36,2.5,FotMob/Sky Sports; xG TheFootballTube
+Frosinone,2026-12-11,Udinese,Serie A,3-2 V,Trasferta,3,2,2.11,1.12,FotMob/Sky Sports risultati; xG TheFootballTube (agg. 12/12/2026)
+Göztepe,2026-11-22,Erzurumspor FK,Süper Lig,1-0 V,Trasferta,1,0,2.01,0.95,PitchLab; xG Sportmetrics/PredictStats (TifoLab xGA 0.97)
+Göztepe,2026-11-30,Trabzonspor,Süper Lig,0-1 P,Casa,0,1,1.33,0.79,PitchLab/SofaScore; xG TifoLab
+Göztepe,2026-12-03,Talasgücü Belediyespor,Türkiye Kupası,3-2 V,Casa,3,2,N/D,N/D,"PitchLab (Coppa, 4o turno); xG non reperito da fonte nominata"
+Göztepe,2026-12-07,Kasımpaşa,Süper Lig,1-1 S,Trasferta,1,1,1.42,0.66,PitchLab; xG Sportmetrics (TifoLab 1.43-0.70)
+Göztepe,2026-12-13,Konyaspor,Süper Lig,3-1 V,Casa,3,1,1.42,1.03,PitchLab; xG PreviaXI/PredictedEdge/TifoLab
+Inter,2026-11-28,Genoa,Serie A,4-0 V,Casa,4,0,N/D,N/D,FotMob/Sportradar concordanti
+Inter,2026-12-01,Genoa,Coppa Italia,1-0 V,Casa,1,0,N/D,N/D,FotMob/Sportradar concordanti
+Inter,2026-12-05,Frosinone,Serie A,4-4 S,Trasferta,4,4,N/D,N/D,FotMob/Sportradar concordanti
+Inter,2026-12-09,Borussia Dortmund,UEFA Champions League,1-2 P,Trasferta,1,2,N/D,N/D,FotMob/Sportradar concordanti
+Inter,2026-12-13,Torino,Serie A,3-3 S,Casa,3,3,N/D,N/D,FotMob/Sportradar concordanti
+Kasımpaşa,2026-11-22,Alanyaspor,Süper Lig,2-1 V,Casa,2,1,1.98,1.27,PulseLiveScore/Ajansspor risultato; xG Forepitch
+Kasımpaşa,2026-11-27,Rizespor,Süper Lig,2-3 P,Trasferta,2,3,1.25,2.26,PulseLiveScore/Ajansspor risultato; xG Forepitch
+Kasımpaşa,2026-12-03,Bitlis 1916,Turkish Cup,3-0 V,Trasferta,3,0,N/D,N/D,PulseLiveScore/Xpect risultato; xG non reperito da fonte nominata
+Kasımpaşa,2026-12-07,Göztepe,Süper Lig,1-1 S,Casa,1,1,0.66,1.42,PulseLiveScore/Ajansspor risultato; xG Forepitch
+Kasımpaşa,2026-12-12,Erzurumspor FK,Süper Lig,1-0 V,Trasferta,1,0,0.61,1.8,"PulseLiveScore/Ajansspor risultato; xG Forepitch (tabella ultime 10, consultata 2026-12-18)"
+Lazio,2026-11-08,Napoli,Serie A,1-1 S,Trasferta,1,1,0.92,2.44,StatsNext; xG TheFootballTube
+Lazio,2026-11-21,Lecce,Serie A,3-0 V,Casa,3,0,1.2,0.97,StatsNext; xG TheFootballTube
+Lazio,2026-11-28,Torino,Serie A,2-1 V,Trasferta,2,1,1.85,1.15,StatsNext; xG TheFootballTube (altre fonti fino a 2.43/1.10: modello diverso)
+Lazio,2026-12-06,Atalanta,Serie A,2-2 S,Casa,2,2,1.17,2.03,StatsNext/Sportradar; xG TheFootballTube
+Lazio,2026-12-13,Roma,Serie A,2-1 V,Casa,2,1,2.19,1.76,StatsNext/theScore; xG TheFootballTube (agg. 13/12/2026); altre fonti xG 2.14/1.74-1.75
+Lecce,2026-11-07,Torino,Serie A,1-1 S,Trasferta,1,1,N/D,N/D,Sportradar/Global Sports Archive/FotMob-forma concordanti
+Lecce,2026-11-21,Lazio,Serie A,0-3 P,Trasferta,0,3,N/D,N/D,Sportradar/Global Sports Archive concordanti
+Lecce,2026-11-30,Atalanta,Serie A,1-2 P,Casa,1,2,N/D,N/D,Sportradar/Global Sports Archive concordanti
+Lecce,2026-12-05,Napoli,Serie A,1-0 V,Trasferta,1,0,N/D,N/D,Sportradar/Global Sports Archive concordanti
+Lecce,2026-12-12,Sassuolo,Serie A,0-1 P,Casa,0,1,N/D,N/D,Sportradar/Global Sports Archive concordanti
+OH Leuven,2026-11-07,KV Mechelen,Pro League,2-0 V,Casa,2,0,1.39,0.81,"Risultato FotMob/SofaScore; xG/xGA xgEdge/TheStatsAPI, lettura finale 15/11/2026"
+OH Leuven,2026-11-22,Anderlecht,Pro League,0-1 S,Trasferta,0,1,0.79,2.53,Risultato FotMob; xG/xGA serie xgEdge/TheStatsAPI (concordanti PredictStats/NameScore)
+OH Leuven,2026-11-27,KV Kortrijk,Pro League,2-2 P,Casa,2,2,2.71,1.52,"Risultato FotMob; xG/xGA xgEdge/TheStatsAPI, lettura finale 05/12/2026"
+OH Leuven,2026-12-06,Anversa (Royal Antwerp),Coppa del Belgio (ottavi),2-1 V,Trasferta,2,1,N/D,N/D,Risultato FotMob; xG di Coppa non reperito da fonte nominata concordante
+OH Leuven,2026-12-11,Genk,Pro League,2-0 V,Trasferta,2,0,1.68,1.08,"Risultato FotMob; xG/xGA xgEdge/TheStatsAPI, lettura provvisoria 14/12/2026"
+Telstar,2026-11-07,Fortuna Sittard,Eredivisie,2-2 S,Trasferta,2,2,0.79,1.87,"PreviaXI risultato; xG xgEdge (altre fonti 0.85/1.95, lieve discrepanza fornitore)"
+Telstar,2026-11-21,PEC Zwolle,Eredivisie,1-3 P,Casa,1,3,2.09,0.88,PreviaXI risultato; xG Sportmetrics
+Telstar,2026-11-28,Excelsior,Eredivisie,0-1 P,Trasferta,0,1,0.64,2.33,PreviaXI risultato; xG Sportmetrics
+Telstar,2026-12-04,FC Groningen,Eredivisie,1-1 S,Casa,1,1,0.93,1.96,PreviaXI risultato; xG Sportmetrics
+Telstar,2026-12-13,PSV Eindhoven,Eredivisie,1-4 P,Trasferta,1,4,0.65,3.28,PreviaXI/FotMob risultato; xG Sportmetrics (altre fonti 0.67/3.32)
+Werder Brema,2026-11-07,VfB Stuttgart,Bundesliga,0-1 P,Trasferta,0,1,1.42,N/D,Sky Sports; PreMatch Data xG Werder
+Werder Brema,2026-11-22,Hamburger SV,Bundesliga,4-0 V,Casa,4,0,1.6,N/D,Sky Sports; PreMatch Data xG Werder
+Werder Brema,2026-11-27,Borussia Mönchengladbach,Bundesliga,3-3 S,Casa,3,3,1.51,N/D,Sky Sports; PreMatch Data xG Werder
+Werder Brema,2026-12-05,Eintracht Frankfurt,Bundesliga,1-2 P,Trasferta,1,2,1.08,N/D,"Sky Sports risultato; PreMatch Data xG Werder, xGA N/D"
+Werder Brema,2026-12-13,Bayer Leverkusen,Bundesliga,0-3 P,Casa,0,3,N/D,N/D,Sky Sports/Sportytrader; xG non reperito da fonte nominata
+Willem II,2026-11-22,FC Twente,Eredivisie,1-2 P,Trasferta,1,2,0.08,2.58,FotMob/PreviaXI risultato; xG Sportmetrics
+Willem II,2026-11-27,FC Groningen,Eredivisie,1-1 S,Trasferta,1,1,0.54,2.95,FotMob/PreviaXI risultato; xG Sportmetrics
+Willem II,2026-12-01,Excelsior,KNVB Beker,1-1 S,Casa,1,1,N/D,N/D,"FotMob/SofaScore/Sportradar: 1-1 dopo supplementari, Willem II vince 11-10 ai rigori; xG partita discordante tra fonti, N/D"
+Willem II,2026-12-05,Feyenoord,Eredivisie,1-0 V,Casa,1,0,1.06,1.77,FotMob/PreviaXI risultato; xG Sportmetrics
+Willem II,2026-12-13,ADO Den Haag,Eredivisie,0-0 S,Casa,0,0,0.3,1.46,FotMob/PreviaXI risultato; xG Sportmetrics (altre fonti 0.38/1.52)
