@@ -1,101 +1,101 @@
 Squadra,Data,Avversario,Competizione,Risultato,Casa/Trasferta,Gol fatti,Gol subiti,xG,xGA,Fonte / Note
-Alanyaspor,2026-11-22,Kasımpaşa,Süper Lig,1-2 S,Trasferta,1,2,1.27,2.01,"SportyTrader 12/12/2026; xG FotMob via xG Lab, dati al 09/12/2026"
-Alanyaspor,2026-11-27,Konyaspor,Süper Lig,1-2 S,Casa,1,2,0.47,1.73,"SportyTrader 12/12/2026; xG FotMob via xG Lab, dati al 09/12/2026"
-Alanyaspor,2026-12-01,Isparta 32 Spor,Türkiye Kupası,2-0 V,Trasferta,2,0,N/D,N/D,SportyTrader/Dongqiudi 12/12/2026; xG coppa non reperito
-Alanyaspor,2026-12-05,Amedspor,Süper Lig,1-1 P,Trasferta,1,1,0.75,1.81,"SportyTrader 12/12/2026; xG FotMob via xG Lab, dati al 09/12/2026"
-Alanyaspor,2026-12-12,Samsunspor,Süper Lig,1-2 S,Casa,1,2,1.29,1.69,"SportyTrader/Dongqiudi 12/12/2026; xG xgEdge letture 15/12/2026 e UniqueScores 12/12/2026 concordanti 1,29/1,69 (altro fornitore 1,19/1,58, discrepanza registrata)"
-Alverca,2026-11-02,Benfica,Primeira Liga,0-1 P,Trasferta,0,1,N/D,N/D,UniqueScores/PitchLab agg.19/12/2026 concordi
-Alverca,2026-11-07,Casa Pia,Primeira Liga,1-1 N,Casa,1,1,N/D,N/D,UniqueScores/PitchLab agg.19/12/2026 concordi
-Alverca,2026-11-28,Académico Viseu,Primeira Liga,2-1 V,Trasferta,2,1,N/D,N/D,UniqueScores/PitchLab agg.19/12/2026 concordi
-Alverca,2026-12-07,Moreirense,Primeira Liga,4-2 V,Casa,4,2,N/D,N/D,UniqueScores/PitchLab agg.19/12/2026 concordi
-Alverca,2026-12-13,Vitória Guimarães,Primeira Liga,1-2 P,Trasferta,1,2,N/D,N/D,UniqueScores/PitchLab agg.19/12/2026 concordi
-Asteras Tripolis,2026-11-23,Aris Salonicco,Super League Grecia,0-1 P,Casa,0,1,N/D,N/D,SportyTrader/Goalvio 18-19/12/2026; include coppa nazionale
-Asteras Tripolis,2026-11-28,Volos,Super League Grecia,0-0 N,Trasferta,0,0,N/D,N/D,SportyTrader/Goalvio 18-19/12/2026; include coppa nazionale
-Asteras Tripolis,2026-12-02,AEK Atene,Coppa di Grecia,0-1 P,Trasferta,0,1,N/D,N/D,SportyTrader/Goalvio 18-19/12/2026; include coppa nazionale
-Asteras Tripolis,2026-12-06,Kifisia,Super League Grecia,1-4 P,Casa,1,4,N/D,N/D,SportyTrader/Goalvio 18-19/12/2026; include coppa nazionale
-Asteras Tripolis,2026-12-12,Levadiakos,Super League Grecia,1-1 N,Trasferta,1,1,N/D,N/D,SportyTrader/Goalvio 18-19/12/2026; include coppa nazionale
-Barcellona,2026-12-02,Atlético Madrid,La Liga,2-1 V,Casa,2,1,N/D,N/D,FotMob/StatsNext
-Barcellona,2026-12-05,Celta Vigo,La Liga,4-1 V,Casa,4,1,N/D,N/D,FotMob/StatsNext
-Barcellona,2026-12-08,Manchester City,Champions League,2-1 V,Casa,2,1,N/D,N/D,FotMob/StatsNext
-Barcellona,2026-12-12,Málaga,La Liga,6-0 V,Trasferta,6,0,N/D,N/D,FotMob/StatsNext
-Barcellona,2026-12-15,Real Zaragoza,Copa del Rey,3-0 V,Trasferta,3,0,N/D,N/D,FotMob
-Borussia Dortmund,2026-11-29,Bayer Leverkusen,Bundesliga,1-2 P,Casa,1,2,N/D,N/D,StatsNext
-Borussia Dortmund,2026-12-02,Eintracht Frankfurt,DFB-Pokal,2-5 P,Trasferta,2,5,N/D,N/D,FBref/Transfermarkt/FotMob
-Borussia Dortmund,2026-12-06,Schalke 04,Bundesliga,1-0 V,Trasferta,1,0,N/D,N/D,StatsNext
-Borussia Dortmund,2026-12-09,Inter,Champions League,2-1 V,Casa,2,1,N/D,N/D,StatsNext
-Borussia Dortmund,2026-12-12,FC Augsburg,Bundesliga,4-2 V,Casa,4,2,N/D,N/D,StatsNext/Sports Mole
-Charleroi,2026-11-07,KVC Westerlo,Pro League,5-1 V,Trasferta,5,1,2.93,1.49,LeagueLane 19/12/2026; xGoalsPro 19/12/2026 xG
-Charleroi,2026-11-21,St. Truiden,Pro League,2-2 P,Casa,2,2,0.75,1.74,LeagueLane 19/12/2026; xGoalsPro 19/12/2026 xG
-Charleroi,2026-11-28,SK Beveren,Pro League,0-0 P,Casa,0,0,1.1,1.21,LeagueLane 19/12/2026; xGoalsPro 19/12/2026 xG
-Charleroi,2026-12-05,St. Truiden,Coppa del Belgio,2-1 V,Casa,2,1,N/D,N/D,LeagueLane/DuckyOdds 19/12/2026; xG coppa non reperito
-Charleroi,2026-12-13,Anderlecht,Pro League,0-3 S,Trasferta,0,3,0.56,2.5,LeagueLane/DuckyOdds 19/12/2026 risultato; xGoalsPro 19/12/2026 xG
-Falkirk,2026-11-21,St Johnstone,Premiership Scozia,2-1 V,Casa,2,1,N/D,N/D,SportMetrics/TurfBuzz 17-19/12/2026 concordi
-Falkirk,2026-11-28,Rangers,Premiership Scozia,1-2 P,Trasferta,1,2,N/D,N/D,SportMetrics/TurfBuzz 17-19/12/2026 concordi
-Falkirk,2026-12-02,Motherwell,Premiership Scozia,1-1 N,Casa,1,1,N/D,N/D,SportMetrics/TurfBuzz 17-19/12/2026 concordi
-Falkirk,2026-12-05,Dundee,Premiership Scozia,0-1 P,Trasferta,0,1,N/D,N/D,SportMetrics/TurfBuzz 17-19/12/2026 concordi
-Falkirk,2026-12-12,Aberdeen,Premiership Scozia,0-0 N,Casa,0,0,N/D,N/D,SportMetrics/TurfBuzz 17-19/12/2026 concordi
-Galatasaray,2026-11-24,Aston Villa,UEFA Champions League,1-0 V,Casa,1,0,0.49,0.59,"PitchLab agg. 19/12/2026; xG FotMob via xG Lab, dati al 09/12/2026"
-Galatasaray,2026-11-30,Beşiktaş,Süper Lig,1-1 P,Trasferta,1,1,0.96,1.18,"PitchLab agg. 19/12/2026; xG FotMob via xG Lab, dati al 09/12/2026"
-Galatasaray,2026-12-04,Çaykur Rizespor,Süper Lig,3-2 V,Casa,3,2,2.07,3,"PitchLab agg. 19/12/2026; xG FotMob via xG Lab, dati al 09/12/2026"
-Galatasaray,2026-12-08,AEK Athens,UEFA Champions League,3-3 P,Trasferta,3,3,1.44,2.52,"PitchLab agg. 19/12/2026; xG FotMob via xG Lab, dati al 09/12/2026"
-Galatasaray,2026-12-12,Eyüpspor,Süper Lig,4-0 V,Trasferta,4,0,2.06,0.04,"PitchLab agg. 19/12/2026; xG FotMob via xG Lab 17/12/2026 (altro fornitore: 1,86/0,04, discrepanza registrata)"
-Genk,2026-11-08,Union Saint-Gilloise,Pro League,0-1 S,Trasferta,0,1,0.54,1.4,DuckyOdds/SportyTrader 19/12/2026; xGoalsPro 19/12/2026 xG
-Genk,2026-11-21,RAAL La Louviere,Pro League,3-0 V,Casa,3,0,2.52,0.5,LeagueLane 19/12/2026; xGoalsPro 19/12/2026 xG
-Genk,2026-11-29,St. Truiden,Pro League,3-3 P,Trasferta,3,3,1.42,2.03,LeagueLane 19/12/2026; xGoalsPro 19/12/2026 xG
-Genk,2026-12-05,Beerschot VA,Coppa del Belgio,4-0 V,Trasferta,4,0,N/D,N/D,"LeagueLane/DuckyOdds 19/12/2026; xG coppa non reperito (altra fonte indica avversario Wilrijk, vedi note)"
-Genk,2026-12-11,OH Leuven,Pro League,0-2 S,Casa,0,2,1.11,1.7,LeagueLane/DuckyOdds 19/12/2026 risultato; xGoalsPro 19/12/2026 xG
-Gil Vicente,2026-11-08,Santa Clara,Primeira Liga,2-1 V,Trasferta,2,1,N/D,N/D,Xpect/GolScope agg.14-19/12/2026; include coppa nazionale
-Gil Vicente,2026-11-22,Olhanense,Taça de Portugal,3-1 V,Casa,3,1,N/D,N/D,Xpect/GolScope agg.14-19/12/2026; include coppa nazionale
-Gil Vicente,2026-11-29,Estoril,Primeira Liga,4-1 V,Casa,4,1,N/D,N/D,Xpect/GolScope agg.14-19/12/2026; include coppa nazionale
-Gil Vicente,2026-12-06,Estrela da Amadora,Primeira Liga,0-1 P,Trasferta,0,1,N/D,N/D,Xpect/GolScope agg.14-19/12/2026; include coppa nazionale
-Gil Vicente,2026-12-12,Sporting CP,Primeira Liga,0-4 P,Casa,0,4,N/D,N/D,Xpect/GolScope agg.14-19/12/2026; include coppa nazionale
-Heerenveen,2026-11-21,Groningen,Eredivisie,3-1 V,Trasferta,3,1,N/D,N/D,Sky Sports 21/11/2026
-Heerenveen,2026-11-29,Fortuna Sittard,Eredivisie,2-1 V,Trasferta,2,1,N/D,N/D,Sky Sports 29/11/2026
-Heerenveen,2026-12-02,De Treffers,KNVB Beker,3-0 V,Casa,3,0,N/D,N/D,"TicketSeal/footballtshirtuk 02/12/2026 (Oleball indica 03/12, vedi note)"
-Heerenveen,2026-12-06,Cambuur,Eredivisie,2-1 V,Casa,2,1,N/D,N/D,Sky Sports 06/12/2026
-Heerenveen,2026-12-12,Go Ahead Eagles,Eredivisie,3-0 V,Casa,3,0,N/D,N/D,"Sky Sports 12/12/2026 (xG divergenti tra fonti secondarie, vedi note)"
-Juventus,2026-11-29,Como,Serie A,0-3 S,Trasferta,0,3,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Juventus,2026-12-03,Sassuolo,Coppa Italia,2-1 V,Casa,2,1,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Juventus,2026-12-06,Udinese,Serie A,4-0 V,Casa,4,0,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Juventus,2026-12-10,Hapoel Be'er Sheva,Europa League,5-1 V,Trasferta,5,1,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Juventus,2026-12-14,Monza,Serie A,1-2 S,Casa,1,2,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Liverpool,2026-12-02,Sunderland,Premier League,2-1 V,Casa,2,1,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Liverpool,2026-12-05,Chelsea,Premier League,0-3 S,Trasferta,0,3,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Liverpool,2026-12-09,FC Porto,Champions League,1-2 S,Casa,1,2,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Liverpool,2026-12-12,Leeds United,Premier League,0-0 P,Casa,0,0,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Liverpool,2026-12-16,AFC Bournemouth,EFL Cup,4-2 V,Casa,4,2,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-PAOK,2026-11-22,Kifisia,Super League Grecia,4-0 V,Casa,4,0,N/D,N/D,SportyTrader/Goalvio 18-19/12/2026; include coppa nazionale
-PAOK,2026-11-29,AEK Atene,Super League Grecia,2-3 P,Trasferta,2,3,N/D,N/D,SportyTrader/Goalvio 18-19/12/2026; include coppa nazionale
-PAOK,2026-12-02,Kalamata,Coppa di Grecia,2-2 N,Trasferta,2,2,N/D,N/D,SportyTrader/Goalvio 18-19/12/2026; include coppa nazionale
-PAOK,2026-12-06,Volos,Super League Grecia,2-0 V,Casa,2,0,N/D,N/D,SportyTrader/Goalvio 18-19/12/2026; include coppa nazionale
-PAOK,2026-12-13,Panathinaikos,Super League Grecia,1-2 P,Casa,1,2,N/D,N/D,SportyTrader/Goalvio 18-19/12/2026; include coppa nazionale
-RB Lipsia,2026-11-29,SC Freiburg,Bundesliga,2-2 N,Trasferta,2,2,N/D,N/D,FotMob/StatsNext
-RB Lipsia,2026-12-02,Bayer Leverkusen,DFB-Pokal,5-4 V (d.t.s.),Trasferta,5,4,N/D,N/D,FotMob/PitchLab (Oleball riporta 3-3 nei regolamentari)
-RB Lipsia,2026-12-05,Mainz 05,Bundesliga,1-3 P,Casa,1,3,N/D,N/D,FotMob/StatsNext
-RB Lipsia,2026-12-08,Manchester United,Champions League,1-1 N,Trasferta,1,1,N/D,N/D,FotMob/StatsNext
-RB Lipsia,2026-12-12,1. FC Köln,Bundesliga,1-4 P,Trasferta,1,4,N/D,N/D,FotMob/StatsNext
-Real Sociedad,2026-12-02,Real Madrid,La Liga,0-4 P,Casa,0,4,N/D,N/D,FotMob/StatsNext
-Real Sociedad,2026-12-05,Villarreal,La Liga,1-3 P,Trasferta,1,3,N/D,N/D,FotMob/StatsNext
-Real Sociedad,2026-12-10,Torreense,Europa League,3-2 V,Casa,3,2,N/D,N/D,FotMob
-Real Sociedad,2026-12-13,Getafe,La Liga,2-0 V,Casa,2,0,N/D,N/D,FotMob/StatsNext
-Real Sociedad,2026-12-16,Reus FC Reddis,Copa del Rey,2-1 V,Trasferta,2,1,N/D,N/D,FotMob
-Roma,2026-11-25,Paris Saint-Germain,Champions League,2-2 P,Trasferta,2,2,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Roma,2026-11-29,Monza,Serie A,4-0 V,Casa,4,0,3.28,N/D,FotMob; xG StatMuse 19/12/2026
-Roma,2026-12-04,Bologna,Serie A,0-1 S,Trasferta,0,1,2.92,N/D,AS Roma ufficiale/FotMob; xG StatMuse
-Roma,2026-12-08,Sporting CP,Champions League,0-0 P,Casa,0,0,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Roma,2026-12-13,Lazio,Serie A,1-2 S,Trasferta,1,2,1.74,N/D,AS Roma ufficiale/FotMob; xG StatMuse
-St. Mirren,2026-11-21,Celtic,Premiership Scozia,1-4 P,Trasferta,1,4,N/D,N/D,SportMetrics/TurfBuzz 17-19/12/2026 concordi
-St. Mirren,2026-11-28,Kilmarnock,Premiership Scozia,1-4 P,Casa,1,4,N/D,N/D,SportMetrics/TurfBuzz 17-19/12/2026 concordi
-St. Mirren,2026-12-02,St Johnstone,Premiership Scozia,4-1 V,Trasferta,4,1,N/D,N/D,SportMetrics/TurfBuzz 17-19/12/2026 concordi
-St. Mirren,2026-12-05,Heart of Midlothian,Premiership Scozia,0-5 P,Casa,0,5,N/D,N/D,SportMetrics/TurfBuzz 17-19/12/2026 concordi
-St. Mirren,2026-12-12,Dundee United,Premiership Scozia,2-0 V,Trasferta,2,0,N/D,N/D,SportMetrics/TurfBuzz 17-19/12/2026 concordi
-Tottenham Hotspur,2026-11-21,Ipswich Town,Premier League,2-0 V,Casa,2,0,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Tottenham Hotspur,2026-11-29,Sunderland,Premier League,2-0 V,Trasferta,2,0,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Tottenham Hotspur,2026-12-03,Fulham,Premier League,1-1 P,Casa,1,1,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Tottenham Hotspur,2026-12-06,Arsenal,Premier League,1-1 P,Casa,1,1,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Tottenham Hotspur,2026-12-14,Hull City,Premier League,0-2 S,Trasferta,0,2,N/D,N/D,"FotMob/PitchLab/GlobalSportsArchive, ricerca 19/12/2026"
-Utrecht,2026-11-21,Cambuur,Eredivisie,2-3 S,Casa,2,3,N/D,N/D,Sky Sports / TipsKick 21/11/2026
-Utrecht,2026-11-29,ADO Den Haag,Eredivisie,4-3 V,Trasferta,4,3,1.68,2.58,Sky Sports 29/11/2026; xG FotMob via xG Lab
-Utrecht,2026-12-03,Emmen,KNVB Beker,5-2 V,Trasferta,5,2,N/D,N/D,TipsKick / Sportradar 03/12/2026
-Utrecht,2026-12-06,Ajax,Eredivisie,0-4 S,Trasferta,0,4,0.18,2.53,Sky Sports 06/12/2026; xG FotMob via xG Lab (dati al 09/12/2026)
-Utrecht,2026-12-12,Fortuna Sittard,Eredivisie,1-0 V,Casa,1,0,N/D,N/D,Sky Sports / TipsKick 12/12/2026
+AEK Atene,2026-11-29,PAOK,Super League,3-2 V,Casa,3,2,N/D,N/D,FotMob
+AEK Atene,2026-12-02,Asteras Tripolis,Coppa di Grecia,1-0 V,Casa,1,0,N/D,N/D,FotMob
+AEK Atene,2026-12-08,Galatasaray,UEFA Champions League,3-3 P,Casa,3,3,N/D,N/D,FotMob
+AEK Atene,2026-12-13,Volos,Super League,4-0 V,Casa,4,0,N/D,N/D,FotMob
+AEK Atene,2026-12-16,Atromitos,Super League,3-0 V,Trasferta,3,0,N/D,N/D,FotMob
+Aris Salonicco,2026-11-23,Asteras Tripolis,Super League,1-0 V,Trasferta,1,0,N/D,N/D,FotMob
+Aris Salonicco,2026-11-29,Olympiacos,Super League,0-2 S,Casa,0,2,N/D,N/D,FotMob
+Aris Salonicco,2026-12-02,Panserraikos,Coppa di Grecia,2-0 V,Casa,2,0,N/D,N/D,FotMob/SofaScore
+Aris Salonicco,2026-12-06,Panathinaikos,Super League,0-2 S,Trasferta,0,2,N/D,N/D,FotMob
+Aris Salonicco,2026-12-12,Iraklis,Super League,2-1 V,Trasferta,2,1,N/D,N/D,FotMob
+Arsenal,2026-11-29,Manchester City,Premier League,2-2 P,Casa,2,2,2.01,0.95,FotMob/PitchLab; xG Squawka agg. 15/12/2026
+Arsenal,2026-12-02,Brentford,Premier League,1-1 P,Trasferta,1,1,2.9,1.06,"FotMob/PitchLab; xG Squawka (FotMob via xG Lab 3,18/1,00, discrepanza in note)"
+Arsenal,2026-12-06,Tottenham Hotspur,Premier League,1-1 P,Trasferta,1,1,0.87,1.73,FotMob/PitchLab; xG Squawka
+Arsenal,2026-12-09,Real Madrid,Champions League,2-4 S,Casa,2,4,1.25,2.39,"FotMob/PitchLab; xG Squawka (FotMob via xG Lab 1,21/1,96, discrepanza in note)"
+Arsenal,2026-12-13,Bournemouth,Premier League,4-1 V,Casa,4,1,3.34,1.67,"FotMob/PitchLab; xG Squawka (altra fonte 3,95/1,70)"
+Atalanta,2026-11-30,Lecce,Serie A,2-1 V,Trasferta,2,1,1.8,1.67,FotMob/Sports Mole/PitchLab 19/12/2026; xG SmartMatchData
+Atalanta,2026-12-06,Lazio,Serie A,2-2 P,Trasferta,2,2,1.89,1.03,FotMob/Sports Mole/PitchLab; xG Tattico agg. 19/12/2026
+Atalanta,2026-12-10,Riga FC,Conference League,6-1 V,Trasferta,6,1,N/D,N/D,FotMob/Sports Mole/PitchLab; xG partita non reperito da fonte nominata
+Atalanta,2026-12-14,Genoa,Serie A,3-0 V,Casa,3,0,2.45,0.92,"FotMob/Sports Mole; xG xgEdge (altri fornitori 2,81-2,97/0,95-1,05, discrepanza in note)"
+Atalanta,2026-12-17,Mjällby AIF,Conference League,4-0 V,Casa,4,0,N/D,N/D,FotMob/Sports Mole/PitchLab; xG partita non reperito da fonte nominata
+Beşiktaş,2026-11-26,Hapoel Be'er Sheva,UEFA Europa League,2-1 V,Casa,2,1,N/D,N/D,"FotMob/Global Sports Archive, risultati prima del 20/12/2026"
+Beşiktaş,2026-11-30,Galatasaray,Süper Lig,1-1 P,Casa,1,1,N/D,N/D,"FotMob/Global Sports Archive, risultati prima del 20/12/2026"
+Beşiktaş,2026-12-06,Samsunspor,Süper Lig,6-2 V,Casa,6,2,N/D,N/D,"FotMob/Global Sports Archive, risultati prima del 20/12/2026"
+Beşiktaş,2026-12-10,Bayer Leverkusen,UEFA Europa League,0-4 S,Trasferta,0,4,N/D,N/D,"FotMob/Global Sports Archive, risultati prima del 20/12/2026"
+Beşiktaş,2026-12-14,Gaziantep FK,Süper Lig,3-1 V,Trasferta,3,1,N/D,N/D,"FotMob/Global Sports Archive, risultati prima del 20/12/2026"
+Club Brugge,2026-11-25,Liverpool,UEFA Champions League,0-3 S,Casa,0,3,N/D,N/D,FotMob
+Club Brugge,2026-11-29,Standard Liegi,Pro League,1-3 S,Trasferta,1,3,N/D,N/D,FotMob
+Club Brugge,2026-12-04,SK Beveren,Coppa del Belgio,1-2 S,Casa,1,2,N/D,N/D,FotMob
+Club Brugge,2026-12-08,Napoli,UEFA Champions League,1-2 S,Trasferta,1,2,N/D,N/D,FotMob
+Club Brugge,2026-12-13,Westerlo,Pro League,2-1 V,Casa,2,1,N/D,N/D,FotMob
+Deportivo La Coruña,2026-11-29,Barcellona,La Liga,1-5 S,Casa,1,5,1.27,3.05,PreviaXI/DuckyOdds 18-20/12/2026; xG FotMob via xG Lab
+Deportivo La Coruña,2026-12-02,Portugalete,Copa del Rey,3-2 V,Trasferta,3,2,N/D,N/D,PreviaXI/DuckyOdds 18-20/12/2026
+Deportivo La Coruña,2026-12-05,Racing Santander,La Liga,2-1 V,Trasferta,2,1,0.91,1.92,"PreviaXI/DuckyOdds 18-20/12/2026; xG VictoryPicks agg.20/12/2026 (fornitore non dichiarato; PreMatchData xG 0,97)"
+Deportivo La Coruña,2026-12-13,Athletic Club,La Liga,1-1 P,Casa,1,1,0.6,1.45,PreviaXI/DuckyOdds 18-20/12/2026; xG VictoryPicks/PreMatchData 19-20/12/2026
+Deportivo La Coruña,2026-12-16,Mirandés,Copa del Rey,2-1 V,Trasferta,2,1,N/D,N/D,PreviaXI/DuckyOdds 18-20/12/2026
+FC Twente,2026-11-29,NEC Nijmegen,Eredivisie,1-0 V,Trasferta,1,0,N/D,N/D,"LeagueLane/SportyTrader, risultati prima del 20/12/2026"
+FC Twente,2026-12-02,Fortuna Sittard,KNVB Beker,0-1 S,Trasferta,0,1,N/D,N/D,"LeagueLane/SportyTrader, risultati prima del 20/12/2026"
+FC Twente,2026-12-06,Go Ahead Eagles,Eredivisie,2-3 S,Trasferta,2,3,N/D,N/D,"LeagueLane/SportyTrader, risultati prima del 20/12/2026"
+FC Twente,2026-12-10,AGF Aarhus,UEFA Conference League,0-1 S,Trasferta,0,1,N/D,N/D,"LeagueLane/SportyTrader, risultati prima del 20/12/2026"
+FC Twente,2026-12-17,Kairat Almaty,UEFA Conference League,1-0 V,Casa,1,0,N/D,N/D,"LeagueLane/SportyTrader, risultati prima del 20/12/2026"
+Feyenoord,2026-11-29,Ajax,Eredivisie,1-1 P,Casa,1,1,N/D,N/D,"LeagueLane/SportyTrader, risultati prima del 20/12/2026"
+Feyenoord,2026-12-05,Willem II,Eredivisie,0-1 S,Trasferta,0,1,N/D,N/D,"LeagueLane/SportyTrader, risultati prima del 20/12/2026"
+Feyenoord,2026-12-08,Viking FK,UEFA Champions League,2-3 S,Trasferta,2,3,N/D,N/D,"LeagueLane/SportyTrader, risultati prima del 20/12/2026"
+Feyenoord,2026-12-13,FC Groningen,Eredivisie,5-6 S,Trasferta,5,6,N/D,N/D,"LeagueLane/SportyTrader, risultati prima del 20/12/2026"
+Feyenoord,2026-12-16,GVVV Veenendaal,KNVB Beker,3-0 V,Trasferta,3,0,N/D,N/D,"LeagueLane/SportyTrader, risultati prima del 20/12/2026"
+Friburgo,2026-12-02,Kaiserslautern,DFB-Pokal,2-1 V,Trasferta,2,1,1.78,N/D,FotMob/PreMatchData 19/12/2026; xG PreMatchData (fornitore non dichiarato)
+Friburgo,2026-12-05,Hoffenheim,Bundesliga,1-1 P,Casa,1,1,2.03,N/D,FotMob/PreMatchData 19/12/2026; xG PreMatchData
+Friburgo,2026-12-10,Panathinaikos,Conference League,2-1 V,Casa,2,1,1.19,N/D,FotMob/PreMatchData 19/12/2026; xG PreMatchData
+Friburgo,2026-12-13,Mainz,Bundesliga,4-1 V,Trasferta,4,1,1.89,N/D,FotMob/PreMatchData 19/12/2026; xG PreMatchData
+Friburgo,2026-12-17,Kauno Žalgiris,Conference League,3-0 V,Trasferta,3,0,1.2,N/D,FotMob/PreMatchData 19/12/2026; xG PreMatchData
+Hearts,2026-12-02,Aberdeen,Scottish Premiership,4-1 V,Casa,4,1,4.23,0.94,LeagueLane; xG FotMob via xG Lab (SmartMatchData 4.19-0.94)
+Hearts,2026-12-05,St Mirren,Scottish Premiership,5-0 V,Trasferta,5,0,2.38,0.34,LeagueLane; xG SmartMatchData
+Hearts,2026-12-10,Borac Banja Luka,UEFA Conference League,1-0 V,Casa,1,0,N/D,N/D,LeagueLane/Sky Sports; xG non reperito
+Hearts,2026-12-13,Motherwell,Scottish Premiership,3-0 V,Casa,3,0,1.38,0.69,"Sky Sports; xG concorde più fonti 1.35-1.43 / 0.62-0.69 (altre discordanti, vedi note)"
+Hearts,2026-12-17,Pafos,UEFA Conference League,2-0 V,Trasferta,2,0,N/D,N/D,LeagueLane/Sky Sports; xG non reperito
+Manchester United,2026-11-28,Brentford,Premier League,0-4 S,Casa,0,4,2.18,1.7,Sky Sports/Squawka; xG Squawka agg. 17/12/2026
+Manchester United,2026-12-02,Newcastle United,Premier League,1-2 S,Trasferta,1,2,1.15,1.5,Sky Sports/Squawka; xG Squawka
+Manchester United,2026-12-05,Coventry City,Premier League,3-1 V,Casa,3,1,2.51,1.22,Sky Sports/Squawka; xG Squawka
+Manchester United,2026-12-08,RB Lipsia,Champions League,1-1 P,Casa,1,1,N/D,N/D,Sky Sports; xG partita non reperito da fonte nominata
+Manchester United,2026-12-13,Crystal Palace,Premier League,1-2 S,Trasferta,1,2,2.34,1.46,Sky Sports/Squawka; xG Squawka
+Napoli,2026-11-29,Sassuolo,Serie A,0-0 P,Trasferta,0,0,1.51,0.93,"FotMob/PitchLab; xG FotMob via xG Lab 19/12/2026 (StatMuse 1,69/0,89, discrepanza in note)"
+Napoli,2026-12-05,Lecce,Serie A,0-1 S,Casa,0,1,2.88,1.35,"FotMob/PitchLab; xG StatMuse (altre fonti 2,86-3,13/1,28-1,35)"
+Napoli,2026-12-08,Club Brugge,Champions League,2-1 V,Casa,2,1,2.13,1.35,"FotMob/PitchLab; xG PitchLab (altre fonti 2,05/1,29)"
+Napoli,2026-12-13,Milan,Serie A,1-1 P,Casa,1,1,1.44,0.7,FotMob/PitchLab; xG StatMuse
+Napoli,2026-12-16,Fiorentina,Coppa Italia,1-1 P,Casa,1,1,N/D,N/D,FotMob/PitchLab (eliminazione ai rigori 4-5); xG partita non reperito da fonte nominata
+Rangers,2026-11-24,Aberdeen,Scottish Premiership,3-2 V,Casa,3,2,3.16,0.66,LeagueLane/PitchLab; xG FotMob via xG Lab
+Rangers,2026-11-28,Falkirk,Scottish Premiership,2-1 V,Casa,2,1,4.29,1.21,LeagueLane/PitchLab; xG FotMob via xG Lab
+Rangers,2026-12-02,Dundee United,Scottish Premiership,3-0 V,Casa,3,0,1.46,0.39,LeagueLane/PitchLab; xG FotMob via xG Lab
+Rangers,2026-12-07,Hibernian,Scottish Premiership,2-1 V,Trasferta,2,1,2.67,1.29,LeagueLane/PitchLab; xG FotMob via xG Lab
+Rangers,2026-12-13,Hibernian,"Scottish League Cup (finale, Hampden Park)",3-1 V,Neutra,3,1,N/D,N/D,Sports Mole/Wikipedia finale 13 dic Hampden; xG non reperito
+Real Madrid,2026-12-02,Real Sociedad,La Liga,4-0 V,Trasferta,4,0,1.61,0.25,"PreviaXI/DuckyOdds 18-20/12/2026; xG VictoryPicks agg.20/12/2026 (PreMatchData xG 1,67)"
+Real Madrid,2026-12-06,Athletic Club,La Liga,1-1 P,Trasferta,1,1,0.73,1.11,PreviaXI/DuckyOdds 18-20/12/2026; xG FotMob via xG Lab
+Real Madrid,2026-12-09,Arsenal,Champions League,4-2 V,Trasferta,4,2,1.96,1.21,"PreviaXI/DuckyOdds 18-20/12/2026; xG FotMob via xG Lab (PreMatchData xG 2,15, divergente)"
+Real Madrid,2026-12-13,Osasuna,La Liga,5-0 V,Casa,5,0,3.9,0.93,PreviaXI/DuckyOdds 18-20/12/2026; xG VictoryPicks/PreMatchData 19-20/12/2026
+Real Madrid,2026-12-17,Real Ávila,Copa del Rey,3-1 V,Trasferta,3,1,N/D,N/D,PreviaXI/DuckyOdds 18-20/12/2026
+Santa Clara,2026-11-01,Marítimo,Primeira Liga,2-0 V,Trasferta,2,0,0.84,2.1,xGoalsPro (fornitore xG non dichiarato) + risultati FBref/Global Sports Archive
+Santa Clara,2026-11-08,Gil Vicente,Primeira Liga,1-2 P,Casa,1,2,0.79,1.21,xGoalsPro (fornitore xG non dichiarato) + risultati FBref/Global Sports Archive
+Santa Clara,2026-11-28,Moreirense,Primeira Liga,2-0 V,Trasferta,2,0,0.51,0.94,xGoalsPro (fornitore xG non dichiarato) + risultati FBref/Global Sports Archive
+Santa Clara,2026-12-05,FC Porto,Primeira Liga,2-2 P,Casa,2,2,0.76,1.07,xGoalsPro (fornitore xG non dichiarato) + risultati FBref/Global Sports Archive (xG Lab/FotMob: 0.68-1.01)
+Santa Clara,2026-12-12,Estoril Praia,Primeira Liga,0-2 P,Trasferta,0,2,1.17,1.26,xGoalsPro (fornitore xG non dichiarato) + risultati FBref/Global Sports Archive
+Stoccarda,2026-11-28,Eintracht Francoforte,Bundesliga,2-2 P,Casa,2,2,2.26,N/D,PreMatchData 19/12/2026; xG PreMatchData
+Stoccarda,2026-12-01,Dynamo Dresda,DFB-Pokal,2-1 V,Casa,2,1,2.53,N/D,PreMatchData 19/12/2026; xG PreMatchData
+Stoccarda,2026-12-06,Elversberg,Bundesliga,2-5 S,Trasferta,2,5,3.34,N/D,PreMatchData 19/12/2026; xG PreMatchData
+Stoccarda,2026-12-09,Lille,Champions League,0-1 S,Casa,0,1,0.93,N/D,PreMatchData 19/12/2026; xG PreMatchData
+Stoccarda,2026-12-12,Union Berlino,Bundesliga,2-1 V,Casa,2,1,1.54,N/D,PreMatchData 19/12/2026; xG PreMatchData
+Union Saint-Gilloise,2026-11-26,Lech Poznań,UEFA Europa League,2-2 P,Casa,2,2,N/D,N/D,FotMob
+Union Saint-Gilloise,2026-11-29,Gent,Pro League,3-1 V,Casa,3,1,N/D,N/D,FotMob
+Union Saint-Gilloise,2026-12-04,Westerlo,Coppa del Belgio,3-2 V,Casa,3,2,N/D,N/D,FotMob
+Union Saint-Gilloise,2026-12-10,Olympique Lyonnais,UEFA Europa League,2-2 P,Trasferta,2,2,N/D,N/D,FotMob
+Union Saint-Gilloise,2026-12-13,KV Mechelen,Pro League,4-0 V,Trasferta,4,0,N/D,N/D,FotMob
+Vitória Guimarães,2026-11-08,FC Porto,Primeira Liga,1-2 P,Casa,1,2,0.74,1.64,xGoalsPro (fornitore xG non dichiarato) + risultati FBref/Global Sports Archive
+Vitória Guimarães,2026-11-21,Braga,Taça de Portugal,0-2 P,Casa,0,2,N/D,N/D,FotMob/Sports Mole (risultato); xG coppa non reperito
+Vitória Guimarães,2026-11-28,Estrela da Amadora,Primeira Liga,1-1 P,Casa,1,1,0.98,1.13,xGoalsPro (fornitore xG non dichiarato) + risultati FBref/Global Sports Archive
+Vitória Guimarães,2026-12-06,Estoril Praia,Primeira Liga,0-0 P,Trasferta,0,0,0.96,0.9,xGoalsPro (fornitore xG non dichiarato) + risultati FBref/Global Sports Archive
+Vitória Guimarães,2026-12-13,Alverca,Primeira Liga,2-1 V,Casa,2,1,0.67,1.13,xGoalsPro (fornitore xG non dichiarato) + risultati FBref/Global Sports Archive
+Çaykur Rizespor,2026-11-21,Amedspor,Süper Lig,2-0 V,Trasferta,2,0,N/D,N/D,"UEFA.com/SportyTrader, risultati prima del 20/12/2026"
+Çaykur Rizespor,2026-11-27,Kasımpaşa,Süper Lig,3-2 V,Casa,3,2,N/D,N/D,"UEFA.com/SportyTrader, risultati prima del 20/12/2026"
+Çaykur Rizespor,2026-12-01,Nilüfer Belediye / Gemlik Sümerbey FSK (nome divergente tra fonti),Coppa di Turchia,2-1 V,Trasferta,2,1,N/D,N/D,"UEFA.com/SportyTrader, risultati prima del 20/12/2026"
+Çaykur Rizespor,2026-12-04,Galatasaray,Süper Lig,2-3 S,Trasferta,2,3,N/D,N/D,"UEFA.com/SportyTrader, risultati prima del 20/12/2026"
+Çaykur Rizespor,2026-12-13,İstanbul Başakşehir,Süper Lig,2-0 V,Casa,2,0,N/D,N/D,"UEFA.com/SportyTrader, risultati prima del 20/12/2026"
