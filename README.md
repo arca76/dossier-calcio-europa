@@ -14,21 +14,21 @@ Questo repository contiene, oltre all'xlsx, una copia in testo dei dati, in
 fedele dei fogli dell'xlsx; dove un dato manca è indicato `N/D`, mai una stima
 presentata come reale.
 
-## Stato: pilota — 19 dicembre 2026
+## Stato: pilota — 20 dicembre 2026
 
-- Partite: 79, del 19, 20 e 21 dicembre 2026 (36 + 38 + 5)
-  - Domestiche 19 dic (focus 10, una per campionato): Roma-Juventus,
-    Liverpool-Tottenham, Barcellona-Real Sociedad, RB Lipsia-Borussia
-    Dortmund, Alverca-Gil Vicente, Utrecht-Heerenveen, Charleroi-Genk,
-    Galatasaray-Alanyaspor, Asteras Tripolis-PAOK, St. Mirren-Falkirk,
-    con statistiche, forma, giocatori e probabili formazioni per le
-    20 squadre. Konyaspor-Eyüpspor (11:30 CET) già iniziata alla
+- Partite: 45, del 20, 21 e 22 dicembre 2026 (38 + 5 + 2)
+  - Domestiche 20 dic (focus 10, una per campionato): Atalanta-Napoli,
+    Arsenal-Manchester United, Deportivo La Coruña-Real Madrid,
+    Friburgo-Stoccarda, Beşiktaş-Çaykur Rizespor, Feyenoord-FC Twente,
+    Union Saint-Gilloise-Club Brugge, Aris Salonicco-AEK Atene,
+    Santa Clara-Vitória Guimarães, Rangers-Hearts, con statistiche, forma,
+    giocatori e probabili formazioni per le 20 squadre (probabile AEK Atene
+    N/D). Gençlerbirliği-Çorum FK (11:30 CET) già iniziata alla
     rilevazione delle 12:00: quote N/D
-  - Domestiche 20 dic: 38 (Serie A 5, Premier League 4, La Liga 5,
-    Bundesliga 3, Primeira Liga 3, Eredivisie 5, Pro League 4, Süper Lig 3,
-    Super League greca 4, Premiership scozzese 2)
   - Domestiche 21 dic: 5 (Trabzonspor-Kocaelispor, Rio Ave-Benfica,
     Chelsea-Aston Villa, Athletic Bilbao-Real Betis, Famalicão-Porto)
+  - Domestiche 22 dic: 2 (Braga-Académico de Viseu, Sporting CP-Estoril
+    Praia, Primeira Liga)
   - Posizioni prima dell'intera giornata in corso (anticipi esclusi e
     dichiarati in Note); Champions League ed Europa League ferme fino al
     19-21 gennaio 2027, Conference League fase campionato chiusa il 17 dic,
@@ -36,16 +36,16 @@ presentata come reale.
   - Il dossier del 13 e del 14 dicembre non è stato prodotto per
     esaurimento dei crediti settimanali gratuiti; le rilevazioni di quei
     giorni mancano e non sono recuperabili (vedi `QUALITA_DATI`)
-- Copertura complessiva: 56%
-- Focus statistiche: le 10 partite del 19 dicembre, 20 squadre (7 complete
-  e verificate, 12 complete con xG non riverificato, 1 parziale con xG non
-  riverificato; xG per entrambe le squadre in 10 partite su 10). Le altre
-  69 partite hanno calendario e quote (78/79 con quote 1X2).
+- Copertura complessiva: 60%
+- Focus statistiche: le 10 partite del 20 dicembre, 20 squadre (11 complete
+  e verificate, 9 complete con xG non riverificato; xG per entrambe le
+  squadre in 10 partite su 10). Le altre 35 partite hanno calendario e
+  quote (44/45 con quote 1X2).
 
 ## Fogli
 
 - `CAMPIONATI` — campionati coperti, divisione, stagione, stato del progetto
-- `PARTITE` — calendario 19-21 dicembre, stadio, posizioni e punti
+- `PARTITE` — calendario 20-22 dicembre, stadio, posizioni e punti
   (domestiche prima dell'intera giornata in corso, anticipi esclusi e
   dichiarati in Note)
 - `STATISTICHE` — statistiche per squadra focus, con xG (20/20 squadre) e
@@ -53,29 +53,31 @@ presentata come reale.
 - `FORMA` — 100 partite effettive, ultime 5 ufficiali per ciascuna delle
   20 squadre focus, con xG/xGA dove reperibili
 - `SINTESI_FORMA` — 20 sintesi di forma separate dalle partite
-- `GIOCATORI` — 831 record di giocatori: stato, infortuni e sostituti, dove
-  reperibile (765 fino al 18 dic + 66 nuovi per le squadre focus del
-  19 dic, 45 esistenti aggiornati; discrepanze tra fonti registrate)
-- `PROBABILI_FORMAZIONI` — 20 probabili formazioni (squadre focus 19 dic)
-  da fonti nominate; le formazioni ufficiali sono N/D, attese circa 1 ora
-  prima del calcio d'inizio
-- `QUOTE` — 1258 righe per 78 partite. Nella versione completa
+- `GIOCATORI` — 898 record di giocatori: stato, infortuni e sostituti, dove
+  reperibile (831 fino al 19 dic + 67 nuovi per le squadre focus del
+  20 dic, 43 esistenti aggiornati; discrepanze tra fonti registrate)
+- `PROBABILI_FORMAZIONI` — 20 probabili formazioni (squadre focus 20 dic):
+  19 da fonti nominate, AEK Atene N/D; le formazioni ufficiali sono N/D,
+  attese circa 1 ora prima del calcio d'inizio
+- `QUOTE` — 852 righe per 44 partite. Nella versione completa
   (Telegram/locale): quota Back e Lay, importi disponibili, volume
   abbinato per selezione e spread da OddsPapi, Betfair Exchange
   internazionale (.com), in EUR. Nella versione pubblica di questo
   repository queste colonne sono `N/D` (vedi sotto). Il prezzo corrente
-  Arbworld è `N/D` (nessuna lettura Arbworld il 19 dic), così come
-  Moneyway. Overround 1X2 tra 100,13% e 103,15% (nessuna partita sopra
-  105%). Mercati completi per 62 partite; solo 1X2 per 16 partite.
-  Gol squadra: presente solo per 13 partite (Premier League e La Liga).
-  Konyaspor-Eyüpspor senza quote (già iniziata alla rilevazione).
-  Il volume abbinato OddsPapi è per singola selezione: non va sommato sulle
-  3 selezioni 1X2
-- `STORICO_QUOTE` — 1076 righe, solo 1X2 delle partite rilevate in due
-  giorni consecutivi, non tutte le quote. Il 19 dicembre aggiunte 219
-  righe (73 partite, rilevazione 1 del 18 dic e rilevazione 2 del 19 dic
-  ore 12:00). Nella versione pubblica le rilevazioni OddsPapi sono `N/D`;
-  le rilevazioni Arbworld dell'8 dic restano
+  Arbworld è `N/D` (nessuna lettura Arbworld il 20 dic), così come
+  Moneyway. Overround 1X2 tra 100,21% e 102,13% (nessuna partita sopra
+  105%). Mercati completi per 42 partite; solo 1X2 per 2 partite del
+  22 dic. Gol squadra: presente solo per 11 partite (Premier League e
+  La Liga). Gençlerbirliği-Çorum FK senza quote (già iniziata alla
+  rilevazione). Il volume abbinato OddsPapi è per singola selezione: non
+  va sommato sulle 3 selezioni 1X2
+- `STORICO_QUOTE` — 1202 righe, solo 1X2 delle partite rilevate in due
+  giorni consecutivi, non tutte le quote. Il 20 dicembre aggiunte 126
+  righe (42 partite, rilevazione 1 del 19 dic e rilevazione 2 del 20 dic
+  ore 12:00). Nella versione pubblica le rilevazioni OddsPapi sono `N/D`
+  (correzione 20 dic: anche la rilevazione del 18 dic, rimasta nella
+  versione pubblica del 19 dic, è ora `N/D`); le rilevazioni Arbworld
+  dell'8 dic restano
 - `FONTI` — fonti usate e periodo di riferimento
 - `QUALITA_DATI` — dati mancanti, problemi e correzioni
 - `COPERTURA` — copertura per competizione
@@ -86,12 +88,12 @@ Le quote Back/Lay, gli importi disponibili e il volume abbinato di questo
 dossier vengono da OddsPapi e sono Betfair Exchange internazionale (.com),
 NON Betfair Italia (.it) e NON eseguibili su .it. Gli importi sono in EUR.
 La commissione Betfair .it di Arca (5% sulla vincita) non è nel dato API.
-Il controllo diretto su betfair.it del 19 dic 2026 (tentativo 12:01 CET,
-senza login, per Roma-Juventus, Liverpool-Tottenham e
-Barcellona-Real Sociedad) non è stato possibile: il sito era irraggiungibile
-dalla rotta di rete disponibile (pagina "Restricted"), quindi i prezzi .it
-sono `N/D` e la divergenza .it/.com non è misurabile per questa rilevazione.
-Dettagli nel foglio `QUALITA_DATI`.
+Il controllo diretto su betfair.it del 20 dic 2026 (tentativo 12:01 CET,
+senza login, per Atalanta-Napoli, Arsenal-Manchester United e
+Deportivo La Coruña-Real Madrid) non è stato possibile: il sito era
+irraggiungibile dalla rotta di rete disponibile (pagina "Restricted"),
+quindi i prezzi .it sono `N/D` e la divergenza .it/.com non è misurabile
+per questa rilevazione. Dettagli nel foglio `QUALITA_DATI`.
 
 Arbworld non espone quote Back e Lay separate, né importi disponibili, né
 spread. Il prezzo Arbworld è un prezzo corrente unico, da non etichettare
