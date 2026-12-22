@@ -14,64 +14,64 @@ Questo repository contiene, oltre all'xlsx, una copia in testo dei dati, in
 fedele dei fogli dell'xlsx; dove un dato manca è indicato `N/D`, mai una stima
 presentata come reale.
 
-## Stato: pilota — 21 dicembre 2026
+## Stato: pilota — 22 dicembre 2026
 
-- Partite: 8, del 21, 22 e 23 dicembre 2026 (5 + 2 + 1)
-  - Domestiche 21 dic (focus, tutte le 5): Trabzonspor-Kocaelispor,
-    Rio Ave-Benfica, Chelsea-Aston Villa, Athletic Bilbao-Real Betis,
-    Famalicão-Porto, con statistiche, forma, giocatori e probabili
-    formazioni per le 10 squadre
-  - Domestiche 22 dic: 2 (Braga-Académico de Viseu, Sporting CP-Estoril
-    Praia, Primeira Liga)
+- Partite: 3, del 22 e 23 dicembre 2026 (2 + 1 + 0; nessuna il 24 dic,
+  vigilia di Natale)
+  - Domestiche 22 dic (focus, entrambe): Braga-Académico de Viseu,
+    Sporting CP-Estoril Praia (Primeira Liga giornata 15), con
+    statistiche, forma, giocatori e probabili formazioni per le
+    4 squadre
   - Domestiche 23 dic: 1 (Olympiacos-AEK Atene, recupero 13ª giornata
     Super League Grecia, 19:00 CET)
-  - Posizioni 21-22 dic prima dell'intera giornata in corso (anticipi
-    esclusi e dichiarati in Note); Grecia 23 dic dopo la 15ª giornata
+  - Posizioni Portogallo prima dell'intera 15ª giornata (gare del 21 dic
+    escluse e dichiarate in Note); Grecia 23 dic dopo la 15ª giornata
     (Olympiacos 2° 35 pt, AEK Atene 3ª 33 pt, entrambe 14 gare).
     Champions League ed Europa League ferme fino al 19-21 gennaio 2027,
-    Conference League fase campionato chiusa il 17 dic, Ligue 1 in pausa
-    invernale fino al 2-3 gennaio 2027; altri campionati pilota in pausa
-    natalizia (vedi `COPERTURA`)
+    Conference League fase campionato chiusa il 17 dic; Premier League,
+    Pro League e Premiership riprendono il 26 dic, Primeira Liga con la
+    16ª giornata 27-30 dic, altri campionati pilota in pausa natalizia
+    (vedi `COPERTURA`)
   - Il dossier del 13 e del 14 dicembre non è stato prodotto per
     esaurimento dei crediti settimanali gratuiti; le rilevazioni di quei
     giorni mancano e non sono recuperabili (vedi `QUALITA_DATI`)
-- Copertura complessiva: 81%
-- Focus statistiche: le 5 partite del 21 dicembre, 10 squadre (2 complete
-  e verificate, 6 complete con xG non riverificato, 2 parziali con xG non
-  riverificato; xG per entrambe le squadre in 5 partite su 5). Le altre
-  3 partite hanno calendario e quote (8/8 con quote 1X2).
+- Copertura complessiva: 83%
+- Focus statistiche: le 2 partite del 22 dicembre, 4 squadre (0 complete
+  e verificate, 4 complete con xG non riverificato, 0 parziali; xG per
+  entrambe le squadre in 2 partite su 2). L'altra partita ha calendario
+  e quote (3/3 con quote 1X2).
 
 ## Fogli
 
 - `CAMPIONATI` — campionati coperti, divisione, stagione, stato del progetto
-- `PARTITE` — calendario 21-23 dicembre, stadio, posizioni e punti
-  (21-22 dic prima dell'intera giornata in corso, anticipi esclusi e
-  dichiarati in Note; Grecia 23 dic dopo la 15ª giornata)
-- `STATISTICHE` — statistiche per squadra focus, con xG (10/10 squadre) e
+- `PARTITE` — calendario 22-23 dicembre (nessuna gara pilota il 24 dic),
+  stadio, posizioni e punti (Portogallo prima dell'intera 15ª giornata,
+  gare del 21 dic escluse e dichiarate in Note; Grecia 23 dic dopo la
+  15ª giornata)
+- `STATISTICHE` — statistiche per squadra focus, con xG (4/4 squadre) e
   colonna `Stato verifica statistiche`
-- `FORMA` — 50 partite effettive, ultime 5 ufficiali per ciascuna delle
-  10 squadre focus, con xG/xGA dove reperibili
-- `SINTESI_FORMA` — 10 sintesi di forma separate dalle partite
-- `GIOCATORI` — 925 record di giocatori: stato, infortuni e sostituti, dove
-  reperibile (898 fino al 20 dic + 27 nuovi per le squadre focus del
-  21 dic, 12 esistenti aggiornati; discrepanze tra fonti registrate)
-- `PROBABILI_FORMAZIONI` — 10 probabili formazioni (squadre focus 21 dic),
+- `FORMA` — 20 partite effettive, ultime 5 ufficiali per ciascuna delle
+  4 squadre focus, con xG/xGA dove reperibili
+- `SINTESI_FORMA` — 4 sintesi di forma separate dalle partite
+- `GIOCATORI` — 934 record di giocatori: stato, infortuni e sostituti, dove
+  reperibile (925 fino al 21 dic + 9 nuovi per le squadre focus del
+  22 dic, 4 esistenti aggiornati; discrepanze tra fonti registrate)
+- `PROBABILI_FORMAZIONI` — 4 probabili formazioni (squadre focus 22 dic),
   tutte da fonti nominate; le formazioni ufficiali sono N/D, attese circa
   1 ora prima del calcio d'inizio
-- `QUOTE` — 146 righe per 8 partite. Nella versione completa
+- `QUOTE` — 51 righe per 3 partite. Nella versione completa
   (Telegram/locale): quota Back e Lay, importi disponibili, volume
   abbinato per selezione e spread da OddsPapi, Betfair Exchange
   internazionale (.com), in EUR. Nella versione pubblica di questo
   repository queste colonne sono `N/D` (vedi sotto). Il prezzo corrente
-  Arbworld è `N/D` (nessuna lettura Arbworld il 21 dic), così come
-  Moneyway. Overround 1X2 tra 100,54% e 104,78% (nessuna partita sopra
-  105%). Mercati completi per 7 partite; solo 1X2 per Olympiacos-AEK
-  Atene del 23 dic. Gol squadra: presente solo per 2 partite (Premier
-  League e La Liga). Il volume abbinato OddsPapi è per singola selezione:
-  non va sommato sulle 3 selezioni 1X2
-- `STORICO_QUOTE` — 1223 righe, solo 1X2 delle partite rilevate in due
-  giorni consecutivi, non tutte le quote. Il 21 dicembre aggiunte 21
-  righe (7 partite, rilevazione 1 del 20 dic e rilevazione 2 del 21 dic
+  Arbworld è `N/D` (nessuna lettura Arbworld il 22 dic), così come
+  Moneyway. Overround 1X2 tra 100,61% e 101,04% (nessuna partita sopra
+  105%). Mercati completi per 3 partite su 3. Gol squadra: assente dal
+  feed per tutte le 3 partite. Il volume abbinato OddsPapi è per singola
+  selezione: non va sommato sulle 3 selezioni 1X2
+- `STORICO_QUOTE` — 1232 righe, solo 1X2 delle partite rilevate in due
+  giorni consecutivi, non tutte le quote. Il 22 dicembre aggiunte 9
+  righe (3 partite, rilevazione 1 del 21 dic e rilevazione 2 del 22 dic
   ore 12:00). Nella versione pubblica le rilevazioni OddsPapi sono `N/D`;
   le rilevazioni Arbworld dell'8 dic restano
 - `FONTI` — fonti usate e periodo di riferimento
@@ -84,9 +84,9 @@ Le quote Back/Lay, gli importi disponibili e il volume abbinato di questo
 dossier vengono da OddsPapi e sono Betfair Exchange internazionale (.com),
 NON Betfair Italia (.it) e NON eseguibili su .it. Gli importi sono in EUR.
 La commissione Betfair .it di Arca (5% sulla vincita) non è nel dato API.
-Il controllo diretto su betfair.it del 21 dic 2026 (tentativo 12:01-12:06
-CET, senza login, per Trabzonspor-Kocaelispor, Chelsea-Aston Villa e
-Athletic Bilbao-Real Betis) non è stato possibile: il sito era
+Il controllo diretto su betfair.it del 22 dic 2026 (tentativo 12:01
+CET, senza login, per Braga-Académico de Viseu, Sporting CP-Estoril
+Praia e Olympiacos-AEK Atene) non è stato possibile: il sito era
 irraggiungibile dalla rotta di rete disponibile (pagina "Restricted"),
 quindi i prezzi .it sono `N/D` e la divergenza .it/.com non è misurabile
 per questa rilevazione. Dettagli nel foglio `QUALITA_DATI`.
