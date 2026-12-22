@@ -1,51 +1,21 @@
 Squadra,Data,Avversario,Competizione,Risultato,Casa/Trasferta,Gol fatti,Gol subiti,xG,xGA,Fonte / Note
-Aston Villa,2026-11-28,Ipswich Town,Premier League,2-2,trasferta,2,2,2.21,0.83,FootballDatabase/PitchLab Aston Villa risultati; xG TifoLab Aston Villa Stats 2026/27 Premier League
-Aston Villa,2026-12-02,Everton,Premier League,2-1,casa,2,1,1.81,2.2,FootballDatabase/PitchLab Aston Villa risultati; xG TifoLab Aston Villa Stats 2026/27 Premier League
-Aston Villa,2026-12-05,Crystal Palace,Premier League,3-3,casa,3,3,1.86,0.53,FootballDatabase/PitchLab Aston Villa risultati; xG TifoLab Aston Villa Stats 2026/27 Premier League
-Aston Villa,2026-12-08,Paris Saint-Germain,UEFA Champions League,1-1,casa,1,1,1.82,1.72,FootballDatabase/PitchLab Aston Villa risultati; xG SmartMatchData Aston Villa vs Paris Saint-Germain 08/12/2026
-Aston Villa,2026-12-13,Coventry City,Premier League,6-0,trasferta,6,0,3.44,1.08,FootballDatabase/PitchLab Aston Villa risultati; xG TifoLab Aston Villa Stats 2026/27 Premier League
-Athletic Bilbao,2026-12-01,Numancia,Copa del Rey,2-0 V,Trasferta,2,0,N/D,N/D,FotMob/Sports Mole (risultato); xG coppa non reperito
-Athletic Bilbao,2026-12-06,Real Madrid,La Liga,1-1 P,Casa,1,1,1.1,0.73,"Futbaly/SofaScore (xG 1,10-0,73); FotMob (risultato)"
-Athletic Bilbao,2026-12-09,Rayo Vallecano,La Liga,5-0 V,Trasferta,5,0,2,0.81,"xgEdge/FotMob (xG 2,00-0,81); Sports Mole (recupero giornata 8)"
-Athletic Bilbao,2026-12-13,Deportivo La Coruña,La Liga,1-1 P,Trasferta,1,1,1.45,0.6,"xgEdge/SportMetrics (xG 1,45-0,60)"
-Athletic Bilbao,2026-12-17,Granada,Copa del Rey,6-0 V,Trasferta,6,0,N/D,N/D,FotMob/Sports Mole/UEFA-style form guide (risultato); xG coppa non reperito
-Benfica,2026-11-30,Famalicão,Primeira Liga,4-0 V,Casa,4,0,N/D,N/D,ScoutPicks/PreviaXI/TugaFutebol
-Benfica,2026-12-05,Nacional,Primeira Liga,4-0 V,Trasferta,4,0,N/D,N/D,ScoutPicks/PreviaXI/TugaFutebol
-Benfica,2026-12-10,OFI Creta,UEFA Europa League,6-1 V,Casa,6,1,N/D,N/D,TugaFutebol/LockedIn90/EightOdds
-Benfica,2026-12-14,SC Braga,Primeira Liga,3-2 V,Casa,3,2,N/D,N/D,ScoutPicks/PreviaXI/TugaFutebol
-Benfica,2026-12-17,Tondela,Taça de Portugal,3-1 V,Casa,3,1,N/D,N/D,Sports Mole; TugaFutebol/LockedIn90
-Chelsea,2026-11-21,Leeds United,Premier League,1-4,casa,1,4,0.65,2.77,PitchLab Chelsea 2026/27 risultati; xG StatMuse Chelsea game logs
-Chelsea,2026-11-27,Nottingham Forest,Premier League,2-3,trasferta,2,3,1.24,1.45,PitchLab Chelsea 2026/27 risultati; xG StatMuse Chelsea game logs
-Chelsea,2026-12-02,Crystal Palace,Premier League,2-1,casa,2,1,1.86,1.23,PitchLab Chelsea 2026/27 risultati; xG StatMuse Chelsea game logs
-Chelsea,2026-12-05,Liverpool,Premier League,3-0,casa,3,0,2.91,0.7,PitchLab Chelsea 2026/27 risultati; xG StatMuse Chelsea game logs
-Chelsea,2026-12-12,Manchester City,Premier League,3-3,trasferta,3,3,1.52,3.23,PitchLab Chelsea 2026/27 risultati; xG StatMuse Chelsea game logs (altri provider: FotMob via xgEdge 1.51-3.12)
-Famalicão,2026-11-01,Braga,Primeira Liga,0-3 P,Trasferta,0,3,0.19,1.19,Sportmetrics/FotMob risultati; xG xGoalsPro
-Famalicão,2026-11-06,Arouca,Primeira Liga,1-0 V,Casa,1,0,0.82,0.4,Sportmetrics/FotMob risultati; xG xGoalsPro
-Famalicão,2026-11-30,Benfica,Primeira Liga,0-4 P,Trasferta,0,4,0.91,3.99,Sportmetrics/FotMob risultati; xG xGoalsPro
-Famalicão,2026-12-06,Académico Viseu,Primeira Liga,3-1 V,Casa,3,1,2.5,1.26,Sportmetrics/FotMob risultati; xG xGoalsPro
-Famalicão,2026-12-13,Moreirense,Primeira Liga,2-2 P,Trasferta,2,2,1.35,0.94,"Dia de Jogo/Sportmetrics 13/12/2026; xG xGoalsPro (xgEdge 1,33/0,90 quasi concorde)"
-Kocaelispor,2026-11-21,Fenerbahçe,Süper Lig,2-2 P,Casa,2,2,1.39,0.58,Sportradar 21/11/2026; xG Linewise/xgEdge 1.39-0.58
-Kocaelispor,2026-11-29,Çorum FK,Süper Lig,1-0 V,Trasferta,1,0,2.6,0.45,Oleball/Forebet risultati; xG Linewise Çorum-Kocaelispor 0.45-2.60
-Kocaelispor,2026-12-02,Serik Belediyespor,Türkiye Kupası,5-0 V,Casa,5,0,N/D,N/D,Oleball/Forebet 02/12/2026; xG coppa non reperito da fonte affidabile
-Kocaelispor,2026-12-06,Erzurumspor FK,Süper Lig,2-2 P,Trasferta,2,2,1.68,1.26,Sportradar; xG Linewise Erzurumspor-Kocaelispor 1.26-1.68
-Kocaelispor,2026-12-13,Gençlerbirliği,Süper Lig,2-1 V,Casa,2,1,2.5,1.14,Sportradar; xG Linewise Kocaelispor-Gençlerbirliği 2.50-1.14
-Porto,2026-11-29,Sporting CP,Primeira Liga,2-0 V,Casa,2,0,1.94,0.65,Dia de Jogo/OneFootball risultati; xG xGoalsPro
-Porto,2026-12-05,Santa Clara,Primeira Liga,2-2 P,Trasferta,2,2,1.07,0.76,Dia de Jogo/Sportradar risultati; xG xGoalsPro
-Porto,2026-12-09,Liverpool,UEFA Champions League,2-1 V,Trasferta,2,1,1.53,2.21,Dia de Jogo/Sportradar risultati; xG xGoalsPro
-Porto,2026-12-13,Estrela Amadora,Primeira Liga,3-2 V,Casa,3,2,2.2,1.14,Dia de Jogo/Sportradar risultati; xG xGoalsPro
-Porto,2026-12-17,União de Leiria,Taça de Portugal,2-0 V,Trasferta,2,0,N/D,N/D,"Dia de Jogo/VAVEL 17/12/2026 risultato; xG partita non verificabile in modo concorde (fonti modello discordanti), quindi N/D"
-Real Betis,2026-12-01,Extremadura 1924,Copa del Rey,3-1 V,Trasferta,3,1,N/D,N/D,UEFA.com/FotMob (risultato); xG coppa non reperito
-Real Betis,2026-12-06,Atlético Madrid,La Liga,6-5 V,Trasferta,6,5,1.85,3.21,"SportMetrics/Futbaly (xG 1,85-3,21); UEFA.com (risultato)"
-Real Betis,2026-12-09,Como,UEFA Champions League,0-0 P,Casa,0,0,0.36,0.82,"UEFA.com (risultato); SofaScore via Futbaly (xG 0,36-0,82)"
-Real Betis,2026-12-12,Racing Santander,La Liga,1-1 P,Casa,1,1,2.84,0.7,"Moneyball (xG 2,84-0,70); UEFA.com/FotMob (risultato). Nota: SportMetrics riporta 2,87-1,43, discrepanza xGA registrata"
-Real Betis,2026-12-15,Zamora,Copa del Rey,3-0 V,Trasferta,3,0,N/D,N/D,UEFA.com/FotMob (risultato); xG coppa non reperito
-Rio Ave,2026-11-08,SC Braga,Primeira Liga,0-1 S,Casa,0,1,N/D,N/D,ScoutPicks/PreviaXI/TugaFutebol
-Rio Ave,2026-11-22,Vianense,Taça de Portugal,0-1 S,Trasferta,0,1,N/D,N/D,Sports Mole; TugaFutebol/EightOdds
-Rio Ave,2026-11-28,Arouca,Primeira Liga,0-0 P,Trasferta,0,0,N/D,N/D,ScoutPicks/PreviaXI/TugaFutebol
-Rio Ave,2026-12-06,Casa Pia,Primeira Liga,2-2 P,Casa,2,2,N/D,N/D,ScoutPicks/PreviaXI/TugaFutebol
-Rio Ave,2026-12-12,Marítimo,Primeira Liga,2-1 V,Trasferta,2,1,N/D,N/D,Sports Mole 19-20/12/2026; TugaFutebol/LockedIn90
-Trabzonspor,2026-11-30,Göztepe,Süper Lig,1-0 V,Trasferta,1,0,0.79,1.33,FotMob risultati; xG Linewise Göztepe-Trabzonspor
-Trabzonspor,2026-12-06,Çorum FK,Süper Lig,3-0 V,Casa,3,0,1.7,0.95,FotMob/Sportradar; xG Linewise Trabzonspor-Çorum FK
-Trabzonspor,2026-12-10,FK Jablonec,UEFA Conference League,2-0 V,Casa,2,0,2.31,0.39,FotMob (Opta via After90 10/12/2026) xG 2.31-0.39
-Trabzonspor,2026-12-13,Fenerbahçe,Süper Lig,1-3 S,Trasferta,1,3,0.93,2.25,FotMob/Sportradar; xG Linewise/xgEdge 0.93-2.25 (vedi note su 3.03)
-Trabzonspor,2026-12-17,FK Crvena zvezda,UEFA Conference League,1-2 S,Trasferta,1,2,0.9,2.07,"FotMob risultati 17/12; xG Yardbarker 0.90-2.07 (altri fornitori diversi, vedi note)"
+Académico de Viseu,2026-11-01,Rio Ave,Primeira Liga,2-1 V,Casa,2,1,N/D,N/D,FotMob
+Académico de Viseu,2026-11-08,Nacional,Primeira Liga,0-1 S,Trasferta,0,1,N/D,N/D,FotMob
+Académico de Viseu,2026-11-28,Alverca,Primeira Liga,1-2 S,Casa,1,2,N/D,N/D,FotMob
+Académico de Viseu,2026-12-06,Famalicão,Primeira Liga,1-3 S,Trasferta,1,3,N/D,N/D,FotMob
+Académico de Viseu,2026-12-11,Arouca,Primeira Liga,1-1 P,Casa,1,1,N/D,N/D,FotMob/Sports Mole 20/12/2026
+Braga,2026-11-30,Casa Pia,Primeira Liga,1-1 P,Trasferta,1,1,2.41,0.74,FotMob; xG SportMetrics/xgEdge (2.41-0.74)
+Braga,2026-12-05,Arouca,Primeira Liga,3-2 V,Casa,3,2,2.07,1.99,FotMob; xG SportMetrics (2.07-1.99)
+Braga,2026-12-10,Brann,UEFA Conference League,0-1 S,Trasferta,0,1,N/D,N/D,FotMob
+Braga,2026-12-14,Benfica,Primeira Liga,2-3 S,Trasferta,2,3,N/D,N/D,FotMob/Sky Sports
+Braga,2026-12-17,Egnatia,UEFA Conference League,4-2 V,Casa,4,2,N/D,N/D,FotMob/Sports Mole 20/12/2026
+Estoril Praia,2026-10-31,Porto,Primeira Liga,0-4 P,Trasferta,0,4,N/D,N/D,Sports Mole fixtures/results 2026-27; Global Sports Archive
+Estoril Praia,2026-11-21,Felgueiras 1932,Taça de Portugal,2-3 P,Casa,2,3,N/D,N/D,Sports Mole fixtures/results 2026-27 (4º turno)
+Estoril Praia,2026-11-29,Gil Vicente,Primeira Liga,1-4 P,Trasferta,1,4,N/D,N/D,Sports Mole fixtures/results 2026-27
+Estoril Praia,2026-12-06,Vitória Guimarães,Primeira Liga,0-0 P,Casa,0,0,N/D,N/D,Sports Mole fixtures/results 2026-27
+Estoril Praia,2026-12-12,Santa Clara,Primeira Liga,2-0 V,Casa,2,0,N/D,N/D,Sports Mole 21/12/2026; Sports Mole fixtures/results
+Sporting CP,2026-11-29,Porto,Primeira Liga,0-2 P,Trasferta,0,2,N/D,N/D,FBref 2026-2027 Scores & Fixtures
+Sporting CP,2026-12-04,Marítimo,Primeira Liga,3-2 V,Casa,3,2,N/D,N/D,FBref 2026-2027 Scores & Fixtures
+Sporting CP,2026-12-08,Roma,UEFA Champions League,0-0 P,Trasferta,0,0,N/D,N/D,FBref 2026-2027 Scores & Fixtures
+Sporting CP,2026-12-12,Gil Vicente,Primeira Liga,4-0 V,Trasferta,4,0,N/D,N/D,FBref 2026-2027; Sports Mole 21/12/2026
+Sporting CP,2026-12-16,Atlético CP,Taça de Portugal,7-1 V,Casa,7,1,N/D,N/D,"SofaScore/Sports Mole 21/12/2026 (7-1, quarti Taça)"

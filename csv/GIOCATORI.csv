@@ -26,7 +26,7 @@ Roma,Donyell Malen,Attaccante,In dubbio,"Lieve problema al tallone, limitato al 
 Roma,Mario Hermoso,Difensore centrale,In dubbio,"Problema muscolare/contusione, lavoro a parte; alcune probabili lo includono titolare",N/D,Koulierakis,N/D,FotMob/TuttoFantacalcio/StadioSport 19/12/2026 (club attuale coerente con rosa/probabile),2026-12-19 12:00 CET
 Roma,Manu Koné,Centrocampista,Rientrato,"Influenza, in gruppo",N/D,N/D,N/D,"Sports Mole, 7 dic 2026",2026-12-08 08:43 CET
 Sporting CP,Fotis Ioannidis,Attaccante,In dubbio,"DISCREPANZA: Sports Mole dubbio dolore gamba sinistra/no allenamento in campo; Bueon rientrato in gruppo, in rosa ma non titolare (2 sedute); FreeTips/SoccerNews infortunato/fuori fino fine dic",N/D,N/D,N/D,"Sports Mole (10-11 dic 2026); Bueon, fonti PT citate: Observador/O Jogo/A Bola/Record/zerozero (11 dic 2026); FreeTips (11 dic 2026); SoccerNews agg. 11 dic 2026, rilevazione 12 dic 2026",2026-12-12 12:00 CET
-Sporting CP,Nuno Santos,Difensore/Esterno,Infortunato,Fastidio muscolare dopo rientro da lunga assenza; atteso fuori,N/D,N/D,N/D,"Sports Mole (10-11 dic 2026); Bueon, fonti PT citate: Observador/O Jogo/A Bola/Record/zerozero (11 dic 2026); FreeTips (11 dic 2026), rilevazione 12 dic 2026",2026-12-12 12:00 CET
+Sporting CP,Nuno Santos,Difensore / esterno sinistro,Indisponibile,"Lunga assenza per infortunio al ginocchio; annunciato fine carriera lunedì 21/12, omaggiato in serata ad Alvalade; club 2026/27 Sporting CP",N/D,N/D,N/D,Sports Mole 21/12/2026; Dia de Jogo 22/12/2026; FotMob indisponibili,2026-12-22 12:00 CET
 Sporting CP,João Simões,Centrocampista,Rientrato,"Coscia/malessere vs Marítimo, tornato ad allenarsi, disponibile",N/D,N/D,N/D,"Sports Mole, 7 dic 2026",2026-12-08 08:43 CET
 Viking,Sondre Bjørshol,Difensore,Infortunato,Ginocchio,N/D,N/D,N/D,"Sports Mole, 7 dic 2026",2026-12-08 08:43 CET
 Viking,Martin Roseth,Difensore,Infortunato,Ginocchio,N/D,N/D,N/D,"Sports Mole, 7 dic 2026",2026-12-08 08:43 CET
@@ -525,10 +525,10 @@ Mjällby,Timo Stavitski,Centrocampista,Infortunato,"Schiena, fermo da maggio",N/
 Mjällby,Villum Dalsgaard,Difensore,Infortunato,Fuori da inizio settembre,N/D,N/D,N/D,Tuttomercatoweb,2026-12-17 12:00 CET
 Mjällby,Tony Miettinen,Difensore,Infortunato,Unico assente secondo una preview (oltre ai lungodegenti),N/D,N/D,N/D,qmvn preview,2026-12-17 12:00 CET
 Mjällby,Dennis Hadžićadunić,Difensore,In dubbio,Golmates lo indica squalificato (rosso ultima giornata); TMW: nessuno squalificato. Discrepanza non risolta: verificare lista UEFA,N/D,N/D,N/D,golmates.com vs Tuttomercatoweb,2026-12-17 12:00 CET
-Braga,Gustaf Lagerbielke,Difensore,Infortunato,Muscolare,N/D,N/D,N/D,Sports Mole 15/12/2026,2026-12-17 12:00 CET
-Braga,Sikou Niakaté,Difensore,Infortunato,Rottura tendine d'Achille,N/D,N/D,N/D,Sports Mole,2026-12-17 12:00 CET
+Braga,Gustaf Lagerbielke,Difensore centrale,Infortunato,Problema muscolare,N/D,Sergio Barcia,N/D,Sports Mole 20/12/2026; Flashscore.pt,2026-12-22 12:00 CET
+Braga,Sikou Niakaté,Difensore centrale,Infortunato,"Tendine d'Achille, assenza di lungo corso",N/D,Sergio Barcia / Adrian Bajrami,N/D,Sports Mole 20/12/2026; Flashscore.pt anteprima 22/12,2026-12-22 12:00 CET
 Braga,Adrian Barišić,Difensore,In dubbio,"Uscito infortunato 1° tempo vs Benfica; Sports Mole dubbio, altre fonti fuori o titolare. Discrepanza",N/D,N/D,N/D,Sports Mole; Bawler; ScoreBat,2026-12-17 12:00 CET
-Braga,Jonas Wind,Attaccante,Infortunato,Assente da 3 gare; indisponibile,N/D,N/D,N/D,Sports Mole; SportsBuddy,2026-12-17 12:00 CET
+Braga,Jonas Wind,Attaccante,Infortunato,Assente nelle ultime gare,N/D,Jovan Milošević,N/D,Sports Mole 20/12/2026; Flashscore.pt,2026-12-22 12:00 CET
 Braga,Tomás Marqués,N/D,In dubbio,Dubbio secondo Bawler/SportsBuddy,N/D,N/D,N/D,Bawler 17/12,2026-12-17 12:00 CET
 Braga,Gabri Martínez,Attaccante,Disponibile,"Rientra da squalifica domestica, disponibile in Europa",N/D,N/D,N/D,Sports Mole,2026-12-17 12:00 CET
 Egnatia,Eljon Sota,Difensore,Infortunato,Infortunio (alcune fonti lo mettono in XI probabile: discrepanza),N/D,N/D,N/D,Sports Mole vs PlaymakerStats,2026-12-17 12:00 CET
@@ -924,3 +924,12 @@ Famalicão,Finn van Breemen,Difensore centrale,Indisponibile,"Infortunio cavigli
 Famalicão,Leny Meyer,Terzino sinistro,Indisponibile,Infortunio coscia/anca (fonti discordanti sulla sede esatta); assente a Moreirense,N/D,Pedro Bondo,N/D,Dia de Jogo 17-21/12/2026; Sports Mole (coscia) / WhoScored (anca) preview,2026-12-21 12:00 CET
 Famalicão,Patricio Salas,Attaccante,Indisponibile,"Infortunio (coscia secondo 7M); 92 minuti in campionato, 0 gol (FotMob)",N/D,Georgios Koutsias (titolare),Koutsias 8 gol in Primeira Liga in 14 presenze (PreviaXI); 10 gol in 16 gare totali (Dia de Jogo),Dia de Jogo assenti 21/12/2026; FotMob profilo Salas (club attuale Famalicão),2026-12-21 12:00 CET
 Famalicão,Mattheus Matarra,Difensore centrale,Indisponibile,Assente senza data di rientro indicata,N/D,N/D,N/D,Dia de Jogo assenti 21/12/2026,2026-12-21 12:00 CET
+Braga,Adrian Leon Barišić,Difensore centrale,In dubbio/Infortunato,"Uscito infortunato vs Benfica 14/12, assente vs Egnatia 17/12; Sports Mole lo dà in dubbio, Flashscore.pt indisponibile",N/D,Adrian Bajrami (Flashscore.pt) / Bright Arrey-Mbi (Sports Mole),N/D,Sports Mole 20/12/2026; Flashscore.pt,2026-12-22 12:00 CET
+Braga,Tomás Marqués (Tommy Marqués),Centrocampista,Infortunato,"Assente nelle ultime gare, problema fisico",N/D,N/D,N/D,Sports Mole 20/12/2026; Flashscore.pt,2026-12-22 12:00 CET
+Académico de Viseu,Luís Silva,Centrocampista (capitano),Squalificato,Accumulo 5 cartellini gialli,N/D,André Ceitil (alt. Alejandro Mestanza),N/D,Sports Mole 20/12/2026; Flashscore.pt,2026-12-22 12:00 CET
+Académico de Viseu,Miguel Brau (Miguel Ángel Brau),Terzino sinistro,Infortunato,"Infortunio di novembre, potrebbe saltare la 4ª gara consecutiva; Flashscore.pt: rientro inizio 2027",N/D,Gu Costa,N/D,Sports Mole 20/12/2026; Flashscore.pt,2026-12-22 12:00 CET
+Sporting CP,Maximiliano Araújo,Difensore / terzino sinistro,Squalificato,Un turno per accumulo ammonizioni (quinto giallo a Barcelos vs Gil Vicente); club 2026/27 Sporting CP,N/D,"Georgios Vagiannidis (probabile, Sports Mole/Dia de Jogo)",N/D,Sports Mole 21/12/2026; Dia de Jogo 22/12/2026,2026-12-22 12:00 CET
+Estoril Praia,Fabrício Garcia,Attaccante,Infortunato,"Lesione legamento crociato (vs Braga a settembre), 10ª gara consecutiva saltata; club 2026/27 Estoril Praia",N/D,N/D,N/D,Sports Mole 21/12/2026; Dia de Jogo 22/12/2026; FotMob indisponibili,2026-12-22 12:00 CET
+Estoril Praia,Israel Salazar,Attaccante,Infortunato,"Lesione legamento crociato, lunga assenza; club 2026/27 Estoril Praia",N/D,N/D,N/D,Sports Mole 21/12/2026; Dia de Jogo 22/12/2026; FotMob/Transfermarkt indisponibili,2026-12-22 12:00 CET
+Estoril Praia,Xeka,Centrocampista,Infortunato,"Problemi fisici, ha saltato le ultime due gare, recupero difficile; club 2026/27 Estoril Praia",N/D,N/D,N/D,Dia de Jogo antevisão 16-22/12/2026 (cit. Record),2026-12-22 12:00 CET
+Estoril Praia,André Lacximicant,N/D,In dubbio,Dubbio fisico; club 2026/27 Estoril Praia,N/D,N/D,N/D,Dia de Jogo 22/12/2026 (cit. Record),2026-12-22 12:00 CET
