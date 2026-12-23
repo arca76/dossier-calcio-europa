@@ -1,21 +1,11 @@
 Squadra,Data,Avversario,Competizione,Risultato,Casa/Trasferta,Gol fatti,Gol subiti,xG,xGA,Fonte / Note
-Académico de Viseu,2026-11-01,Rio Ave,Primeira Liga,2-1 V,Casa,2,1,N/D,N/D,FotMob
-Académico de Viseu,2026-11-08,Nacional,Primeira Liga,0-1 S,Trasferta,0,1,N/D,N/D,FotMob
-Académico de Viseu,2026-11-28,Alverca,Primeira Liga,1-2 S,Casa,1,2,N/D,N/D,FotMob
-Académico de Viseu,2026-12-06,Famalicão,Primeira Liga,1-3 S,Trasferta,1,3,N/D,N/D,FotMob
-Académico de Viseu,2026-12-11,Arouca,Primeira Liga,1-1 P,Casa,1,1,N/D,N/D,FotMob/Sports Mole 20/12/2026
-Braga,2026-11-30,Casa Pia,Primeira Liga,1-1 P,Trasferta,1,1,2.41,0.74,FotMob; xG SportMetrics/xgEdge (2.41-0.74)
-Braga,2026-12-05,Arouca,Primeira Liga,3-2 V,Casa,3,2,2.07,1.99,FotMob; xG SportMetrics (2.07-1.99)
-Braga,2026-12-10,Brann,UEFA Conference League,0-1 S,Trasferta,0,1,N/D,N/D,FotMob
-Braga,2026-12-14,Benfica,Primeira Liga,2-3 S,Trasferta,2,3,N/D,N/D,FotMob/Sky Sports
-Braga,2026-12-17,Egnatia,UEFA Conference League,4-2 V,Casa,4,2,N/D,N/D,FotMob/Sports Mole 20/12/2026
-Estoril Praia,2026-10-31,Porto,Primeira Liga,0-4 P,Trasferta,0,4,N/D,N/D,Sports Mole fixtures/results 2026-27; Global Sports Archive
-Estoril Praia,2026-11-21,Felgueiras 1932,Taça de Portugal,2-3 P,Casa,2,3,N/D,N/D,Sports Mole fixtures/results 2026-27 (4º turno)
-Estoril Praia,2026-11-29,Gil Vicente,Primeira Liga,1-4 P,Trasferta,1,4,N/D,N/D,Sports Mole fixtures/results 2026-27
-Estoril Praia,2026-12-06,Vitória Guimarães,Primeira Liga,0-0 P,Casa,0,0,N/D,N/D,Sports Mole fixtures/results 2026-27
-Estoril Praia,2026-12-12,Santa Clara,Primeira Liga,2-0 V,Casa,2,0,N/D,N/D,Sports Mole 21/12/2026; Sports Mole fixtures/results
-Sporting CP,2026-11-29,Porto,Primeira Liga,0-2 P,Trasferta,0,2,N/D,N/D,FBref 2026-2027 Scores & Fixtures
-Sporting CP,2026-12-04,Marítimo,Primeira Liga,3-2 V,Casa,3,2,N/D,N/D,FBref 2026-2027 Scores & Fixtures
-Sporting CP,2026-12-08,Roma,UEFA Champions League,0-0 P,Trasferta,0,0,N/D,N/D,FBref 2026-2027 Scores & Fixtures
-Sporting CP,2026-12-12,Gil Vicente,Primeira Liga,4-0 V,Trasferta,4,0,N/D,N/D,FBref 2026-2027; Sports Mole 21/12/2026
-Sporting CP,2026-12-16,Atlético CP,Taça de Portugal,7-1 V,Casa,7,1,N/D,N/D,"SofaScore/Sports Mole 21/12/2026 (7-1, quarti Taça)"
+AEK Atene,2026-12-02,Asteras Tripolis,Coppa di Grecia,1-0 V,Casa,1,0,1.98,0.64,"AEK 1-0 Asteras Tripolis; xG: BananaGoal/Nerdytips 'real xG' 1.98-0.64; non riverificato con seconda fonte indipendente (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
+AEK Atene,2026-12-08,Galatasaray,UEFA Champions League,3-3 P,Casa,3,3,2.52,1.44,"AEK 3-3 Galatasaray; xG: SmartMatchData/Futbaly 2.52-1.44; xGoalsPro 2.61-1.38: lieve discrepanza registrata (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
+AEK Atene,2026-12-13,Volos NFC,Super League Grecia,4-0 V,Casa,4,0,2.76,0.43,"AEK 4-0 Volos; xG: xgEdge/TheStatsAPI (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
+AEK Atene,2026-12-16,Atromitos,Super League Grecia,3-0 V,Trasferta,3,0,2.05,0.71,"Atromitos 0-3 AEK; xG: FootballAN; non riverificato con seconda fonte (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
+AEK Atene,2026-12-20,Aris Salonicco,Super League Grecia,0-0 P,Trasferta,0,0,0.9,1.1,"Aris 0-0 AEK; xG: xgEdge/TheStatsAPI (API-Football 0.96-1.18; FotMob via PitchBriefing AEK 0.82, Aris 1.41) (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
+Olympiacos,2026-11-29,Aris Salonicco,Super League Grecia,2-0 V,Trasferta,2,0,1.94,1.46,"Aris 0-2 Olympiacos; xG: Stadiro/TheStatsAPI-like feed; altre fonti 1.99-2.96 xG: discrepanza registrata, valore scelto 1.94 (concordano Stadiro e NameScore) (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
+Olympiacos,2026-12-02,Panathinaikos,Coppa di Grecia,3-0 V,Casa,3,0,1.21,0.76,"Olympiacos 3-0 Panathinaikos; xG: Flashscore; Nerdytips da' 1.40-0.76: discrepanza xG registrata (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
+Olympiacos,2026-12-10,Celje,UEFA Europa League,1-1 P,Trasferta,1,1,1.81,1.02,"Celje 1-1 Olympiacos; xG: Futbaly/90minwaffle (1.81-1.02); xGoalsPro 1.83-1.06, Sportmonks 2.38-1.20: discrepanze registrate (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
+Olympiacos,2026-12-13,Atromitos,Super League Grecia,2-1 V,Trasferta,2,1,2.54,1.24,"Atromitos 1-2 Olympiacos; xG: xgEdge/TheStatsAPI (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
+Olympiacos,2026-12-20,Panetolikos,Super League Grecia,4-0 V,Casa,4,0,5.41,0.02,"Olympiacos 4-0 Panetolikos; xG: xgEdge/TheStatsAPI (FotMob via PitchBriefing 5.63; API-Football 5.50-0.08) (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"

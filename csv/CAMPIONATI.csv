@@ -1,15 +1,15 @@
 Paese,Federazione,Nome campionato,Divisione,Stagione,Copertura statistica,Disponibilità quote,Livello di completezza,Stato progetto
-Italia,FIGC,Serie A,1ª divisione,2026/27,Alta,Betfair,"Pilota - partite 22-24 dic: nessuna (pausa, ripresa 2-3 gen 2027)",Pilota
-Inghilterra,FA,Premier League,1ª divisione,2026/27,Alta,Betfair,Pilota - partite 22-24 dic: nessuna (prossima giornata 26-27 dic),Pilota
-Spagna,RFEF,La Liga,1ª divisione,2026/27,Alta,Betfair,"Pilota - partite 22-24 dic: nessuna (pausa, ripresa 2-4 gen 2027)",Pilota
-Germania,DFB,Bundesliga,1ª divisione,2026/27,Alta,Betfair,"Pilota - partite 22-24 dic: nessuna (pausa invernale, ripresa 8 gen 2027)",Pilota
-Francia,FFF,Ligue 1,1ª divisione,2026/27,Alta,Betfair,Pilota - partite 22-24 dic: nessuna (pausa invernale fino al 2-3 gen 2027),Pilota
-Portogallo,FPF,Primeira Liga,1ª divisione,2026/27,Alta,Betfair,"Pilota - 2 partite 22-24 dic (giornata 15, 22 dic; 16ª giornata 27-30 dic)",Pilota
-Paesi Bassi,KNVB,Eredivisie,1ª divisione,2026/27,Alta,Betfair,"Pilota - partite 22-24 dic: nessuna (pausa invernale, ripresa 8 gen 2027)",Pilota
-Belgio,RBFA,Pro League,1ª divisione,2026/27,Alta,Betfair,Pilota - partite 22-24 dic: nessuna (ripresa 26 dic),Pilota
-Turchia,TFF,Süper Lig,1ª divisione,2026/27,Alta,Betfair,"Pilota - partite 22-24 dic: nessuna (pausa, ripresa 15-18 gen 2027)",Pilota
-Grecia,EPO,Super League,1ª divisione,2026/27,Media,Betfair,Pilota - 1 partita 22-24 dic (recupero giornata 13 il 23 dic),Pilota
-Scozia,SFA,Premiership,1ª divisione,2026/27,Media,Betfair,Pilota - partite 22-24 dic: nessuna (ripresa 26 dic),Pilota
+Italia,FIGC,Serie A,1ª divisione,2026/27,Alta,Betfair,"Pilota - partite 23-25 dic: nessuna (pausa, ripresa 2 gen 2027)",Pilota
+Inghilterra,FA,Premier League,1ª divisione,2026/27,Alta,Betfair,Pilota - partite 23-25 dic: nessuna (ripresa 26 dic),Pilota
+Spagna,RFEF,La Liga,1ª divisione,2026/27,Alta,Betfair,"Pilota - partite 23-25 dic: nessuna (pausa, ripresa 2 gen 2027)",Pilota
+Germania,DFB,Bundesliga,1ª divisione,2026/27,Alta,Betfair,"Pilota - partite 23-25 dic: nessuna (pausa invernale, ripresa 8 gen 2027)",Pilota
+Francia,FFF,Ligue 1,1ª divisione,2026/27,Alta,Betfair,"Pilota - partite 23-25 dic: nessuna (pausa invernale, ripresa 2 gen 2027)",Pilota
+Portogallo,FPF,Primeira Liga,1ª divisione,2026/27,Alta,Betfair,Pilota - partite 23-25 dic: nessuna (16ª giornata 27-30 dic),Pilota
+Paesi Bassi,KNVB,Eredivisie,1ª divisione,2026/27,Alta,Betfair,"Pilota - partite 23-25 dic: nessuna (pausa invernale, ripresa 8 gen 2027)",Pilota
+Belgio,RBFA,Pro League,1ª divisione,2026/27,Alta,Betfair,Pilota - partite 23-25 dic: nessuna (ripresa 26 dic),Pilota
+Turchia,TFF,Süper Lig,1ª divisione,2026/27,Alta,Betfair,"Pilota - partite 23-25 dic: nessuna (pausa, ripresa 15 gen 2027)",Pilota
+Grecia,EPO,Super League,1ª divisione,2026/27,Media,Betfair,Pilota - 1 partita 23-25 dic (recupero giornata 13 il 23 dic; nessuna 24-25 dic),Pilota
+Scozia,SFA,Premiership,1ª divisione,2026/27,Media,Betfair,Pilota - partite 23-25 dic: nessuna (ripresa 26 dic),Pilota
 Austria,ÖFB,Bundesliga,1ª divisione,2026/27,Media,Betfair,Architettura pronta - non ancora raccolta,Fase 2
 Svizzera,ASF,Super League,1ª divisione,2026/27,Media,Betfair,Architettura pronta - non ancora raccolta,Fase 2
 Danimarca,DBU,Superliga,1ª divisione,2026/27,Media,Betfair,Architettura pronta - non ancora raccolta,Fase 2
@@ -52,9 +52,9 @@ Andorra,FAF,Primera Divisió,1ª divisione,2026/27,Bassa,N/D,Architettura pronta
 Isole Faroe,FSF,Premier League,1ª divisione,2026,Bassa,N/D,Architettura pronta - non ancora raccolta,Fase 2
 San Marino,FSGC,Campionato Sammarinese,1ª divisione,2026/27,Bassa,N/D,Architettura pronta - non ancora raccolta,Fase 2
 Gibilterra,GFA,Gibraltar Football League,1ª divisione,2026/27,Bassa,N/D,Architettura pronta - non ancora raccolta,Fase 2
-UEFA,UEFA,Champions League,Coppa - league phase,2026/27,Alta,Betfair,Pilota - partite 22-24 dic: nessuna (prossima giornata 19-20 gen 2027),Pilota
-UEFA,UEFA,Europa League,Coppa - league phase,2026/27,Alta,Betfair,Pilota - partite 22-24 dic: nessuna (prossima giornata 21 gen 2027),Pilota
-UEFA,UEFA,Conference League,Coppa - league phase,2026/27,Media,Betfair,Pilota - partite 22-24 dic: nessuna (fase campionato chiusa il 17 dic; play-off 18/25 feb 2027),Pilota
+UEFA,UEFA,Champions League,Coppa - league phase,2026/27,Alta,Betfair,Pilota - partite 23-25 dic: nessuna (prossima giornata 19-20 gen 2027),Pilota
+UEFA,UEFA,Europa League,Coppa - league phase,2026/27,Alta,Betfair,Pilota - partite 23-25 dic: nessuna (prossima giornata 21 gen 2027),Pilota
+UEFA,UEFA,Conference League,Coppa - league phase,2026/27,Media,Betfair,Pilota - partite 23-25 dic: nessuna (fase campionato chiusa il 17 dic; play-off 18/25 feb 2027),Pilota
 Italia,FIGC,Serie B,2ª divisione,2026/27,Media,Betfair,Architettura pronta - non ancora raccolta,Fase 2
 Inghilterra,FA,Championship,2ª divisione,2026/27,Alta,Betfair,Architettura pronta - non ancora raccolta,Fase 2
 Spagna,RFEF,Segunda División,2ª divisione,2026/27,Media,Betfair,Architettura pronta - non ancora raccolta,Fase 2
