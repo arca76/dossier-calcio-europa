@@ -1,11 +1,61 @@
 Squadra,Data,Avversario,Competizione,Risultato,Casa/Trasferta,Gol fatti,Gol subiti,xG,xGA,Fonte / Note
-AEK Atene,2026-12-02,Asteras Tripolis,Coppa di Grecia,1-0 V,Casa,1,0,1.98,0.64,"AEK 1-0 Asteras Tripolis; xG: BananaGoal/Nerdytips 'real xG' 1.98-0.64; non riverificato con seconda fonte indipendente (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
-AEK Atene,2026-12-08,Galatasaray,UEFA Champions League,3-3 P,Casa,3,3,2.52,1.44,"AEK 3-3 Galatasaray; xG: SmartMatchData/Futbaly 2.52-1.44; xGoalsPro 2.61-1.38: lieve discrepanza registrata (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
-AEK Atene,2026-12-13,Volos NFC,Super League Grecia,4-0 V,Casa,4,0,2.76,0.43,"AEK 4-0 Volos; xG: xgEdge/TheStatsAPI (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
-AEK Atene,2026-12-16,Atromitos,Super League Grecia,3-0 V,Trasferta,3,0,2.05,0.71,"Atromitos 0-3 AEK; xG: FootballAN; non riverificato con seconda fonte (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
-AEK Atene,2026-12-20,Aris Salonicco,Super League Grecia,0-0 P,Trasferta,0,0,0.9,1.1,"Aris 0-0 AEK; xG: xgEdge/TheStatsAPI (API-Football 0.96-1.18; FotMob via PitchBriefing AEK 0.82, Aris 1.41) (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
-Olympiacos,2026-11-29,Aris Salonicco,Super League Grecia,2-0 V,Trasferta,2,0,1.94,1.46,"Aris 0-2 Olympiacos; xG: Stadiro/TheStatsAPI-like feed; altre fonti 1.99-2.96 xG: discrepanza registrata, valore scelto 1.94 (concordano Stadiro e NameScore) (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
-Olympiacos,2026-12-02,Panathinaikos,Coppa di Grecia,3-0 V,Casa,3,0,1.21,0.76,"Olympiacos 3-0 Panathinaikos; xG: Flashscore; Nerdytips da' 1.40-0.76: discrepanza xG registrata (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
-Olympiacos,2026-12-10,Celje,UEFA Europa League,1-1 P,Trasferta,1,1,1.81,1.02,"Celje 1-1 Olympiacos; xG: Futbaly/90minwaffle (1.81-1.02); xGoalsPro 1.83-1.06, Sportmonks 2.38-1.20: discrepanze registrate (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
-Olympiacos,2026-12-13,Atromitos,Super League Grecia,2-1 V,Trasferta,2,1,2.54,1.24,"Atromitos 1-2 Olympiacos; xG: xgEdge/TheStatsAPI (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
-Olympiacos,2026-12-20,Panetolikos,Super League Grecia,4-0 V,Casa,4,0,5.41,0.02,"Olympiacos 4-0 Panetolikos; xG: xgEdge/TheStatsAPI (FotMob via PitchBriefing 5.63; API-Football 5.50-0.08) (verifica 23 dic 2026, FotMob/GSA/UEFA.com)"
+Celtic,2026-11-29,Heart of Midlothian,Scottish Premiership,1-3 S,Trasferta,1,3,0.84,0.86,Punteggio 3-1 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Celtic,2026-12-02,Dundee,Scottish Premiership,3-1 V,Trasferta,3,1,4.75,0.46,Punteggio 1-3 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Celtic,2026-12-05,St Johnstone,Scottish Premiership,5-1 V,Casa,5,1,3.14,0.22,Punteggio 5-1 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Celtic,2026-12-10,Omonia Nicosia,UEFA Europa League,3-2 V,Trasferta,3,2,2.26,2.87,"Punteggio 2-3 (casa-trasferta); xG: PreviaXI (altre fonti: xG Celtic 2.16-2.21, xGA 2.84-2.98; non mediati) (verifica 24 dic 2026)"
+Celtic,2026-12-20,Aberdeen,Scottish Premiership,3-0 V,Trasferta,3,0,1.98,0.34,Punteggio 0-3 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Club Brugge,2026-11-29,Standard Liegi,Pro League,1-3 S,Trasferta,1,3,3.24,1.11,Punteggio 3-1 (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Club Brugge,2026-12-04,SK Beveren,Coppa del Belgio,1-2 S,Casa,1,2,N/D,N/D,Punteggio 1-2 (casa-trasferta); xG: N/D (verifica 24 dic 2026)
+Club Brugge,2026-12-08,Napoli,UEFA Champions League,1-2 S,Trasferta,1,2,N/D,N/D,Punteggio 2-1 (casa-trasferta); xG: N/D (verifica 24 dic 2026)
+Club Brugge,2026-12-13,KVC Westerlo,Pro League,2-1 V,Casa,2,1,1.29,0.72,Punteggio 2-1 (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Club Brugge,2026-12-20,Union Saint-Gilloise,Pro League,2-2 P,Trasferta,2,2,0.97,1.26,Punteggio 2-2 (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Hull City,2026-11-29,Crystal Palace,Premier League,3-2 V,Trasferta,3,2,1.28,1.14,"Punteggio Crystal Palace 2-3 Hull City (casa-trasferta); xG: Sky Sports / 90minwaffle; altri fornitori danno 1.23/0.86 e 1.21/0.82 (discrepanza registrata, valori non mediati) (verifica 24 dic 2026)"
+Hull City,2026-12-02,Nottingham Forest,Premier League,1-1 P,Casa,1,1,1.96,1.09,Punteggio Hull City 1-1 Nottingham Forest (casa-trasferta); xG: xgEdge e Sky Sports concordi; altre fonti 1.99/0.81 (verifica 24 dic 2026)
+Hull City,2026-12-05,AFC Bournemouth,Premier League,2-0 V,Trasferta,2,0,0.82,1.46,Punteggio AFC Bournemouth 0-2 Hull City (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Hull City,2026-12-14,Tottenham Hotspur,Premier League,2-0 V,Casa,2,0,1.37,1.63,Punteggio Hull City 2-0 Tottenham Hotspur (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Hull City,2026-12-19,Manchester City,Premier League,1-2 S,Trasferta,1,2,0.42,2.19,"Punteggio Manchester City 2-1 Hull City (casa-trasferta); xG: xgEdge; Opta via Squawka da' Hull 0.34 e Manchester City 2.05, altra fonte Hull 0.48 (discrepanza registrata) (verifica 24 dic 2026)"
+Kilmarnock,2026-11-28,St Mirren,Scottish Premiership,4-1 V,Trasferta,4,1,2.75,1.14,Punteggio 1-4 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Kilmarnock,2026-12-02,Hibernian,Scottish Premiership,1-2 S,Casa,1,2,0.96,1.39,Punteggio 1-2 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Kilmarnock,2026-12-05,Motherwell,Scottish Premiership,1-0 V,Trasferta,1,0,1.5,0.68,Punteggio 0-1 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Kilmarnock,2026-12-12,Dundee,Scottish Premiership,3-1 V,Casa,3,1,3.13,0.88,Punteggio 3-1 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Kilmarnock,2026-12-19,Dundee United,Scottish Premiership,0-1 S,Trasferta,0,1,1.59,1.53,Punteggio 1-0 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Liverpool,2026-12-05,Chelsea,Premier League,0-3 S,Trasferta,0,3,0.65,2.76,Punteggio Chelsea 3-0 Liverpool (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Liverpool,2026-12-09,FC Porto,UEFA Champions League,1-2 S,Casa,1,2,2.13,1.44,"Punteggio Liverpool 1-2 FC Porto (casa-trasferta); xG: Opta via The Analyst / This Is Anfield; FotMob 2.13/1.39, altre fonti 2.21/1.50 (discrepanza registrata) (verifica 24 dic 2026)"
+Liverpool,2026-12-12,Leeds United,Premier League,0-0 P,Casa,0,0,2.4,1.16,Punteggio Liverpool 0-0 Leeds United (casa-trasferta); xG: Sky Sports; alternativa 2.35/1.10 indicata come Opta via FotMob da After90 (verifica 24 dic 2026)
+Liverpool,2026-12-16,AFC Bournemouth,EFL Cup,4-2 V,Casa,4,2,1.88,2.98,"Punteggio Liverpool 4-2 AFC Bournemouth (casa-trasferta); xG: Piu' fonti concordanti (una lo attribuisce a Sportmonks); alternative 1.80/2.92, 2.06/2.95, 2.27/3.33: discrepanza rilevante, valori non mediati (verifica 24 dic 2026)"
+Liverpool,2026-12-19,Tottenham Hotspur,Premier League,2-1 V,Casa,2,1,1.65,1.34,Punteggio Liverpool 2-1 Tottenham Hotspur (casa-trasferta); xG: xgEdge; Opta via Squawka da' 1.94/1.31 (discrepanza registrata) (verifica 24 dic 2026)
+Manchester City,2026-12-05,Brentford,Premier League,1-1 P,Trasferta,1,1,2.37,2.22,"Punteggio Brentford 1-1 Manchester City (casa-trasferta); xG: xgEdge, Sky Sports e FotMob concordi; alternativa 2.28/2.03 (verifica 24 dic 2026)"
+Manchester City,2026-12-08,Barcelona,UEFA Champions League,1-2 S,Trasferta,1,2,0.82,1.34,Punteggio Barcelona 2-1 Manchester City (casa-trasferta); xG: FotMob/ESPN; alternative 1.01/1.34 e 1.03/1.38 (discrepanza registrata) (verifica 24 dic 2026)
+Manchester City,2026-12-12,Chelsea,Premier League,3-3 P,Casa,3,3,3.12,1.51,Punteggio Manchester City 3-3 Chelsea (casa-trasferta); xG: xgEdge; alternative 3.41/1.53 e 3.31/1.55 (discrepanza registrata) (verifica 24 dic 2026)
+Manchester City,2026-12-15,Bradford City,EFL Cup,5-0 V,Casa,5,0,1.21,0.07,"Punteggio Manchester City 5-0 Bradford City (casa-trasferta); xG: FotMob; alternativa 1.28/0.13, Sportmonks 2.59/0.12: discrepanza forte, valori non mediati (verifica 24 dic 2026)"
+Manchester City,2026-12-19,Hull City,Premier League,2-1 V,Casa,2,1,2.19,0.42,Punteggio Manchester City 2-1 Hull City (casa-trasferta); xG: xgEdge; Opta via Squawka da' 2.05/0.34 (discrepanza registrata) (verifica 24 dic 2026)
+Motherwell,2026-11-28,Hibernian,Scottish Premiership,3-0 V,Casa,3,0,0.82,1,Punteggio 3-0 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Motherwell,2026-12-02,Falkirk,Scottish Premiership,1-1 P,Trasferta,1,1,1.96,0.74,Punteggio 1-1 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Motherwell,2026-12-05,Kilmarnock,Scottish Premiership,0-1 S,Casa,0,1,0.68,1.5,Punteggio 0-1 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Motherwell,2026-12-13,Heart of Midlothian,Scottish Premiership,0-3 S,Trasferta,0,3,0.62,1.35,Punteggio 3-0 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Motherwell,2026-12-19,Dundee,Scottish Premiership,2-0 V,Casa,2,0,1.28,1.07,Punteggio 2-0 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Newcastle United,2026-11-29,Brighton & Hove Albion,Premier League,1-0 V,Trasferta,1,0,1.01,1.73,Punteggio Brighton & Hove Albion 0-1 Newcastle United (casa-trasferta); xG: FotMob/SofaScore (Sky Sports arrotonda Newcastle a 1.00); alternativa 1.03/1.76 (verifica 24 dic 2026)
+Newcastle United,2026-12-02,Manchester United,Premier League,2-1 V,Casa,2,1,1.97,1.4,Punteggio Newcastle United 2-1 Manchester United (casa-trasferta); xG: Sky Sports; alternative 1.77/1.32 e 2.05/1.46 (discrepanza registrata) (verifica 24 dic 2026)
+Newcastle United,2026-12-06,Sunderland,Premier League,0-1 S,Casa,0,1,1.28,1.02,Punteggio Newcastle United 0-1 Sunderland (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Newcastle United,2026-12-12,Ipswich Town,Premier League,3-0 V,Trasferta,3,0,1.13,0.78,Punteggio Ipswich Town 0-3 Newcastle United (casa-trasferta); xG: Sky Sports; SofaScore da' 1.10/0.98 (discrepanza registrata) (verifica 24 dic 2026)
+Newcastle United,2026-12-19,Brentford,Premier League,4-1 V,Trasferta,4,1,1.63,1.53,Punteggio Brentford 1-4 Newcastle United (casa-trasferta); xG: xgEdge; Opta via Squawka da' 1.60/1.48 (verifica 24 dic 2026)
+Rangers,2026-11-28,Falkirk,Scottish Premiership,2-1 V,Casa,2,1,3.99,1.06,Punteggio 2-1 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Rangers,2026-12-02,Dundee United,Scottish Premiership,3-0 V,Casa,3,0,1.6,0.32,Punteggio 3-0 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Rangers,2026-12-07,Hibernian,Scottish Premiership,2-1 V,Trasferta,2,1,2.8,1.28,Punteggio 1-2 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Rangers,2026-12-13,Hibernian,"Scottish League Cup finale (campo neutro, Hampden Park)",3-1 V,Trasferta,3,1,2.77,0.84,Punteggio 1-3 (casa-trasferta); xG: Flashscore (altre fonti modellistiche danno valori diversi e non sono xG di partita verificati; non mediati) (verifica 24 dic 2026)
+Rangers,2026-12-20,Heart of Midlothian,Scottish Premiership,4-1 V,Casa,4,1,1.9,0.82,Punteggio 4-1 (casa-trasferta); xG: StatFinch (verifica 24 dic 2026)
+Royal Charleroi,2026-11-21,Sint-Truidense,Pro League,2-2 P,Casa,2,2,0.77,1.7,Punteggio 2-2 (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Royal Charleroi,2026-11-28,SK Beveren,Pro League,0-0 P,Casa,0,0,1.03,1.15,Punteggio 0-0 (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Royal Charleroi,2026-12-05,Sint-Truidense,Coppa del Belgio,2-1 V,Casa,2,1,N/D,N/D,Punteggio 2-1 (casa-trasferta); xG: N/D (verifica 24 dic 2026)
+Royal Charleroi,2026-12-13,Anderlecht,Pro League,0-3 S,Trasferta,0,3,0.56,2.5,Punteggio 3-0 (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Royal Charleroi,2026-12-19,Genk,Pro League,2-3 S,Casa,2,3,1.92,0.76,Punteggio 2-3 (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Standard Liegi,2026-11-22,Lommel SK,Pro League,2-1 V,Trasferta,2,1,N/D,N/D,Punteggio 1-2 (casa-trasferta); xG: N/D (verifica 24 dic 2026)
+Standard Liegi,2026-11-29,Club Brugge,Pro League,3-1 V,Casa,3,1,1.11,3.24,Punteggio 3-1 (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Standard Liegi,2026-12-05,RAAL La Louviere,Coppa del Belgio,1-2 S,Trasferta,1,2,N/D,N/D,Punteggio 2-1 (casa-trasferta); xG: N/D (verifica 24 dic 2026)
+Standard Liegi,2026-12-12,Zulte Waregem,Pro League,2-4 S,Trasferta,2,4,1.14,1.9,Punteggio 4-2 (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Standard Liegi,2026-12-20,Anderlecht,Pro League,0-2 S,Casa,0,2,1.03,0.9,Punteggio 0-2 (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Union Saint-Gilloise,2026-11-29,KAA Gent,Pro League,3-1 V,Casa,3,1,2.06,0.52,Punteggio 3-1 (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Union Saint-Gilloise,2026-12-04,KVC Westerlo,Coppa del Belgio,3-2 V,Casa,3,2,N/D,N/D,Punteggio 3-2 (casa-trasferta); xG: N/D (verifica 24 dic 2026)
+Union Saint-Gilloise,2026-12-10,Olympique Lyon,UEFA Europa League,2-2 P,Trasferta,2,2,N/D,N/D,Punteggio 2-2 (casa-trasferta); xG: N/D (verifica 24 dic 2026)
+Union Saint-Gilloise,2026-12-13,KV Mechelen,Pro League,4-0 V,Trasferta,4,0,2.6,0.59,Punteggio 0-4 (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
+Union Saint-Gilloise,2026-12-20,Club Brugge,Pro League,2-2 P,Casa,2,2,1.26,0.97,Punteggio 2-2 (casa-trasferta); xG: xgEdge (verifica 24 dic 2026)
