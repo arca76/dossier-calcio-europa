@@ -14,71 +14,74 @@ Questo repository contiene, oltre all'xlsx, una copia in testo dei dati, in
 fedele dei fogli dell'xlsx; dove un dato manca è indicato `N/D`, mai una stima
 presentata come reale.
 
-## Stato: pilota — 25 dicembre 2026
+## Stato: pilota — 26 dicembre 2026
 
-- Partite: 26, del 26-27 dicembre 2026 (0 + 17 + 9; nessuna il 25 dic,
-  Natale)
+- Partite: 29, del 26-28 dicembre 2026 (17 + 9 + 3)
   - Premier League: 7 gare il 26 dic e 3 il 27 dic della 17ª giornata
-    (classifica dopo 16 gare; Arsenal 1ª 37 pt, Manchester United 20° 11 pt)
+    (classifica dopo 16 gare; Arsenal 1ª 37 pt, Manchester United 20° 11 pt);
+    nessuna il 28 dic, ripresa 29-30 dic
   - Pro League Belgio: 5 gare il 26 dic e 4 il 27 dic della 16ª giornata
     (dopo 15 gare; Anderlecht 3° 31 pt con penalizzazione -1, ricorso CAS
-    pendente)
+    pendente); nessuna il 28 dic
   - Premiership Scozia: 5 gare il 26 dic e Hearts-Hibernian il 27 dic
-    della 20ª giornata (gare diseguali 18/19)
-  - Primeira Liga: Santa Clara-Estrela Amadora il 27 dic, 16ª giornata
-    (entrambe 15 gare)
+    della 20ª giornata (gare diseguali 18/19); nessuna il 28 dic
+  - Primeira Liga: Santa Clara-Estrela Amadora il 27 dic e
+    Marítimo-Braga, Gil Vicente-Arouca, Porto-Nacional il 28 dic,
+    16ª giornata (classifica dopo 15 giornate nominali, Marítimo 14 gare;
+    Porto 1° 43 pt)
   - Focus con statistiche, forma, giocatori e probabili formazioni:
-    10 partite, 20 squadre (Hull City-Liverpool, Newcastle United-Manchester
+    13 partite, 26 squadre (Hull City-Liverpool, Newcastle United-Manchester
     City, Club Brugge-Royal Charleroi, Standard Liegi-Union Saint-Gilloise,
     Celtic-Motherwell, Kilmarnock-Rangers, Coventry City-Chelsea,
     Manchester United-Nottingham Forest, Crystal Palace-Arsenal,
-    Hearts-Hibernian); le altre 16 partite hanno calendario completo e
-    quote. Team news preliminari al 25 dic. Posizioni del 27 dic rilevate
-    prima delle gare del 26 dic
+    Hearts-Hibernian, Marítimo-Braga, Gil Vicente-Arouca, Porto-Nacional);
+    le altre 16 partite hanno calendario completo e quote. Team news
+    preliminari al 26 dic. Posizioni del 27-28 dic rilevate prima delle
+    gare dei giorni precedenti
   - Champions League ed Europa League ferme fino al 19-21 gennaio 2027,
     Conference League fase campionato chiusa il 17 dic; altri campionati
     pilota in pausa natalizia (vedi `COPERTURA`)
   - Il dossier del 13 e del 14 dicembre non è stato prodotto per
     esaurimento dei crediti settimanali gratuiti; le rilevazioni di quei
     giorni mancano e non sono recuperabili (vedi `QUALITA_DATI`)
-- Copertura complessiva: 69%
-- Focus statistiche: 10 partite, 20 squadre (3 complete e verificate,
-  17 complete con xG non riverificato, 0 parziali; xG per entrambe le
-  squadre in 10 partite su 10 focus).
+- Copertura complessiva: 72%
+- Focus statistiche: 13 partite, 26 squadre (3 complete e verificate,
+  23 complete con xG non riverificato, 0 parziali; xG per entrambe le
+  squadre in 13 partite su 13 focus).
 
 ## Fogli
 
 - `CAMPIONATI` — campionati coperti, divisione, stagione, stato del progetto
-- `PARTITE` — calendario 26-27 dicembre (nessuna gara pilota il 25 dic),
+- `PARTITE` — calendario 26-28 dicembre,
   stadio, posizioni e punti pre-gara
-- `STATISTICHE` — statistiche per le 20 squadre focus, con xG (20/20) e
+- `STATISTICHE` — statistiche per le 26 squadre focus, con xG (26/26) e
   colonna `Stato verifica statistiche`
-- `FORMA` — 100 partite effettive, ultime 5 ufficiali per ciascuna delle
-  20 squadre focus, con xG/xGA da fornitori dichiarati per riga (N/D dove
+- `FORMA` — 130 partite effettive, ultime 5 ufficiali per ciascuna delle
+  26 squadre focus, con xG/xGA da fornitori dichiarati per riga (N/D dove
   non reperito)
-- `SINTESI_FORMA` — 20 sintesi di forma separate dalle partite
-- `GIOCATORI` — 1027 record di giocatori: stato, infortuni e sostituti, dove
-  reperibile (985 fino al 24 dic + 42 nuovi per le squadre focus del
-  27 dic e gli aggiornamenti del 26 dic, 45 esistenti aggiornati;
+- `SINTESI_FORMA` — 26 sintesi di forma separate dalle partite
+- `GIOCATORI` — 1039 record di giocatori: stato, infortuni e sostituti, dove
+  reperibile (1027 fino al 25 dic + 12 nuovi per le squadre focus del
+  28 dic e gli aggiornamenti del 26-27 dic, 42 esistenti aggiornati;
   discrepanze tra fonti registrate)
-- `PROBABILI_FORMAZIONI` — 20 righe (squadre focus 26-27 dic): 20 probabili
+- `PROBABILI_FORMAZIONI` — 26 righe (squadre focus 26-28 dic): 26 probabili
   formazioni da fonti nominate, con avvertenze dove XI divergenti o con
-  dubbi (Hull City e Standard Liegi ora con XI, erano `N/D` il 24 dic);
-  formazioni ufficiali `N/D`, attese circa 1 ora prima del calcio d'inizio
-- `QUOTE` — 478 righe per 26 partite. Nella versione completa
+  dubbi; formazioni ufficiali `N/D`, attese circa 1 ora prima del calcio
+  d'inizio
+- `QUOTE` — 571 righe per 29 partite. Nella versione completa
   (Telegram/locale): quota Back e Lay, importi disponibili, volume
   abbinato per selezione e spread da OddsPapi, Betfair Exchange
   internazionale (.com), in EUR. Nella versione pubblica di questo
   repository queste colonne sono `N/D` (vedi sotto). Il prezzo corrente
-  Arbworld è `N/D` (nessuna lettura Arbworld il 25 dic), così come
-  Moneyway. Overround 1X2 100,42-104,15% (nessuna partita sopra 105%).
-  Mercati completi per 20 partite su 26 (inclusi gol squadra
-  casa/ospite), solo 1X2 per 6. Il volume abbinato OddsPapi è per singola
-  selezione: non va sommato sulle 3 selezioni 1X2
-- `STORICO_QUOTE` — 1364 righe, solo 1X2 delle partite rilevate in due
-  giorni consecutivi, non tutte le quote. Il 25 dicembre aggiunte 78
-  righe (26 partite del 26-27 dic, rilevazione 1 del 24 dic e rilevazione 2
-  del 25 dic ore 12:00). Nella versione pubblica le rilevazioni OddsPapi
+  Arbworld è `N/D` (nessuna lettura Arbworld il 26 dic), così come
+  Moneyway. Overround 1X2 100,36-103,11% (nessuna partita sopra 105%).
+  Mercati completi per 26 partite su 29 (inclusi gol squadra
+  casa/ospite), solo 1X2 per le 3 del 28 dic. Il volume abbinato OddsPapi
+  è per singola selezione: non va sommato sulle 3 selezioni 1X2
+- `STORICO_QUOTE` — 1451 righe, solo 1X2 delle partite rilevate in due
+  giorni consecutivi, non tutte le quote. Il 26 dicembre aggiunte 87
+  righe (29 partite del 26-28 dic, rilevazione 1 del 25 dic e rilevazione 2
+  del 26 dic ore 12:00). Nella versione pubblica le rilevazioni OddsPapi
   sono `N/D`; le rilevazioni Arbworld dell'8 dic restano
 - `FONTI` — fonti usate e periodo di riferimento
 - `QUALITA_DATI` — dati mancanti, problemi e correzioni
