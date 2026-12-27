@@ -14,74 +14,81 @@ Questo repository contiene, oltre all'xlsx, una copia in testo dei dati, in
 fedele dei fogli dell'xlsx; dove un dato manca è indicato `N/D`, mai una stima
 presentata come reale.
 
-## Stato: pilota — 26 dicembre 2026
+## Stato: pilota — 27 dicembre 2026
 
-- Partite: 29, del 26-28 dicembre 2026 (17 + 9 + 3)
-  - Premier League: 7 gare il 26 dic e 3 il 27 dic della 17ª giornata
-    (classifica dopo 16 gare; Arsenal 1ª 37 pt, Manchester United 20° 11 pt);
-    nessuna il 28 dic, ripresa 29-30 dic
-  - Pro League Belgio: 5 gare il 26 dic e 4 il 27 dic della 16ª giornata
-    (dopo 15 gare; Anderlecht 3° 31 pt con penalizzazione -1, ricorso CAS
-    pendente); nessuna il 28 dic
-  - Premiership Scozia: 5 gare il 26 dic e Hearts-Hibernian il 27 dic
-    della 20ª giornata (gare diseguali 18/19); nessuna il 28 dic
-  - Primeira Liga: Santa Clara-Estrela Amadora il 27 dic e
-    Marítimo-Braga, Gil Vicente-Arouca, Porto-Nacional il 28 dic,
-    16ª giornata (classifica dopo 15 giornate nominali, Marítimo 14 gare;
-    Porto 1° 43 pt)
+- Partite: 17, del 27-29 dicembre 2026 (9 + 3 + 5)
+  - Premier League: 3 gare il 27 dic della 17ª giornata (classifica dopo
+    16 gare; Arsenal 1ª 37 pt, Manchester United 20° 11 pt) e 3 il 29 dic
+    della 18ª giornata (classifica dopo i risultati del 26 dic, gare
+    diseguali 16/17; Manchester City 2° 34 pt); nessuna il 28 dic
+  - Pro League Belgio: 4 gare il 27 dic della 16ª giornata (dopo 15 gare;
+    Anderlecht 3° 31 pt con penalizzazione -1, ricorso CAS pendente);
+    nessuna il 28-29 dic
+  - Premiership Scozia: Hearts-Hibernian il 27 dic della 20ª giornata
+    (gare diseguali 18/19); nessuna il 28-29 dic, ripresa 30 dic
+  - Primeira Liga: Santa Clara-Estrela Amadora il 27 dic,
+    Marítimo-Braga, Gil Vicente-Arouca, Porto-Nacional il 28 dic e
+    Casa Pia-Famalicão, Benfica-Sporting CP il 29 dic, 16ª giornata
+    (classifica dopo 15 giornate nominali, Marítimo/Estoril 14 gare;
+    Porto 1° 43 pt, Benfica 2° 40 pt)
   - Focus con statistiche, forma, giocatori e probabili formazioni:
-    13 partite, 26 squadre (Hull City-Liverpool, Newcastle United-Manchester
-    City, Club Brugge-Royal Charleroi, Standard Liegi-Union Saint-Gilloise,
-    Celtic-Motherwell, Kilmarnock-Rangers, Coventry City-Chelsea,
-    Manchester United-Nottingham Forest, Crystal Palace-Arsenal,
-    Hearts-Hibernian, Marítimo-Braga, Gil Vicente-Arouca, Porto-Nacional);
-    le altre 16 partite hanno calendario completo e quote. Team news
-    preliminari al 26 dic. Posizioni del 27-28 dic rilevate prima delle
-    gare dei giorni precedenti
+    12 partite, 24 squadre (Coventry City-Chelsea, Manchester
+    United-Nottingham Forest, Crystal Palace-Arsenal, Hearts-Hibernian,
+    Marítimo-Braga, Gil Vicente-Arouca, Porto-Nacional, Hull City-Leeds
+    United, Tottenham-Brighton, Everton-Manchester City,
+    Casa Pia-Famalicão, Benfica-Sporting CP); le altre 5 partite hanno
+    calendario completo e quote. Team news preliminari al 27 dic.
+    Posizioni del 29 dic rilevate prima delle gare del 27-28 dic:
+    punti/gare invariati, posizioni ordinali possono spostarsi
+    (dettaglio in `PARTITE`)
+  - Risultati del 26 dic (17 gare) verificati e registrati in
+    `QUALITA_DATI`, usati per classifiche, forma e statistiche del 29 dic
   - Champions League ed Europa League ferme fino al 19-21 gennaio 2027,
     Conference League fase campionato chiusa il 17 dic; altri campionati
     pilota in pausa natalizia (vedi `COPERTURA`)
   - Il dossier del 13 e del 14 dicembre non è stato prodotto per
     esaurimento dei crediti settimanali gratuiti; le rilevazioni di quei
     giorni mancano e non sono recuperabili (vedi `QUALITA_DATI`)
-- Copertura complessiva: 72%
-- Focus statistiche: 13 partite, 26 squadre (3 complete e verificate,
-  23 complete con xG non riverificato, 0 parziali; xG per entrambe le
-  squadre in 13 partite su 13 focus).
+- Copertura complessiva: 85%
+- Focus statistiche: 12 partite, 24 squadre (0 complete e verificate,
+  24 complete con xG non riverificato, 0 parziali; xG per entrambe le
+  squadre in 12 partite su 12 focus).
 
 ## Fogli
 
 - `CAMPIONATI` — campionati coperti, divisione, stagione, stato del progetto
-- `PARTITE` — calendario 26-28 dicembre,
+- `PARTITE` — calendario 27-29 dicembre,
   stadio, posizioni e punti pre-gara
-- `STATISTICHE` — statistiche per le 26 squadre focus, con xG (26/26) e
+- `STATISTICHE` — statistiche per le 24 squadre focus, con xG (24/24) e
   colonna `Stato verifica statistiche`
-- `FORMA` — 130 partite effettive, ultime 5 ufficiali per ciascuna delle
-  26 squadre focus, con xG/xGA da fornitori dichiarati per riga (N/D dove
+- `FORMA` — 120 partite effettive, ultime 5 ufficiali per ciascuna delle
+  24 squadre focus, con xG/xGA da fornitori dichiarati per riga (N/D dove
   non reperito)
-- `SINTESI_FORMA` — 26 sintesi di forma separate dalle partite
-- `GIOCATORI` — 1039 record di giocatori: stato, infortuni e sostituti, dove
-  reperibile (1027 fino al 25 dic + 12 nuovi per le squadre focus del
-  28 dic e gli aggiornamenti del 26-27 dic, 42 esistenti aggiornati;
+- `SINTESI_FORMA` — 24 sintesi di forma separate dalle partite
+- `GIOCATORI` — 1076 record di giocatori: stato, infortuni e sostituti, dove
+  reperibile (1039 fino al 26 dic + 37 nuovi per le squadre focus del
+  29 dic e gli aggiornamenti del 27-28 dic, 47 esistenti aggiornati;
   discrepanze tra fonti registrate)
-- `PROBABILI_FORMAZIONI` — 26 righe (squadre focus 26-28 dic): 26 probabili
+- `PROBABILI_FORMAZIONI` — 24 righe (squadre focus 27-29 dic): 24 probabili
   formazioni da fonti nominate, con avvertenze dove XI divergenti o con
-  dubbi; formazioni ufficiali `N/D`, attese circa 1 ora prima del calcio
-  d'inizio
-- `QUOTE` — 571 righe per 29 partite. Nella versione completa
+  dubbi (XI Hull City anteriore ai cartellini del 26 dic, include gli
+  squalificati, non utilizzabile così com'è); formazioni ufficiali `N/D`,
+  attese circa 1 ora prima del calcio d'inizio
+- `QUOTE` — 297 righe per 17 partite. Nella versione completa
   (Telegram/locale): quota Back e Lay, importi disponibili, volume
   abbinato per selezione e spread da OddsPapi, Betfair Exchange
   internazionale (.com), in EUR. Nella versione pubblica di questo
   repository queste colonne sono `N/D` (vedi sotto). Il prezzo corrente
-  Arbworld è `N/D` (nessuna lettura Arbworld il 26 dic), così come
-  Moneyway. Overround 1X2 100,36-103,11% (nessuna partita sopra 105%).
-  Mercati completi per 26 partite su 29 (inclusi gol squadra
-  casa/ospite), solo 1X2 per le 3 del 28 dic. Il volume abbinato OddsPapi
+  Arbworld è `N/D` (nessuna lettura Arbworld il 27 dic), così come
+  Moneyway. Overround 1X2 100,39-102,95% (nessuna partita sopra 105%).
+  Mercati completi per 15 partite su 17 (gol squadra casa/ospite solo per
+  le 3 Premier League del 27 dic), solo 1X2 per Casa Pia-Famalicão e
+  Benfica-Sporting CP del 29 dic. Il volume abbinato OddsPapi
   è per singola selezione: non va sommato sulle 3 selezioni 1X2
-- `STORICO_QUOTE` — 1451 righe, solo 1X2 delle partite rilevate in due
-  giorni consecutivi, non tutte le quote. Il 26 dicembre aggiunte 87
-  righe (29 partite del 26-28 dic, rilevazione 1 del 25 dic e rilevazione 2
-  del 26 dic ore 12:00). Nella versione pubblica le rilevazioni OddsPapi
+- `STORICO_QUOTE` — 1502 righe, solo 1X2 delle partite rilevate in due
+  giorni consecutivi, non tutte le quote. Il 27 dicembre aggiunte 51
+  righe (17 partite del 27-29 dic, rilevazione 1 del 26 dic e rilevazione 2
+  del 27 dic ore 12:00). Nella versione pubblica le rilevazioni OddsPapi
   sono `N/D`; le rilevazioni Arbworld dell'8 dic restano
 - `FONTI` — fonti usate e periodo di riferimento
 - `QUALITA_DATI` — dati mancanti, problemi e correzioni
@@ -93,23 +100,11 @@ Le quote Back/Lay, gli importi disponibili e il volume abbinato di questo
 dossier vengono da OddsPapi e sono Betfair Exchange internazionale (.com),
 NON Betfair Italia (.it) e NON eseguibili su .it. Gli importi sono in EUR.
 La commissione Betfair .it di Arca (5% sulla vincita) non è nel dato API.
-Il controllo diretto su betfair.it del 25 dic 2026 (~12:00-12:01 CET) è
-fallito: verifica Cloudflare in loop sulla home, nessun prezzo letto;
-prezzi .it `N/D` e divergenza .it/.com non misurabile il 25 dic (il 23 dic
+Il controllo diretto su betfair.it del 27 dic 2026 (12:00-12:01 CET) è
+fallito: verifica Cloudflare sulla home, nessun prezzo letto;
+prezzi .it `N/D` e divergenza .it/.com non misurabile il 27 dic (il 23 dic
 la lettura era riuscita per Olympiakos-AEK Atene e la divergenza è in
 `QUALITA_DATI`).
-
-Arbworld non espone quote Back e Lay separate, né importi disponibili, né
-spread. Il prezzo Arbworld è un prezzo corrente unico, da non etichettare
-come Back.
-
-**Versione pubblica:** per decisione di Arca (8 dicembre 2026), le colonne
-Back/Lay/volume abbinato da OddsPapi NON sono pubblicate in questo repository
-pubblico: i termini di OddsPapi vietano la redistribuzione dei dati come
-prodotto autonomo e la questione non è ancora chiarita. In `QUOTE` e
-`STORICO_QUOTE` di questa versione pubblica quelle colonne sono `N/D`. Il
-file completo con i dati OddsPapi viene consegnato solo ad Arca su Telegram
-e resta in locale. Vedi il foglio `QUALITA_DATI`.
 
 ## Correzioni — 8 dicembre 2026
 
