@@ -1,16 +1,16 @@
 Campionato / Competizione,Partite individuate,Partite con calendario completo,Partite con statistiche complete,Partite con xG,Partite con quote Betfair,Percentuale di copertura,Fonti disponibili,Note
-UEFA Champions League,0,0,0,0,0,N/D,"UEFA.com, standingstoday.com","Nessuna partita 28-30 dic 2026. Classifica dopo giornata 6 in QUALITA_DATI (Real Madrid 1º, 18 pt). Prossima giornata 19-20 gen 2027."
-UEFA Europa League,0,0,0,0,0,N/D,"UEFA.com, Sportpress, LiveScore","Nessuna partita 28-30 dic 2026. Giornata 6 giocata il 10 dic: Juventus 1ª, 16 pt. Prossima giornata 21 gen 2027."
-UEFA Conference League,0,0,0,0,0,N/D,"UEFA.com, OddsPapi (.com)",Nessuna partita 28-30 dic 2026: fase campionato chiusa con la giornata 6 del 17 dic; play-off feb 2027.
-"La Liga (Spagna, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 28-30 dic 2026 (pausa, ripresa 2 gen 2027)."
-"Serie A (Italia, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 28-30 dic 2026 (pausa, ripresa 2 gen 2027)."
-"Premier League (Inghilterra, 1ª divisione)",10,10,6,6,10 (1X2; 10 con mercati completi),80%,"Siti ufficiali leghe, OddsPapi (.com)","10 gare 28-30 dic (18ª giornata: 3 il 29 dic, 7 il 30 dic, classifica dopo 17ª giornata completa, tutte a 17 gare), focus 6 su 10; nessuna 28 dic."
-"Bundesliga (Germania, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 28-30 dic 2026 (pausa invernale, ripresa 8 gen 2027)."
-"Ligue 1 (Francia, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 28-30 dic 2026 (pausa invernale, ripresa 2 gen 2027)."
-"Primeira Liga (Portogallo, 1ª divisione)",6,6,5,5,6 (1X2; 5 con mercati completi),92%,"Siti ufficiali leghe, OddsPapi (.com)","6 gare 28-30 dic (16ª giornata: Marítimo-Braga, Gil Vicente-Arouca, Porto-Nacional 28 dic; Casa Pia-Famalicão, Benfica-Sporting CP 29 dic; Estoril-Alverca 30 dic; gare diseguali, Marítimo/Estoril 14), focus 5 su 6."
-"Eredivisie (Paesi Bassi, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 28-30 dic 2026 (pausa invernale, ripresa 8 gen 2027; chiamata OddsPapi 404 nessuna fixture imminente)."
-"Pro League (Belgio, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 28-30 dic 2026 (16ª giornata chiusa il 27 dic, ripresa 15 gen 2027; chiamata OddsPapi 404)."
-"Süper Lig (Turchia, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 28-30 dic 2026 (pausa, ripresa 15 gen 2027; chiamata OddsPapi 404)."
-"Super League (Grecia, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,Nessuna partita 28-30 dic 2026 (recupero 23 dic Olympiacos-AEK Atene 1-1; ripresa 9 gen 2027).
-"Premiership (Scozia, 1ª divisione)",6,6,2,2,6 (1X2; 6 con mercati completi),67%,"Siti ufficiali leghe, OddsPapi (.com)","6 gare il 30 dic (21ª giornata nominale, gare diseguali 19/20), focus Dundee United-Celtic e Rangers-Dundee; nessuna 28-29 dic."
-TOTALE PILOTA,22,22,13,13,22 partite con quote 1X2 (21 con mercati completi),80%,Vedi foglio FONTI,"22 partite individuate (28-30 dic: 3+5+14); calendario completo per 22; statistiche per 13 partite focus (26 squadre, xG per entrambe le squadre in 13 partite, 0 squadre complete e verificate); quote Betfair .com via OddsPapi per 22 partite; Back/Lay/volume solo nella versione completa (Telegram/locale), esclusi dalla versione pubblica. Controllo betfair.it del 28 dic fallito (Cloudflare, prezzi .it N/D in QUALITA_DATI). STORICO_QUOTE copre solo 1X2 delle partite rilevate in due giorni consecutivi, non tutte le quote (66 nuove righe il 28 dic)."
+UEFA Champions League,0,0,0,0,0,N/D,UEFA.com,Nessuna partita 29-31 dic 2026. Prossima giornata 19-20 gen 2027.
+UEFA Europa League,0,0,0,0,0,N/D,UEFA.com,Nessuna partita 29-31 dic 2026. Prossima giornata 21 gen 2027.
+UEFA Conference League,0,0,0,0,0,N/D,"UEFA.com, OddsPapi (.com)","Nessuna partita 29-31 dic 2026: fase campionato chiusa 17 dic; play-off feb 2027, prossima gara 18 feb."
+"La Liga (Spagna, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 29-31 dic 2026 (pausa, ripresa 2 gen 2027)."
+"Serie A (Italia, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 29-31 dic 2026 (pausa, ripresa 2 gen 2027)."
+"Premier League (Inghilterra, 1ª divisione)",10,10,10,10,10 (1X2; 10 con mercati completi),100%,"Siti ufficiali leghe, OddsPapi (.com)","10 gare 29-31 dic (18ª: 3 il 29, 7 il 30, nessuna 31; dopo 17ª completa), focus 10/10."
+"Bundesliga (Germania, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 29-31 dic 2026 (pausa invernale, ripresa 8 gen 2027)."
+"Ligue 1 (Francia, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 29-31 dic 2026 (pausa invernale, ripresa 2 gen 2027)."
+"Primeira Liga (Portogallo, 1ª divisione)",3,3,2,2,3 (1X2; 3 con mercati completi),83%,"Siti ufficiali leghe, OddsPapi (.com)","3 gare 29-31 dic (16ª: Casa Pia-Famalicão, Benfica-Sporting CP 29 dic; Estoril-Alverca 30 dic; nessuna 31), focus 2/3."
+"Eredivisie (Paesi Bassi, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 29-31 dic 2026 (pausa invernale, ripresa 8 gen 2027; OddsPapi 404)."
+"Pro League (Belgio, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 29-31 dic 2026 (16ª chiusa 27 dic, ripresa 15 gen 2027; OddsPapi 404)."
+"Süper Lig (Turchia, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 29-31 dic 2026 (pausa, ripresa 15 gen 2027; OddsPapi 404)."
+"Super League (Grecia, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,Nessuna partita 29-31 dic 2026 (recupero 23 dic; ripresa 9 gen 2027).
+"Premiership (Scozia, 1ª divisione)",6,6,2,2,6 (1X2; 6 con mercati completi),67%,"Siti ufficiali leghe, OddsPapi (.com)","6 gare 30 dic (21ª nominale, gare diseguali 19/20), focus Dundee Utd-Celtic e Rangers-Dundee; nessuna 29/31 dic."
+TOTALE PILOTA,19,19,14,14,19 partite con quote 1X2 (19 con mercati completi),87%,Vedi foglio FONTI,"19 partite (29-31 dic: 5+14+0); calendario completo 19; statistiche 14 partite focus (28 squadre, xG entrambe in 14, 0 complete e verificate); quote .com OddsPapi 19; Back/Lay/volume solo completa (Telegram/locale). Controllo betfair.it 29 dic riuscito (QUALITA_DATI). STORICO solo 1X2 due giorni consecutivi (57 nuove righe 29 dic)."

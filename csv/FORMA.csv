@@ -1,9 +1,4 @@
 Squadra,Data,Avversario,Competizione,Risultato,Casa/Trasferta,Gol fatti,Gol subiti,xG,xGA,Fonte / Note
-Arouca,2026-11-21,Mafra,Taça de Portugal,1-2 S,Trasferta,1,2,N/D,N/D,Punteggio Mafra 2-1 Arouca (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Arouca,2026-11-28,Rio Ave,Primeira Liga,0-0 P,Casa,0,0,N/D,N/D,Punteggio Arouca 0-0 Rio Ave (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Arouca,2026-12-05,Braga,Primeira Liga,2-3 S,Trasferta,2,3,1.99,2.07,Punteggio Braga 3-2 Arouca (casa-trasferta); xG: TacticalInsights (fornitore xG non nominato) (verifica 28 dic 2026)
-Arouca,2026-12-11,Académico de Viseu,Primeira Liga,1-1 P,Trasferta,1,1,N/D,N/D,Punteggio Académico de Viseu 1-1 Arouca (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Arouca,2026-12-19,Casa Pia,Primeira Liga,1-1 P,Casa,1,1,N/D,N/D,Punteggio Arouca 1-1 Casa Pia (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
 Arsenal,2026-12-06,Tottenham Hotspur,Premier League,1-1 P,Trasferta,1,1,0.87,1.73,Punteggio 1-1 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
 Arsenal,2026-12-09,Real Madrid,UEFA Champions League,2-4 S,Casa,2,4,1.25,2.39,Punteggio 2-4 (casa-trasferta); xG: Opta via Squawka (alternative circa 1.29/2.02: discrepanza) (verifica 28 dic 2026)
 Arsenal,2026-12-13,AFC Bournemouth,Premier League,4-1 V,Casa,4,1,3.34,1.67,Punteggio 4-1 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
@@ -19,11 +14,6 @@ Benfica,2026-12-10,OFI Crete,UEFA Europa League,6-1 V,Casa,6,1,N/D,N/D,Punteggio
 Benfica,2026-12-14,Braga,Primeira Liga,3-2 V,Casa,3,2,4.32,0.45,Punteggio Benfica 3-2 Braga (casa-trasferta); xG: xgEdge; alternative 4.33/0.49 e 4.34/0.45 (verifica 28 dic 2026)
 Benfica,2026-12-17,Tondela,Taça de Portugal,3-1 V,Casa,3,1,N/D,N/D,Punteggio Benfica 3-1 Tondela (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
 Benfica,2026-12-21,Rio Ave,Primeira Liga,5-2 V,Trasferta,5,2,4.52,0.29,Punteggio Rio Ave 2-5 Benfica (casa-trasferta); xG: xgEdge (verifica 28 dic 2026)
-Braga,2026-12-05,Arouca,Primeira Liga,3-2 V,Casa,3,2,2.07,1.99,Punteggio Braga 3-2 Arouca (casa-trasferta); xG: TacticalInsights (fornitore xG non nominato); non omogeneo con xgEdge (verifica 28 dic 2026)
-Braga,2026-12-10,Brann,UEFA Conference League,0-1 S,Trasferta,0,1,N/D,N/D,Punteggio Brann 1-0 Braga (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Braga,2026-12-14,Benfica,Primeira Liga,2-3 S,Trasferta,2,3,0.45,4.32,Punteggio Benfica 3-2 Braga (casa-trasferta); xG: xgEdge (verifica 28 dic 2026)
-Braga,2026-12-17,Egnatia,UEFA Conference League,4-2 V,Casa,4,2,N/D,N/D,Punteggio Braga 4-2 Egnatia (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Braga,2026-12-22,Académico de Viseu,Primeira Liga,3-2 V,Casa,3,2,3.37,1.06,Punteggio Braga 3-2 Académico de Viseu (casa-trasferta); xG: xgEdge; alternative 3.05/0.77 e 3.09/0.78 (discrepanza registrata) (verifica 28 dic 2026)
 Brighton,2026-12-10,Monaco,UEFA Conference League,2-2 P,Casa,2,2,1.93,0.88,"Punteggio 2-2 (casa-trasferta); xG: FotMob (alternative 2.12/0.96, 2.01/0.94; Squawka/Opta 1.72/1.02) (verifica 28 dic 2026)"
 Brighton,2026-12-13,Everton,Premier League,2-1 V,Casa,2,1,1.72,0.7,Punteggio 2-1 (casa-trasferta); xG: Opta via Squawka (xgEdge 2.05/0.73) (verifica 28 dic 2026)
 Brighton,2026-12-17,Panathinaikos,UEFA Conference League,1-1 P,Trasferta,1,1,1.87,1.27,"Punteggio 1-1 (casa-trasferta); xG: OddsmithHQ (forte discrepanza: 1.90/1.28, 1.60/1.66, 1.61/1.92, 1.74/1.17; fornitore non sempre chiaro) (verifica 28 dic 2026)"
@@ -64,11 +54,6 @@ Fulham,2026-12-06,Everton,Premier League,2-2 P,Trasferta,2,2,1.63,2.58,Punteggio
 Fulham,2026-12-12,Brentford,Premier League,0-2 S,Casa,0,2,1.87,2.14,Punteggio 0-2 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
 Fulham,2026-12-19,Leeds United,Premier League,0-3 S,Trasferta,0,3,0.3,3.65,Punteggio 0-3 (casa-trasferta); xG: Opta via Squawka (xgEdge 0.38/3.95) (verifica 28 dic 2026)
 Fulham,2026-12-26,Brighton,Premier League,0-4 S,Casa,0,4,0.38,3.43,Punteggio 0-4 (casa-trasferta); xG: Opta via Squawka (FFS 0.31/3.49; xgEdge circa 0.29/2.88) (verifica 28 dic 2026)
-Gil Vicente,2026-11-22,Olhanense,Taça de Portugal,3-1 V,Casa,3,1,N/D,N/D,Punteggio Gil Vicente 3-1 Olhanense (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Gil Vicente,2026-11-29,Estoril,Primeira Liga,4-1 V,Casa,4,1,N/D,N/D,Punteggio Gil Vicente 4-1 Estoril (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Gil Vicente,2026-12-06,Estrela da Amadora,Primeira Liga,0-1 S,Trasferta,0,1,N/D,N/D,Punteggio Estrela da Amadora 1-0 Gil Vicente (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Gil Vicente,2026-12-12,Sporting CP,Primeira Liga,0-4 S,Casa,0,4,N/D,N/D,Punteggio Gil Vicente 0-4 Sporting CP (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Gil Vicente,2026-12-19,Alverca,Primeira Liga,1-0 V,Trasferta,1,0,0.55,0.99,Punteggio Alverca 0-1 Gil Vicente (casa-trasferta); xG: xgEdge e GoalSoon concordi (verifica 28 dic 2026)
 Hull City,2026-12-02,Nottingham Forest,Premier League,1-1 P,Casa,1,1,1.96,1.09,Punteggio 1-1 (casa-trasferta); xG: xgEdge (Sky Sports concorde; alternativa 1.99/0.81) (verifica 28 dic 2026)
 Hull City,2026-12-05,AFC Bournemouth,Premier League,2-0 V,Trasferta,2,0,0.82,1.46,Punteggio 2-0 (casa-trasferta); xG: xgEdge (verifica 28 dic 2026)
 Hull City,2026-12-14,Tottenham Hotspur,Premier League,2-0 V,Casa,2,0,1.37,1.63,Punteggio 2-0 (casa-trasferta); xG: xgEdge (Opta via Squawka 1.38/1.72) (verifica 28 dic 2026)
@@ -94,21 +79,6 @@ Manchester United,2026-12-08,RB Leipzig,UEFA Champions League,1-1 P,Casa,1,1,1.1
 Manchester United,2026-12-13,Crystal Palace,Premier League,1-2 S,Trasferta,1,2,2.34,1.46,Punteggio 1-2 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
 Manchester United,2026-12-20,Arsenal,Premier League,2-3 S,Trasferta,2,3,2.4,1.28,Punteggio 2-3 (casa-trasferta); xG: Opta via Squawka (Sky Sports 2.84/1.19: discrepanza) (verifica 28 dic 2026)
 Manchester United,2026-12-27,Nottingham Forest,Premier League,2-0 V,Casa,2,0,0.58,1.01,Punteggio 2-0 (casa-trasferta); xG: Opta via Squawka (FFS 0.62/1.09; xgEdge 0.53/1.14) (verifica 28 dic 2026)
-Marítimo,2026-11-27,Nacional,Primeira Liga,1-2 S,Casa,1,2,0.95,0.54,Punteggio Marítimo 1-2 Nacional (casa-trasferta); xG: xgEdge (verifica 28 dic 2026)
-Marítimo,2026-12-04,Sporting CP,Primeira Liga,2-3 S,Trasferta,2,3,N/D,N/D,Punteggio Sporting CP 3-2 Marítimo (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Marítimo,2026-12-12,Rio Ave,Primeira Liga,1-2 S,Casa,1,2,N/D,N/D,Punteggio Marítimo 1-2 Rio Ave (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Marítimo,2026-12-16,Lusitânia Lourosa,Taça de Portugal,4-1 V,Casa,4,1,N/D,N/D,Punteggio Marítimo 4-1 Lusitânia Lourosa (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Marítimo,2026-12-20,Estrela da Amadora,Primeira Liga,1-1 P,Trasferta,1,1,1.75,0.68,Punteggio Estrela da Amadora 1-1 Marítimo (casa-trasferta); xG: xgEdge; alternative 1.80/0.77 e 1.76/0.73 (discrepanza registrata) (verifica 28 dic 2026)
-Nacional,2026-11-08,Académico de Viseu,Primeira Liga,1-0 V,Casa,1,0,N/D,N/D,Punteggio Nacional 1-0 Académico de Viseu (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Nacional,2026-11-27,Marítimo,Primeira Liga,2-1 V,Trasferta,2,1,0.54,0.95,Punteggio Marítimo 1-2 Nacional (casa-trasferta); xG: xgEdge (verifica 28 dic 2026)
-Nacional,2026-12-05,Benfica,Primeira Liga,0-4 S,Casa,0,4,N/D,N/D,Punteggio Nacional 0-4 Benfica (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Nacional,2026-12-13,Casa Pia,Primeira Liga,1-0 V,Trasferta,1,0,N/D,N/D,Punteggio Casa Pia 0-1 Nacional (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Nacional,2026-12-20,Moreirense,Primeira Liga,1-1 P,Casa,1,1,N/D,N/D,Punteggio Nacional 1-1 Moreirense (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Porto,2026-12-05,Santa Clara,Primeira Liga,2-2 P,Trasferta,2,2,N/D,N/D,"Punteggio Santa Clara 2-2 Porto (casa-trasferta); xG: N/D - fonti discordanti reperite: 1.02/0.62 e 1.07/0.76, nessuna scelta a sensazione (verifica 28 dic 2026)"
-Porto,2026-12-09,Liverpool,UEFA Champions League,2-1 V,Trasferta,2,1,N/D,N/D,Punteggio Liverpool 1-2 Porto (casa-trasferta); xG: N/D - una fonte riporta xG 1.4/2.1 senza fornitore nominato verificato (verifica 28 dic 2026)
-Porto,2026-12-13,Estrela da Amadora,Primeira Liga,3-2 V,Casa,3,2,N/D,N/D,Punteggio Porto 3-2 Estrela da Amadora (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Porto,2026-12-17,União de Leiria,Taça de Portugal,2-0 V,Trasferta,2,0,N/D,N/D,Punteggio União de Leiria 0-2 Porto (casa-trasferta); xG: N/D - xG partita non reperito da fonte nominata verificata (verifica 28 dic 2026)
-Porto,2026-12-21,Famalicão,Primeira Liga,4-3 V,Trasferta,4,3,3.35,0.64,"Punteggio Famalicão 3-4 Porto (casa-trasferta); xG: xgEdge; alternative 2.74/0.71 e 2.59/0.77: discrepanza rilevante, non mediata (verifica 28 dic 2026)"
 Rangers,2026-12-02,Dundee United,Scottish Premiership,3-0 V,Casa,3,0,1.6,0.32,Punteggio 3-0 (casa-trasferta); xG: xgEdge (StatFinch concorde) (verifica 28 dic 2026)
 Rangers,2026-12-07,Hibernian,Scottish Premiership,2-1 V,Trasferta,2,1,2.67,1.29,Punteggio 2-1 (casa-trasferta); xG: xgEdge (StatFinch 2.80/1.28) (verifica 28 dic 2026)
 Rangers,2026-12-13,Hibernian,"Scottish League Cup finale (campo neutro, Hampden Park)",3-1 V,Trasferta,3,1,2.77,0.84,Punteggio 3-1 (casa-trasferta); xG: Flashscore (altre fonti modellistiche danno valori diversi e non sono xG di partita verificati; non mediati) (verifica 28 dic 2026)
@@ -129,3 +99,43 @@ Tottenham,2026-12-06,Arsenal,Premier League,1-1 P,Casa,1,1,1.73,0.87,Punteggio 1
 Tottenham,2026-12-14,Hull City,Premier League,0-2 S,Trasferta,0,2,1.72,1.38,Punteggio 0-2 (casa-trasferta); xG: Opta via Squawka (xgEdge 1.63/1.37) (verifica 28 dic 2026)
 Tottenham,2026-12-19,Liverpool,Premier League,1-2 S,Trasferta,1,2,1.31,1.94,Punteggio 1-2 (casa-trasferta); xG: Opta via Squawka (xgEdge 1.34/1.65) (verifica 28 dic 2026)
 Tottenham,2026-12-26,AFC Bournemouth,Premier League,1-0 V,Casa,1,0,1.25,1.12,Punteggio 1-0 (casa-trasferta); xG: Opta via Squawka (xgEdge 1.63/1.28) (verifica 28 dic 2026)
+Coventry City,2026-12-01,Ipswich Town,Premier League,2-0 V,Casa,2,0,N/D,N/D,Verifica 29 dic 2026
+Coventry City,2026-12-05,Manchester United,Premier League,1-3 S,Trasferta,1,3,N/D,N/D,Verifica 29 dic 2026
+Coventry City,2026-12-13,Aston Villa,Premier League,0-6 S,Casa,0,6,N/D,N/D,Verifica 29 dic 2026
+Coventry City,2026-12-19,Bournemouth,Premier League,1-1 P,Trasferta,1,1,N/D,N/D,Verifica 29 dic 2026
+Coventry City,2026-12-27,Chelsea,Premier League,1-3 S,Casa,1,3,N/D,N/D,Verifica 29 dic 2026
+Brentford,2026-12-02,Arsenal,Premier League,1-1 P,Casa,1,1,N/D,N/D,Verifica 29 dic 2026
+Brentford,2026-12-05,Manchester City,Premier League,1-1 P,Casa,1,1,N/D,N/D,Verifica 29 dic 2026
+Brentford,2026-12-12,Fulham,Premier League,2-0 V,Trasferta,2,0,N/D,N/D,Verifica 29 dic 2026
+Brentford,2026-12-19,Newcastle United,Premier League,1-4 S,Casa,1,4,N/D,N/D,Verifica 29 dic 2026
+Brentford,2026-12-26,Ipswich Town,Premier League,0-0 P,Trasferta,0,0,N/D,N/D,Verifica 29 dic 2026
+Crystal Palace,2026-12-05,Aston Villa,Premier League,3-3 P,Trasferta,3,3,N/D,N/D,Verifica 29 dic 2026
+Crystal Palace,2026-12-13,Manchester United,Premier League,2-1 V,Casa,2,1,N/D,N/D,Verifica 29 dic 2026
+Crystal Palace,2026-12-16,Sunderland,EFL Cup (quarti di finale),1-0 V,Casa,1,0,N/D,N/D,Verifica 29 dic 2026
+Crystal Palace,2026-12-20,Sunderland,Premier League,2-2 P,Trasferta,2,2,N/D,N/D,Verifica 29 dic 2026
+Crystal Palace,2026-12-27,Arsenal,Premier League,1-1 P,Casa,1,1,N/D,N/D,Verifica 29 dic 2026
+Bournemouth,2026-12-05,Hull City,Premier League,0-2 S,Casa,0,2,N/D,N/D,Verifica 29 dic 2026
+Bournemouth,2026-12-13,Arsenal,Premier League,1-4 S,Trasferta,1,4,N/D,N/D,Verifica 29 dic 2026
+Bournemouth,2026-12-16,Liverpool,EFL Cup (quarti di finale),2-4 S,Trasferta,2,4,N/D,N/D,Verifica 29 dic 2026
+Bournemouth,2026-12-19,Coventry City,Premier League,1-1 P,Casa,1,1,N/D,N/D,Verifica 29 dic 2026
+Bournemouth,2026-12-26,Tottenham Hotspur,Premier League,0-1 S,Trasferta,0,1,N/D,N/D,Verifica 29 dic 2026
+Newcastle United,2026-12-02,Manchester United,Premier League,2-1 V,Casa,2,1,N/D,N/D,Verifica 29 dic 2026
+Newcastle United,2026-12-06,Sunderland,Premier League,0-1 S,Casa,0,1,N/D,N/D,Verifica 29 dic 2026
+Newcastle United,2026-12-12,Ipswich Town,Premier League,3-0 V,Trasferta,3,0,N/D,N/D,Verifica 29 dic 2026
+Newcastle United,2026-12-19,Brentford,Premier League,4-1 V,Trasferta,4,1,N/D,N/D,Verifica 29 dic 2026
+Newcastle United,2026-12-26,Manchester City,Premier League,1-2 S,Casa,1,2,N/D,N/D,Verifica 29 dic 2026
+Nottingham Forest,2026-12-02,Hull City,Premier League,1-1 P,Trasferta,1,1,N/D,N/D,Verifica 29 dic 2026
+Nottingham Forest,2026-12-05,Brighton & Hove Albion,Premier League,0-0 P,Casa,0,0,N/D,N/D,Verifica 29 dic 2026
+Nottingham Forest,2026-12-13,Sunderland,Premier League,2-2 P,Trasferta,2,2,N/D,N/D,Verifica 29 dic 2026
+Nottingham Forest,2026-12-20,Everton,Premier League,2-1 V,Casa,2,1,N/D,N/D,Verifica 29 dic 2026
+Nottingham Forest,2026-12-27,Manchester United,Premier League,0-2 S,Trasferta,0,2,N/D,N/D,Verifica 29 dic 2026
+Ipswich Town,2026-12-01,Coventry City,Premier League,0-2 S,Trasferta,0,2,N/D,N/D,Verifica 29 dic 2026
+Ipswich Town,2026-12-05,Leeds United,Premier League,1-2 S,Trasferta,1,2,N/D,N/D,Verifica 29 dic 2026
+Ipswich Town,2026-12-12,Newcastle United,Premier League,0-3 S,Casa,0,3,N/D,N/D,Verifica 29 dic 2026
+Ipswich Town,2026-12-20,Brighton & Hove Albion,Premier League,0-4 S,Trasferta,0,4,N/D,N/D,Verifica 29 dic 2026
+Ipswich Town,2026-12-26,Brentford,Premier League,0-0 P,Casa,0,0,N/D,N/D,Verifica 29 dic 2026
+Chelsea,2026-12-02,Crystal Palace,Premier League,2-1 V,Casa,2,1,N/D,N/D,Verifica 29 dic 2026
+Chelsea,2026-12-05,Liverpool,Premier League,3-0 V,Casa,3,0,N/D,N/D,Verifica 29 dic 2026
+Chelsea,2026-12-12,Manchester City,Premier League,3-3 P,Trasferta,3,3,N/D,N/D,Verifica 29 dic 2026
+Chelsea,2026-12-21,Aston Villa,Premier League,0-2 S,Casa,0,2,N/D,N/D,Verifica 29 dic 2026
+Chelsea,2026-12-27,Coventry City,Premier League,3-1 V,Trasferta,3,1,N/D,N/D,Verifica 29 dic 2026
