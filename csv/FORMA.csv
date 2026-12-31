@@ -1,111 +1,111 @@
 Squadra,Data,Avversario,Competizione,Risultato,Casa/Trasferta,Gol fatti,Gol subiti,xG,xGA,Fonte / Note
-Arsenal,2026-12-06,Tottenham Hotspur,Premier League,1-1 P,Trasferta,1,1,0.87,1.73,Punteggio 1-1 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
-Arsenal,2026-12-09,Real Madrid,UEFA Champions League,2-4 S,Casa,2,4,1.25,2.39,Punteggio 2-4 (casa-trasferta); xG: Opta via Squawka (alternative circa 1.29/2.02: discrepanza) (verifica 28 dic 2026)
-Arsenal,2026-12-13,AFC Bournemouth,Premier League,4-1 V,Casa,4,1,3.34,1.67,Punteggio 4-1 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
-Arsenal,2026-12-20,Manchester United,Premier League,3-2 V,Casa,3,2,1.28,2.4,Punteggio 3-2 (casa-trasferta); xG: Opta via Squawka (Sky Sports 1.19/2.84: discrepanza) (verifica 28 dic 2026)
-Arsenal,2026-12-27,Crystal Palace,Premier League,1-1 P,Trasferta,1,1,1.49,0.44,Punteggio 1-1 (casa-trasferta); xG: Opta Analyst (alternativa 1.55/0.51) (verifica 28 dic 2026)
-Aston Villa,2026-12-05,Crystal Palace,Premier League,3-3 P,Casa,3,3,2,0.67,Punteggio 3-3 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
-Aston Villa,2026-12-08,Paris Saint-Germain,UEFA Champions League,1-1 P,Casa,1,1,1.68,1.22,Punteggio 1-1 (casa-trasferta); xG: Opta via Squawka (Opta Analyst 1.82/1.72: discrepanza) (verifica 28 dic 2026)
-Aston Villa,2026-12-13,Coventry City,Premier League,6-0 V,Trasferta,6,0,2.34,1.12,Punteggio 6-0 (casa-trasferta); xG: Opta via Squawka (alternativa 3.30/0.87: discrepanza) (verifica 28 dic 2026)
-Aston Villa,2026-12-21,Chelsea,Premier League,2-0 V,Trasferta,2,0,1.12,1.67,Punteggio 2-0 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
-Aston Villa,2026-12-26,Leeds United,Premier League,2-0 V,Casa,2,0,1.47,0.88,Punteggio 2-0 (casa-trasferta); xG: Opta via Squawka (Sky Sports/Opta Analyst 1.66/0.71; xgEdge 1.81/0.87) (verifica 28 dic 2026)
-Celtic,2026-12-02,Dundee,Scottish Premiership,3-1 V,Trasferta,3,1,4.72,0.46,Punteggio 3-1 (casa-trasferta); xG: xgEdge (StatFinch 4.75/0.46) (verifica 28 dic 2026)
-Celtic,2026-12-05,St Johnstone,Scottish Premiership,5-1 V,Casa,5,1,3.14,0.33,Punteggio 5-1 (casa-trasferta); xG: xgEdge (StatFinch 3.14/0.22) (verifica 28 dic 2026)
-Celtic,2026-12-10,Omonia Nicosia,UEFA Europa League,3-2 V,Trasferta,3,2,2.26,2.87,"Punteggio 3-2 (casa-trasferta); xG: PreviaXI (altre fonti: xG Celtic 2.16-2.21, xGA 2.84-2.98; non mediati) (verifica 28 dic 2026)"
-Celtic,2026-12-20,Aberdeen,Scottish Premiership,3-0 V,Trasferta,3,0,2.23,0.42,Punteggio 3-0 (casa-trasferta); xG: xgEdge (StatFinch 1.98/0.34: discrepanza) (verifica 28 dic 2026)
-Celtic,2026-12-26,Motherwell,Scottish Premiership,1-1 P,Casa,1,1,2.62,0.79,Punteggio 1-1 (casa-trasferta); xG: xgEdge (verifica 28 dic 2026)
-Dundee,2026-12-02,Celtic,Scottish Premiership,1-3 S,Casa,1,3,0.46,4.72,Punteggio 1-3 (casa-trasferta); xG: xgEdge (verifica 28 dic 2026)
-Dundee,2026-12-05,Falkirk,Scottish Premiership,1-0 V,Casa,1,0,1.92,0.51,Punteggio 1-0 (casa-trasferta); xG: xgEdge (verifica 28 dic 2026)
-Dundee,2026-12-12,Kilmarnock,Scottish Premiership,1-3 S,Trasferta,1,3,0.79,3.05,Punteggio 1-3 (casa-trasferta); xG: xgEdge (StatFinch 0.88/3.13 dal lato Kilmarnock) (verifica 28 dic 2026)
-Dundee,2026-12-19,Motherwell,Scottish Premiership,0-2 S,Trasferta,0,2,1.05,0.88,Punteggio 0-2 (casa-trasferta); xG: xgEdge (StatFinch 1.07/1.28 dal lato Motherwell: discrepanza xGA) (verifica 28 dic 2026)
-Dundee,2026-12-26,St Mirren,Scottish Premiership,3-2 V,Casa,3,2,0.52,0.96,Punteggio 3-2 (casa-trasferta); xG: xgEdge (verifica 28 dic 2026)
-Dundee United,2026-12-02,Rangers,Scottish Premiership,0-3 S,Trasferta,0,3,0.32,1.6,Punteggio 0-3 (casa-trasferta); xG: xgEdge (verifica 28 dic 2026)
-Dundee United,2026-12-05,Aberdeen,Scottish Premiership,2-1 V,Trasferta,2,1,1.33,1.87,Punteggio 2-1 (casa-trasferta); xG: xgEdge (verifica 28 dic 2026)
-Dundee United,2026-12-12,St Mirren,Scottish Premiership,0-2 S,Casa,0,2,1.12,1.79,Punteggio 0-2 (casa-trasferta); xG: xgEdge (verifica 28 dic 2026)
-Dundee United,2026-12-19,Kilmarnock,Scottish Premiership,1-0 V,Casa,1,0,1.49,1.85,Punteggio 1-0 (casa-trasferta); xG: xgEdge (StatFinch 1.53/1.59 dal lato Kilmarnock: discrepanza) (verifica 28 dic 2026)
-Dundee United,2026-12-26,Falkirk,Scottish Premiership,1-0 V,Trasferta,1,0,1.1,1.36,Punteggio 1-0 (casa-trasferta); xG: xgEdge (verifica 28 dic 2026)
-Fulham,2026-12-03,Tottenham Hotspur,Premier League,1-1 P,Trasferta,1,1,0.98,0.57,Punteggio 1-1 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
-Fulham,2026-12-06,Everton,Premier League,2-2 P,Trasferta,2,2,1.63,2.58,Punteggio 2-2 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
-Fulham,2026-12-12,Brentford,Premier League,0-2 S,Casa,0,2,1.87,2.14,Punteggio 0-2 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
-Fulham,2026-12-19,Leeds United,Premier League,0-3 S,Trasferta,0,3,0.3,3.65,Punteggio 0-3 (casa-trasferta); xG: Opta via Squawka (xgEdge 0.38/3.95) (verifica 28 dic 2026)
-Fulham,2026-12-26,Brighton,Premier League,0-4 S,Casa,0,4,0.38,3.43,Punteggio 0-4 (casa-trasferta); xG: Opta via Squawka (FFS 0.31/3.49; xgEdge circa 0.29/2.88) (verifica 28 dic 2026)
-Liverpool,2026-12-09,Porto,UEFA Champions League,1-2 S,Casa,1,2,2.13,1.44,Punteggio 1-2 (casa-trasferta); xG: Opta Analyst (verifica 28 dic 2026)
-Liverpool,2026-12-12,Leeds United,Premier League,0-0 P,Casa,0,0,2.4,0.94,Punteggio 0-0 (casa-trasferta); xG: Opta via Squawka (Sky Sports xGA 1.16: discrepanza) (verifica 28 dic 2026)
-Liverpool,2026-12-16,AFC Bournemouth,EFL Cup,4-2 V,Casa,4,2,1.88,2.98,"Punteggio 4-2 (casa-trasferta); xG: API-Football via kickoffhour/previaxi (alternative 2.06/2.95, 2.27/3.33: discrepanza; Squawka '-/-') (verifica 28 dic 2026)"
-Liverpool,2026-12-19,Tottenham Hotspur,Premier League,2-1 V,Casa,2,1,1.94,1.31,Punteggio 2-1 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
-Liverpool,2026-12-26,Hull City,Premier League,1-1 P,Trasferta,1,1,2.34,0.79,Punteggio 1-1 (casa-trasferta); xG: Opta via Squawka (xgEdge 2.09/0.73) (verifica 28 dic 2026)
-Manchester United,2026-12-05,Coventry City,Premier League,3-1 V,Casa,3,1,2.51,1.22,Punteggio 3-1 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
-Manchester United,2026-12-08,RB Leipzig,UEFA Champions League,1-1 P,Casa,1,1,1.16,2.01,Punteggio 1-1 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
-Manchester United,2026-12-13,Crystal Palace,Premier League,1-2 S,Trasferta,1,2,2.34,1.46,Punteggio 1-2 (casa-trasferta); xG: Opta via Squawka (verifica 28 dic 2026)
-Manchester United,2026-12-20,Arsenal,Premier League,2-3 S,Trasferta,2,3,2.4,1.28,Punteggio 2-3 (casa-trasferta); xG: Opta via Squawka (Sky Sports 2.84/1.19: discrepanza) (verifica 28 dic 2026)
-Manchester United,2026-12-27,Nottingham Forest,Premier League,2-0 V,Casa,2,0,0.58,1.01,Punteggio 2-0 (casa-trasferta); xG: Opta via Squawka (FFS 0.62/1.09; xgEdge 0.53/1.14) (verifica 28 dic 2026)
-Rangers,2026-12-02,Dundee United,Scottish Premiership,3-0 V,Casa,3,0,1.6,0.32,Punteggio 3-0 (casa-trasferta); xG: xgEdge (StatFinch concorde) (verifica 28 dic 2026)
-Rangers,2026-12-07,Hibernian,Scottish Premiership,2-1 V,Trasferta,2,1,2.67,1.29,Punteggio 2-1 (casa-trasferta); xG: xgEdge (StatFinch 2.80/1.28) (verifica 28 dic 2026)
-Rangers,2026-12-13,Hibernian,"Scottish League Cup finale (campo neutro, Hampden Park)",3-1 V,Trasferta,3,1,2.77,0.84,Punteggio 3-1 (casa-trasferta); xG: Flashscore (altre fonti modellistiche danno valori diversi e non sono xG di partita verificati; non mediati) (verifica 28 dic 2026)
-Rangers,2026-12-20,Heart of Midlothian,Scottish Premiership,4-1 V,Casa,4,1,1.65,0.7,Punteggio 4-1 (casa-trasferta); xG: xgEdge (StatFinch 1.90/0.82: discrepanza) (verifica 28 dic 2026)
-Rangers,2026-12-26,Kilmarnock,Scottish Premiership,4-1 V,Trasferta,4,1,2.72,1.44,Punteggio 4-1 (casa-trasferta); xG: xgEdge (verifica 28 dic 2026)
-Sunderland,2026-12-10,AC Milan,UEFA Europa League,0-3 S,Trasferta,0,3,0.51,1.64,"Punteggio 0-3 (casa-trasferta); xG: Opta via Squawka (forte discrepanza: Sofascore 0.42/2.44, altre fonti circa 0.48/2.49) (verifica 28 dic 2026)"
-Sunderland,2026-12-13,Nottingham Forest,Premier League,2-2 P,Casa,2,2,1.84,1.85,Punteggio 2-2 (casa-trasferta); xG: Opta via Squawka (Sky Sports 2.27/2.08: discrepanza) (verifica 28 dic 2026)
-Sunderland,2026-12-16,Crystal Palace,EFL Cup,0-1 S,Trasferta,0,1,0.41,0.94,Punteggio 0-1 (casa-trasferta); xG: API-Football (verifica 28 dic 2026)
-Sunderland,2026-12-20,Crystal Palace,Premier League,2-2 P,Casa,2,2,1.19,0.86,Punteggio 2-2 (casa-trasferta); xG: Sky Sports (Squawka GW16 1.26/1.04: discrepanza) (verifica 28 dic 2026)
-Sunderland,2026-12-26,Everton,Premier League,2-0 V,Trasferta,2,0,0.9,1.48,Punteggio 2-0 (casa-trasferta); xG: Opta via Squawka (xgEdge 0.85/1.65) (verifica 28 dic 2026)
-Coventry City,2026-12-01,Ipswich Town,Premier League,2-0 V,Casa,2,0,N/D,N/D,Verifica 29 dic 2026
-Coventry City,2026-12-05,Manchester United,Premier League,1-3 S,Trasferta,1,3,N/D,N/D,Verifica 29 dic 2026
-Coventry City,2026-12-13,Aston Villa,Premier League,0-6 S,Casa,0,6,N/D,N/D,Verifica 29 dic 2026
-Coventry City,2026-12-19,Bournemouth,Premier League,1-1 P,Trasferta,1,1,N/D,N/D,Verifica 29 dic 2026
-Coventry City,2026-12-27,Chelsea,Premier League,1-3 S,Casa,1,3,N/D,N/D,Verifica 29 dic 2026
-Brentford,2026-12-02,Arsenal,Premier League,1-1 P,Casa,1,1,N/D,N/D,Verifica 29 dic 2026
-Brentford,2026-12-05,Manchester City,Premier League,1-1 P,Casa,1,1,N/D,N/D,Verifica 29 dic 2026
-Brentford,2026-12-12,Fulham,Premier League,2-0 V,Trasferta,2,0,N/D,N/D,Verifica 29 dic 2026
-Brentford,2026-12-19,Newcastle United,Premier League,1-4 S,Casa,1,4,N/D,N/D,Verifica 29 dic 2026
-Brentford,2026-12-26,Ipswich Town,Premier League,0-0 P,Trasferta,0,0,N/D,N/D,Verifica 29 dic 2026
-Crystal Palace,2026-12-05,Aston Villa,Premier League,3-3 P,Trasferta,3,3,N/D,N/D,Verifica 29 dic 2026
-Crystal Palace,2026-12-13,Manchester United,Premier League,2-1 V,Casa,2,1,N/D,N/D,Verifica 29 dic 2026
-Crystal Palace,2026-12-16,Sunderland,EFL Cup (quarti di finale),1-0 V,Casa,1,0,N/D,N/D,Verifica 29 dic 2026
-Crystal Palace,2026-12-20,Sunderland,Premier League,2-2 P,Trasferta,2,2,N/D,N/D,Verifica 29 dic 2026
-Crystal Palace,2026-12-27,Arsenal,Premier League,1-1 P,Casa,1,1,N/D,N/D,Verifica 29 dic 2026
-Bournemouth,2026-12-05,Hull City,Premier League,0-2 S,Casa,0,2,N/D,N/D,Verifica 29 dic 2026
-Bournemouth,2026-12-13,Arsenal,Premier League,1-4 S,Trasferta,1,4,N/D,N/D,Verifica 29 dic 2026
-Bournemouth,2026-12-16,Liverpool,EFL Cup (quarti di finale),2-4 S,Trasferta,2,4,N/D,N/D,Verifica 29 dic 2026
-Bournemouth,2026-12-19,Coventry City,Premier League,1-1 P,Casa,1,1,N/D,N/D,Verifica 29 dic 2026
-Bournemouth,2026-12-26,Tottenham Hotspur,Premier League,0-1 S,Trasferta,0,1,N/D,N/D,Verifica 29 dic 2026
-Newcastle United,2026-12-02,Manchester United,Premier League,2-1 V,Casa,2,1,N/D,N/D,Verifica 29 dic 2026
-Newcastle United,2026-12-06,Sunderland,Premier League,0-1 S,Casa,0,1,N/D,N/D,Verifica 29 dic 2026
-Newcastle United,2026-12-12,Ipswich Town,Premier League,3-0 V,Trasferta,3,0,N/D,N/D,Verifica 29 dic 2026
-Newcastle United,2026-12-19,Brentford,Premier League,4-1 V,Trasferta,4,1,N/D,N/D,Verifica 29 dic 2026
-Newcastle United,2026-12-26,Manchester City,Premier League,1-2 S,Casa,1,2,N/D,N/D,Verifica 29 dic 2026
-Nottingham Forest,2026-12-02,Hull City,Premier League,1-1 P,Trasferta,1,1,N/D,N/D,Verifica 29 dic 2026
-Nottingham Forest,2026-12-05,Brighton & Hove Albion,Premier League,0-0 P,Casa,0,0,N/D,N/D,Verifica 29 dic 2026
-Nottingham Forest,2026-12-13,Sunderland,Premier League,2-2 P,Trasferta,2,2,N/D,N/D,Verifica 29 dic 2026
-Nottingham Forest,2026-12-20,Everton,Premier League,2-1 V,Casa,2,1,N/D,N/D,Verifica 29 dic 2026
-Nottingham Forest,2026-12-27,Manchester United,Premier League,0-2 S,Trasferta,0,2,N/D,N/D,Verifica 29 dic 2026
-Ipswich Town,2026-12-01,Coventry City,Premier League,0-2 S,Trasferta,0,2,N/D,N/D,Verifica 29 dic 2026
-Ipswich Town,2026-12-05,Leeds United,Premier League,1-2 S,Trasferta,1,2,N/D,N/D,Verifica 29 dic 2026
-Ipswich Town,2026-12-12,Newcastle United,Premier League,0-3 S,Casa,0,3,N/D,N/D,Verifica 29 dic 2026
-Ipswich Town,2026-12-20,Brighton & Hove Albion,Premier League,0-4 S,Trasferta,0,4,N/D,N/D,Verifica 29 dic 2026
-Ipswich Town,2026-12-26,Brentford,Premier League,0-0 P,Casa,0,0,N/D,N/D,Verifica 29 dic 2026
-Chelsea,2026-12-02,Crystal Palace,Premier League,2-1 V,Casa,2,1,N/D,N/D,Verifica 29 dic 2026
-Chelsea,2026-12-05,Liverpool,Premier League,3-0 V,Casa,3,0,N/D,N/D,Verifica 29 dic 2026
-Chelsea,2026-12-12,Manchester City,Premier League,3-3 P,Trasferta,3,3,N/D,N/D,Verifica 29 dic 2026
-Chelsea,2026-12-21,Aston Villa,Premier League,0-2 S,Casa,0,2,N/D,N/D,Verifica 29 dic 2026
-Chelsea,2026-12-27,Coventry City,Premier League,3-1 V,Trasferta,3,1,N/D,N/D,Verifica 29 dic 2026
-Estoril,2026-12-22,Sporting CP,Primeira Liga,1-3 S,Trasferta,1,3,1.34,2.3,xG: xgEdge Provider xG (verifica 30 dic 2026)
-Estoril,2026-12-12,Santa Clara,Primeira Liga,2-0 V,Casa,2,0,1.22,1.49,xG: xgEdge Provider xG (verifica 30 dic 2026)
-Estoril,2026-12-06,Vitoria SC,Primeira Liga,0-0 P,Casa,0,0,0.86,0.94,xG: xgEdge Provider xG (verifica 30 dic 2026)
-Estoril,2026-11-29,Gil Vicente,Primeira Liga,1-4 S,Trasferta,1,4,1.21,2.13,xG: xgEdge Provider xG (verifica 30 dic 2026)
-Estoril,2026-11-21,Felgueiras 1932,Taca de Portugal,2-3 S,Casa,2,3,N/D,N/D,xG: N/D (verifica 30 dic 2026)
-Alverca,2026-12-19,Gil Vicente,Primeira Liga,0-1 S,Casa,0,1,0.9,0.65,xG: xgEdge Provider xG (verifica 30 dic 2026)
-Alverca,2026-12-13,Vitoria SC,Primeira Liga,1-2 S,Trasferta,1,2,1.07,0.58,xG: xgEdge Provider xG (verifica 30 dic 2026)
-Alverca,2026-12-07,Moreirense,Primeira Liga,4-2 V,Casa,4,2,1.67,0.5,xG: xgEdge Provider xG (verifica 30 dic 2026)
-Alverca,2026-11-28,Academico de Viseu,Primeira Liga,2-1 V,Trasferta,2,1,1.9,2.23,xG: xgEdge Provider xG (verifica 30 dic 2026)
-Alverca,2026-11-07,Casa Pia,Primeira Liga,1-1 P,Casa,1,1,0.72,0.95,xG: xgEdge Provider xG (verifica 30 dic 2026)
-Leeds United,2026-12-29,Hull City,Premier League,5-0 V,Trasferta,5,0,2.31,0.14,xG: FotMob via xgform (verifica 30 dic 2026)
-Leeds United,2026-12-26,Aston Villa,Premier League,0-2 S,Trasferta,0,2,0.76,1.66,xG: FotMob via xgform (verifica 30 dic 2026)
-Leeds United,2026-12-19,Fulham,Premier League,3-0 V,Casa,3,0,3.93,0.32,xG: FotMob via xgform (verifica 30 dic 2026)
-Leeds United,2026-12-12,Liverpool,Premier League,0-0 P,Trasferta,0,0,1.16,2.4,xG: FotMob via xgform (verifica 30 dic 2026)
-Leeds United,2026-12-05,Ipswich Town,Premier League,2-1 V,Casa,2,1,1.14,0.44,xG: FotMob via xgform (verifica 30 dic 2026)
-Everton,2026-12-29,Manchester City,Premier League,0-0 P,Casa,0,0,0.85,0.54,xG: FotMob via xgform (verifica 30 dic 2026)
-Everton,2026-12-26,Sunderland,Premier League,0-2 S,Casa,0,2,1.41,1.04,xG: FotMob via xgform (verifica 30 dic 2026)
-Everton,2026-12-20,Nottingham Forest,Premier League,1-2 S,Trasferta,1,2,0.81,2.67,xG: FotMob via xgform (verifica 30 dic 2026)
-Everton,2026-12-17,Fleetwood Town,EFL Cup,4-0 V,Trasferta,4,0,2.67,0.35,xG: API-Football via PreviaXI (fornitore diverso da FotMob) (verifica 30 dic 2026)
-Everton,2026-12-13,Brighton & Hove Albion,Premier League,1-2 S,Trasferta,1,2,0.73,2.05,xG: FotMob via xgform (verifica 30 dic 2026)
+Leeds United,2026-12-29,Hull City,Premier League,5-0 V,Trasferta,5,0,2.31,0.14,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Leeds United,2026-12-26,Aston Villa,Premier League,0-2 S,Trasferta,0,2,0.76,1.66,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Leeds United,2026-12-19,Fulham,Premier League,3-0 V,Casa,3,0,3.93,0.32,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Leeds United,2026-12-12,Liverpool,Premier League,0-0 P,Trasferta,0,0,1.16,2.4,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Leeds United,2026-12-05,Ipswich Town,Premier League,2-1 V,Casa,2,1,1.14,0.44,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Everton,2026-12-29,Manchester City,Premier League,0-0 P,Casa,0,0,0.85,0.54,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Everton,2026-12-26,Sunderland,Premier League,0-2 S,Casa,0,2,1.41,1.04,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Everton,2026-12-20,Nottingham Forest,Premier League,1-2 S,Trasferta,1,2,0.81,2.67,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Everton,2026-12-17,Fleetwood Town,EFL Cup,4-0 V,Trasferta,4,0,2.67,0.35,xG: API-Football via PreviaXI (verifica 31 dic 2026)
+Everton,2026-12-13,Brighton & Hove Albion,Premier League,1-2 S,Trasferta,1,2,0.73,2.05,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Brighton,2026-12-29,Tottenham Hotspur,Premier League,1-1 P,Trasferta,1,1,1.39,2.29,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Brighton,2026-12-26,Fulham,Premier League,4-0 V,Trasferta,4,0,3.49,0.31,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Brighton,2026-12-20,Ipswich Town,Premier League,4-0 V,Casa,4,0,3.25,1.11,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Brighton,2026-12-17,Panathinaikos,UEFA Conference League,1-1 P,Trasferta,1,1,1.9,1.28,xG: API-Football via PreviaXI (altre fonti: 1.87-1.25) (verifica 31 dic 2026)
+Brighton,2026-12-13,Everton,Premier League,2-1 V,Casa,2,1,2.05,0.73,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Manchester United,2026-12-30,Sunderland,Premier League,2-0 V,Casa,2,0,1.57,0.33,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Manchester United,2026-12-27,Nottingham Forest,Premier League,2-0 V,Casa,2,0,0.62,1.07,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Manchester United,2026-12-20,Arsenal,Premier League,2-3 S,Trasferta,2,3,2.84,1.19,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Manchester United,2026-12-13,Crystal Palace,Premier League,1-2 S,Trasferta,1,2,2.78,1.86,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Manchester United,2026-12-08,RB Leipzig,UEFA Champions League,1-1 P,Casa,1,1,1.33,2.39,xG: FotMob (altre fonti: 1.37-2.41; 1.26-2.41 API-Football) (verifica 31 dic 2026)
+Arsenal,2026-12-30,Fulham,Premier League,2-1 V,Trasferta,2,1,3.04,1.14,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Arsenal,2026-12-27,Crystal Palace,Premier League,1-1 P,Trasferta,1,1,1.33,0.55,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Arsenal,2026-12-20,Manchester United,Premier League,3-2 V,Casa,3,2,1.19,2.84,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Arsenal,2026-12-13,AFC Bournemouth,Premier League,4-1 V,Casa,4,1,3.71,1.72,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Arsenal,2026-12-09,Real Madrid,UEFA Champions League,2-4 S,Casa,2,4,1.29,2.02,xG: API-Football via PreviaXI (altre fonti: 1.04-1.79 API-Football via RMxtra; 1.21-1.96; 1.32-2.10) (verifica 31 dic 2026)
+Ipswich Town,2026-12-30,Chelsea,Premier League,0-4 S,Casa,0,4,0.15,2.05,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Ipswich Town,2026-12-26,Brentford,Premier League,0-0 P,Casa,0,0,1.26,1.05,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Ipswich Town,2026-12-20,Brighton & Hove Albion,Premier League,0-4 S,Trasferta,0,4,1.11,3.25,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Ipswich Town,2026-12-12,Newcastle United,Premier League,0-3 S,Casa,0,3,0.78,1.13,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Ipswich Town,2026-12-05,Leeds United,Premier League,1-2 S,Trasferta,1,2,0.44,1.14,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Liverpool,2026-12-30,Aston Villa,Premier League,5-2 V,Trasferta,5,2,3.28,2.24,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Liverpool,2026-12-26,Hull City,Premier League,1-1 P,Trasferta,1,1,2.91,1.56,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Liverpool,2026-12-19,Tottenham Hotspur,Premier League,2-1 V,Casa,2,1,1.58,1.47,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Liverpool,2026-12-16,AFC Bournemouth,EFL Cup,4-2 V,Casa,4,2,1.88,2.98,xG: API-Football via PreviaXI (altre fonti: 1.88-2.92; 2.06-2.95) (verifica 31 dic 2026)
+Liverpool,2026-12-12,Leeds United,Premier League,0-0 P,Casa,0,0,2.4,1.16,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Coventry City,2026-12-30,Brentford,Premier League,1-3 S,Casa,1,3,0.99,2.66,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Coventry City,2026-12-27,Chelsea,Premier League,1-3 S,Casa,1,3,1.35,1.99,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Coventry City,2026-12-19,AFC Bournemouth,Premier League,1-1 P,Trasferta,1,1,1.24,1.84,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Coventry City,2026-12-13,Aston Villa,Premier League,0-6 S,Casa,0,6,0.87,3.3,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Coventry City,2026-12-05,Manchester United,Premier League,1-3 S,Trasferta,1,3,1.18,2.21,xG: FotMob (via xgform) (verifica 31 dic 2026)
+Fiorentina,2026-12-20,Bologna,Serie A,1-3 S,Casa,1,3,1.13,1.9,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Fiorentina,2026-12-16,Napoli,Coppa Italia,1-1 P,Trasferta,1,1,1.48,1.81,xG: Pulse Livescore (Fiorentina vince 5-4 ai rigori; risultato ai 90'/120' 1-1) (verifica 31 dic 2026)
+Fiorentina,2026-12-13,Parma,Serie A,0-1 S,Trasferta,0,1,2.1,0.63,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Fiorentina,2026-12-07,Cagliari,Serie A,3-1 V,Casa,3,1,3.2,0.23,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Fiorentina,2026-11-29,Udinese,Serie A,0-1 S,Trasferta,0,1,0.47,0.77,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Lazio,2026-12-22,Inter,Supercoppa Italiana,2-1 V,Trasferta,2,1,1.43,1.34,xG: xGoalsPro (verifica 31 dic 2026)
+Lazio,2026-12-18,Frosinone,Serie A,6-2 V,Trasferta,6,2,2.89,2.83,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Lazio,2026-12-13,Roma,Serie A,2-1 V,Casa,2,1,2.14,1.75,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Lazio,2026-12-06,Atalanta,Serie A,2-2 P,Casa,2,2,1.1,1.98,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Lazio,2026-11-28,Torino,Serie A,2-1 V,Trasferta,2,1,2.43,1.1,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Roma,2026-12-19,Juventus,Serie A,0-3 S,Casa,0,3,0.98,2.55,xG: Victory Picks (xG partita) (verifica 31 dic 2026)
+Roma,2026-12-13,Lazio,Serie A,1-2 S,Trasferta,1,2,1.75,2.14,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Roma,2026-12-08,Sporting CP,UEFA Champions League,0-0 P,Casa,0,0,0.91,1.52,xG: FotMob (via xG Lab) (verifica 31 dic 2026)
+Roma,2026-12-04,Bologna,Serie A,0-1 S,Trasferta,0,1,2.67,0.95,xG: Victory Picks (xG partita) (verifica 31 dic 2026)
+Roma,2026-11-29,Monza,Serie A,4-0 V,Casa,4,0,3.35,0.93,xG: provider xG via SoccerGhost (verifica 31 dic 2026)
+Frosinone,2026-12-18,Lazio,Serie A,2-6 S,Casa,2,6,2.83,2.89,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Frosinone,2026-12-11,Udinese,Serie A,3-2 V,Trasferta,3,2,2.07,1.21,xG: Victory Picks (xG partita) (verifica 31 dic 2026)
+Frosinone,2026-12-05,Inter,Serie A,4-4 P,Casa,4,4,2.41,2.51,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Frosinone,2026-11-28,Parma,Serie A,3-0 V,Casa,3,0,1.99,0.6,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Frosinone,2026-11-22,Milan,Serie A,1-5 S,Trasferta,1,5,1.09,2.85,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Monza,2026-12-20,Venezia,Serie A,2-1 V,Trasferta,2,1,1.57,0.91,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Monza,2026-12-14,Juventus,Serie A,2-1 V,Trasferta,2,1,0.16,1.34,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Monza,2026-12-05,Como,Serie A,2-0 V,Casa,2,0,1.52,0.92,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Monza,2026-11-29,Roma,Serie A,0-4 S,Trasferta,0,4,0.83,3.4,xG: xgEdge (provider xG); altra fonte partita: 0.93/3.35 (verifica 31 dic 2026)
+Monza,2026-11-23,Fiorentina,Serie A,3-0 V,Casa,3,0,1.62,1.77,xG: xgEdge (provider xG) (verifica 31 dic 2026)
+Milan,2026-12-19,Como,Serie A,1-1 P,Casa,1,1,1.69,1.42,xG: SportMetrics (xG partita) (verifica 31 dic 2026)
+Milan,2026-12-13,Napoli,Serie A,1-1 P,Trasferta,1,1,0.69,1.4,xG: Victory Picks (xG partita) (verifica 31 dic 2026)
+Milan,2026-12-10,Sunderland,UEFA Europa League,3-0 V,Casa,3,0,2.44,0.42,xG: LiveScore (xG partita) (verifica 31 dic 2026)
+Milan,2026-12-06,Parma,Serie A,1-0 V,Casa,1,0,1.53,0.63,xG: Victory Picks (xG partita) (verifica 31 dic 2026)
+Milan,2026-11-30,Cagliari,Serie A,1-0 V,Trasferta,1,0,1.18,0.55,xG: Victory Picks (xG partita) (verifica 31 dic 2026)
+Rayo Vallecano,2026-12-20,Malaga,La Liga,3-2 V,Casa,3,2,1.52,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Rayo Vallecano,2026-12-12,Villarreal,La Liga,0-2 S,Trasferta,0,2,1.53,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Rayo Vallecano,2026-12-09,Athletic Club,La Liga,0-5 S,Casa,0,5,0.81,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Rayo Vallecano,2026-12-05,Levante,La Liga,2-1 V,Casa,2,1,3.06,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Rayo Vallecano,2026-12-01,CE Europa,Copa del Rey,4-4 P,Trasferta,4,4,N/D,N/D,xG: N/D (verifica 31 dic 2026)
+Atletico Madrid,2026-12-20,Celta Vigo,La Liga,2-0 V,Trasferta,2,0,0.95,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Atletico Madrid,2026-12-16,Arosa SC,Copa del Rey,5-0 V,Trasferta,5,0,N/D,N/D,xG: N/D (verifica 31 dic 2026)
+Atletico Madrid,2026-12-13,Valencia,La Liga,2-2 P,Casa,2,2,0.56,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Atletico Madrid,2026-12-09,PSV Eindhoven,UEFA Champions League,1-1 P,Trasferta,1,1,N/D,N/D,xG: N/D (verifica 31 dic 2026)
+Atletico Madrid,2026-12-06,Real Betis,La Liga,5-6 S,Casa,5,6,3.23,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Espanyol,2026-12-19,Valencia,La Liga,2-0 V,Trasferta,2,0,0.87,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Espanyol,2026-12-14,Celta Vigo,La Liga,1-1 P,Casa,1,1,2.58,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Espanyol,2026-12-04,Alaves,La Liga,2-2 P,Trasferta,2,2,1.31,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Espanyol,2026-11-30,Getafe,La Liga,0-0 P,Casa,0,0,1.42,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Espanyol,2026-11-20,Athletic Club,La Liga,1-0 V,Trasferta,1,0,0.45,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Barcelona,2026-12-19,Real Sociedad,La Liga,3-0 V,Casa,3,0,2.85,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Barcelona,2026-12-15,Real Zaragoza,Copa del Rey,3-0 V,Trasferta,3,0,N/D,N/D,xG: N/D (verifica 31 dic 2026)
+Barcelona,2026-12-12,Malaga,La Liga,6-0 V,Trasferta,6,0,4.41,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Barcelona,2026-12-08,Manchester City,UEFA Champions League,2-1 V,Casa,2,1,N/D,N/D,xG: N/D (verifica 31 dic 2026)
+Barcelona,2026-12-05,Celta Vigo,La Liga,4-1 V,Casa,4,1,3.32,N/D,"xG: Footalytics (measured per-shot data, tabella xG La Liga 2026/27, dati al 2026-12-22); xGA per gara N/D (verifica 31 dic 2026)"
+Brest,2026-12-19,Châteaubriant,Coupe de France,1-0 V,Trasferta,1,0,N/D,N/D,xG: N/D (verifica 31 dic 2026)
+Brest,2026-12-12,Troyes,Ligue 1,0-1 S,Casa,0,1,1.37,1.69,xG: FotMob/Opta (valori riportati da futbaly.com) (verifica 31 dic 2026)
+Brest,2026-12-06,Rennes,Ligue 1,3-4 S,Trasferta,3,4,1.35,1.6,xG: FotMob/Opta (valori riportati da futbaly.com) (verifica 31 dic 2026)
+Brest,2026-11-27,Paris FC,Ligue 1,1-0 V,Casa,1,0,1.48,1.83,xG: FotMob/Opta (valori riportati da futbaly.com) (verifica 31 dic 2026)
+Brest,2026-11-21,Strasbourg,Ligue 1,1-0 V,Trasferta,1,0,1.48,1.95,xG: linewisesports.com (verifica 31 dic 2026)
+Marseille,2026-12-20,Castanet,Coupe de France,5-0 V,Trasferta,5,0,N/D,N/D,xG: N/D (verifica 31 dic 2026)
+Marseille,2026-12-13,Lyon,Ligue 1,2-1 V,Trasferta,2,1,0.96,1.39,xG: FotMob/Opta (valori riportati da datafc.com.br) (verifica 31 dic 2026)
+Marseille,2026-12-10,Celta Vigo,UEFA Europa League,1-1 P,Casa,1,1,2.03,1.86,xG: FotMob/Opta (valori riportati da futbaly.com) (verifica 31 dic 2026)
+Marseille,2026-12-06,Nice,Ligue 1,1-0 V,Casa,1,0,1.92,0.86,xG: FotMob/Opta (valori riportati da goals2score.com) (verifica 31 dic 2026)
+Marseille,2026-11-29,Auxerre,Ligue 1,2-0 V,Trasferta,2,0,1.93,0.92,xG: FotMob/Opta (valori riportati da futbaly.com) (verifica 31 dic 2026)
+Sporting CP,2026-12-29,Benfica,Primeira Liga 2026/27,1-3 S,Trasferta,1,3,1.1,3.24,xG: xgEdge (provider non nominato) (verifica 31 dic 2026)
+Sporting CP,2026-12-22,Estoril Praia,Primeira Liga 2026/27,3-1 V,Casa,3,1,2.3,1.34,xG: xgEdge (provider non nominato) (verifica 31 dic 2026)
+Sporting CP,2026-12-16,Atlético CP,Taça de Portugal 2026/27,7-1 V,Casa,7,1,N/D,N/D,xG: N/D (verifica 31 dic 2026)
+Sporting CP,2026-12-12,Gil Vicente,Primeira Liga 2026/27,4-0 V,Trasferta,4,0,2.69,1.12,xG: xgEdge (provider non nominato) (verifica 31 dic 2026)
+Sporting CP,2026-12-08,AS Roma,UEFA Champions League 2026/27,0-0 P,Trasferta,0,0,1.52,0.91,xG: FotMob (via xG Lab) (verifica 31 dic 2026)
+Santa Clara,2026-12-27,Estrela da Amadora,Primeira Liga 2026/27,4-0 V,Casa,4,0,1.38,0.15,xG: xgEdge (provider non nominato) (verifica 31 dic 2026)
+Santa Clara,2026-12-20,Vitória SC,Primeira Liga 2026/27,1-1 P,Casa,1,1,2.41,2.43,xG: xgEdge (provider non nominato) (verifica 31 dic 2026)
+Santa Clara,2026-12-12,Estoril Praia,Primeira Liga 2026/27,0-2 S,Trasferta,0,2,1.49,1.22,xG: xgEdge (provider non nominato) (verifica 31 dic 2026)
+Santa Clara,2026-12-05,FC Porto,Primeira Liga 2026/27,2-2 P,Casa,2,2,0.68,1.01,xG: xgEdge (provider non nominato) (verifica 31 dic 2026)
+Santa Clara,2026-11-28,Moreirense,Primeira Liga 2026/27,2-0 V,Trasferta,2,0,0.49,0.9,xG: xgEdge (provider non nominato) (verifica 31 dic 2026)

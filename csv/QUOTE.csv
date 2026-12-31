@@ -1,340 +1,458 @@
 Partita,Data partita,Mercato,Selezione,Prezzo corrente Betfair (Arbworld),Quota Back,Importo disponibile Back,Quota Lay,Importo disponibile Lay,Volume abbinato (matched),Moneyway % (1/X/2),Spread,Fonte,Data/ora rilevazione
-Estoril Praia - FC Alverca SAD,2026-12-30,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Estoril Praia - FC Alverca SAD,2026-12-30,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aberdeen FC - Motherwell FC,2026-12-30,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Dundee United - Celtic Glasgow,2026-12-30,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Hibernian FC - St Mirren FC,2026-12-30,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Kilmarnock FC - Falkirk FC,2026-12-30,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Glasgow Rangers - Dundee FC,2026-12-30,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-St. Johnstone FC - Heart of Midlothian FC,2026-12-30,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Leeds United - Everton FC,2027-01-01,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Gol squadra casa Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Gol squadra casa Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Gol squadra casa Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Gol squadra casa Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Gol squadra casa Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Gol squadra casa Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Gol squadra ospite Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Gol squadra ospite Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Gol squadra ospite Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Gol squadra ospite Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Gol squadra ospite Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Coventry City - Brentford FC,2026-12-30,Gol squadra ospite Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Gol squadra casa Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Gol squadra casa Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Gol squadra casa Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Gol squadra casa Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Gol squadra casa Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Gol squadra casa Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Gol squadra ospite Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Gol squadra ospite Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Gol squadra ospite Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Gol squadra ospite Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Gol squadra ospite Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Crystal Palace - AFC Bournemouth,2026-12-30,Gol squadra ospite Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Gol squadra casa Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Gol squadra casa Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Gol squadra casa Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Gol squadra casa Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Gol squadra casa Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Gol squadra casa Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Gol squadra ospite Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Gol squadra ospite Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Gol squadra ospite Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Gol squadra ospite Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Gol squadra ospite Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Fulham FC - Arsenal FC,2026-12-30,Gol squadra ospite Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Gol squadra casa Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Gol squadra casa Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Gol squadra casa Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Gol squadra casa Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Gol squadra casa Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Gol squadra casa Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Gol squadra ospite Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Gol squadra ospite Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Gol squadra ospite Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Gol squadra ospite Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Gol squadra ospite Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Manchester United - Sunderland AFC,2026-12-30,Gol squadra ospite Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Gol squadra casa Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Gol squadra casa Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Gol squadra casa Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Gol squadra casa Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Gol squadra casa Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Gol squadra casa Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Gol squadra ospite Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Gol squadra ospite Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Gol squadra ospite Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Gol squadra ospite Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Gol squadra ospite Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Newcastle United - Nottingham Forest,2026-12-30,Gol squadra ospite Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Gol squadra casa Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Gol squadra casa Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Gol squadra casa Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Gol squadra casa Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Gol squadra casa Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Gol squadra casa Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Gol squadra ospite Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Gol squadra ospite Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Gol squadra ospite Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Gol squadra ospite Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Gol squadra ospite Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Aston Villa - Liverpool FC,2026-12-30,Gol squadra ospite Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Gol squadra casa Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Gol squadra casa Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Gol squadra casa Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Gol squadra casa Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Gol squadra casa Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Gol squadra casa Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Gol squadra ospite Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Gol squadra ospite Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Gol squadra ospite Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Gol squadra ospite Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Gol squadra ospite Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
-Ipswich Town - Chelsea FC,2026-12-30,Gol squadra ospite Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-30 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Stade Brest 29 - Olympique Marseille,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+FC Lorient - AJ Auxerre,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Monaco - OGC Nice,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Toulouse FC - Angers SCO,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ESTAC Troyes - Stade Rennais FC,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sporting CP - Santa Clara Azores,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sporting CP - Santa Clara Azores,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sporting CP - Santa Clara Azores,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Dundee FC - Dundee United,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Falkirk FC - Hibernian FC,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Heart of Midlothian FC - Kilmarnock FC,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Motherwell FC - St. Johnstone FC,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Cagliari Calcio - Genoa CFC,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brighton & Hove Albion - Manchester United,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Rayo Vallecano - Atletico Madrid,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+ACF Fiorentina - Lazio Rome,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Torino FC - Venezia FC,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Arsenal FC - Ipswich Town,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Brentford FC - Crystal Palace,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Liverpool FC - Coventry City,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Nottingham Forest - Fulham FC,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Sunderland AFC - Hull City,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Levante UD - Valencia CF,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AS Roma - Frosinone Calcio,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Real Sociedad San Sebastian - CA Osasuna,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AFC Bournemouth - Aston Villa,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+AC Monza - AC Milan,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,1X2,1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,1X2,X,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,1X2,2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,BTTS,Yes,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,BTTS,No,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,Over/Under 3.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,Over/Under 3.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,Over/Under 4.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,Over/Under 4.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,Handicap asiatico +0 (Casa),1,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Espanyol Barcelona - FC Barcelona,2027-01-02,Handicap asiatico +0 (Ospite),2,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Gol squadra casa Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Gol squadra casa Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Gol squadra casa Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Gol squadra casa Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Gol squadra casa Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Gol squadra casa Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Gol squadra ospite Over/Under 0.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Gol squadra ospite Over/Under 0.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Gol squadra ospite Over/Under 1.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Gol squadra ospite Over/Under 1.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Gol squadra ospite Over/Under 2.5,Over,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
+Leeds United - Everton FC,2027-01-01,Gol squadra ospite Over/Under 2.5,Under,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Betfair Exchange internazionale (.com) via OddsPapi,2026-12-31 12:00 CET
