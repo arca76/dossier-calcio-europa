@@ -1,16 +1,16 @@
 Campionato / Competizione,Partite individuate,Partite con calendario completo,Partite con statistiche complete,Partite con xG,Partite con quote Betfair,Percentuale di copertura,Fonti disponibili,Note
-UEFA Champions League,0,0,0,0,0,N/D,UEFA.com,Nessuna partita 31 dic-2 gen. Prossima giornata 19-20 gen 2027.
-UEFA Europa League,0,0,0,0,0,N/D,UEFA.com,Nessuna partita 31 dic-2 gen. Prossima giornata 21 gen 2027.
-UEFA Conference League,0,0,0,0,0,N/D,"UEFA.com, OddsPapi (.com)","Nessuna partita 31 dic-2 gen: fase campionato chiusa 17 dic; play-off feb 2027, prossima gara 18 feb."
-"La Liga (Spagna, 1ª divisione)",4,4,2,2,4 (1X2; 4 con mercati completi),75%,"Siti ufficiali leghe, OddsPapi (.com)","4 gare 2 gen 2027 (18ª, gare diseguali 17/18), focus Rayo Vallecano-Atletico Madrid ed Espanyol-Barcelona; nessuna 31 dic e 1 gen."
-"Serie A (Italia, 1ª divisione)",5,5,3,3,5 (1X2; 5 con mercati completi),80%,"Siti ufficiali leghe, OddsPapi (.com)","5 gare 2 gen 2027 (17ª, classifica ferma alla 16ª), focus Fiorentina-Lazio, Roma-Frosinone, Monza-Milan; nessuna 31 dic e 1 gen."
-"Premier League (Inghilterra, 1ª divisione)",8,8,4,4,8 (1X2; 8 con mercati completi),75%,"Siti ufficiali leghe, OddsPapi (.com)","8 gare 1-2 gen 2027 (19ª: Leeds United-Everton 1 gen, 7 il 2 gen; classifica dopo 18ª completa), focus 4/8; nessuna 31 dic."
-"Bundesliga (Germania, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 31 dic-2 gen (pausa invernale, ripresa 8 gen 2027)."
-"Ligue 1 (Francia, 1ª divisione)",5,5,1,1,5 (1X2; 5 con mercati completi),60%,"Siti ufficiali leghe, OddsPapi (.com)","5 gare 2 gen 2027 (15ª, classifica ferma alla 14ª; Marseille 26 pt dopo -1 DNCG), focus Brest-Marseille; nessuna 31 dic e 1 gen."
-"Primeira Liga (Portogallo, 1ª divisione)",1,1,1,1,1 (1X2; 0 con mercati completi),100%,"Siti ufficiali leghe, OddsPapi (.com)","1 gara 2 gen 2027 (17ª: Sporting CP-Santa Clara), focus 1/1, quote solo 1X2; nessuna 31 dic e 1 gen."
-"Eredivisie (Paesi Bassi, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 31 dic-2 gen (pausa invernale, ripresa 8 gen 2027; OddsPapi 404)."
-"Pro League (Belgio, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,Nessuna partita 31 dic-2 gen (ripresa 15 gen 2027; OddsPapi 404).
-"Süper Lig (Turchia, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 31 dic-2 gen (pausa, ripresa 15 gen 2027; OddsPapi 404)."
-"Super League (Grecia, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,Nessuna partita 31 dic-2 gen (ripresa 9 gen 2027).
-"Premiership (Scozia, 1ª divisione)",4,4,0,0,4 (1X2; 4 con mercati completi),50%,"Siti ufficiali leghe, OddsPapi (.com)","4 gare 2 gen 2027 (22ª, gare diseguali 20/21), nessun focus; nessuna 31 dic e 1 gen."
-TOTALE PILOTA,27,27,11,11,27 partite con quote 1X2 (26 con mercati completi),70%,Vedi foglio FONTI,"27 partite (31 dic-2 gen: 0+1+26); calendario completo 27; statistiche 11 partite focus (22 squadre, xG entrambe in 11, 0 complete e verificate); quote .com OddsPapi 27; Back/Lay/volume solo completa (Telegram/locale). Controllo betfair.it 31 dic riuscito, divergenza max 1,00 (QUALITA_DATI). STORICO solo 1X2 due giorni consecutivi (3 nuove righe 31 dic)."
+UEFA Champions League,0,0,0,0,0,N/D,UEFA.com,Nessuna partita 1-3 gen 2027. Prossima giornata 19-20 gen 2027.
+UEFA Europa League,0,0,0,0,0,N/D,UEFA.com,Nessuna partita 1-3 gen 2027. Prossima giornata 21 gen 2027.
+UEFA Conference League,0,0,0,0,0,N/D,"UEFA.com, OddsPapi (.com)","Nessuna partita 1-3 gen 2027: fase campionato chiusa 17 dic; play-off feb 2027, prossima gara 18 feb."
+"La Liga (Spagna, 1ª divisione)",9,9,2,2,9 (1X2; 9 con mercati completi),61%,"Siti ufficiali leghe, OddsPapi (.com)","9 gare 2-3 gen 2027 (18ª, gare diseguali 17/18), focus Espanyol-Barcelona e Real Madrid-Getafe; nessuna 1 gen."
+"Serie A (Italia, 1ª divisione)",10,10,3,3,10 (1X2; 10 con mercati completi),65%,"Siti ufficiali leghe, OddsPapi (.com)","10 gare 2-3 gen 2027 (17ª, classifica ferma alla 16ª), focus Monza-Milan, Inter-Sassuolo, Bologna-Juventus; nessuna 1 gen."
+"Premier League (Inghilterra, 1ª divisione)",10,10,5,5,10 (1X2; 10 con mercati completi),75%,"Siti ufficiali leghe, OddsPapi (.com)","10 gare 1-3 gen 2027 (19ª: Leeds United-Everton 1 gen, 7 il 2 gen, 2 il 3 gen; classifica dopo 18ª completa), focus 5/10."
+"Bundesliga (Germania, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 1-3 gen 2027 (pausa invernale, ripresa 8 gen 2027)."
+"Ligue 1 (Francia, 1ª divisione)",9,9,1,1,9 (1X2; 9 con mercati completi),56%,"Siti ufficiali leghe, OddsPapi (.com)","9 gare 2-3 gen 2027 (15ª, classifica ferma alla 14ª; Marseille 26 pt dopo -1 DNCG), focus Lens-Paris Saint-Germain; nessuna 1 gen."
+"Primeira Liga (Portogallo, 1ª divisione)",3,3,0,0,3 (1X2; 1 con mercati completi),50%,"Siti ufficiali leghe, OddsPapi (.com)","3 gare 2-3 gen 2027 (Sporting CP-Santa Clara 17ª il 2 gen; completamento 16ª il 3 gen, quote solo 1X2), nessun focus; nessuna 1 gen."
+"Eredivisie (Paesi Bassi, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 1-3 gen 2027 (pausa invernale, ripresa 8 gen 2027; OddsPapi 404)."
+"Pro League (Belgio, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,Nessuna partita 1-3 gen 2027 (ripresa 15 gen 2027; OddsPapi 404).
+"Süper Lig (Turchia, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,"Nessuna partita 1-3 gen 2027 (pausa, ripresa 15 gen 2027; OddsPapi 404)."
+"Super League (Grecia, 1ª divisione)",0,0,0,0,0,N/D,Siti ufficiali leghe,Nessuna partita 1-3 gen 2027 (ripresa 9 gen 2027).
+"Premiership (Scozia, 1ª divisione)",6,6,1,1,6 (1X2; 6 con mercati completi),58%,"Siti ufficiali leghe, OddsPapi (.com)","6 gare 2-3 gen 2027 (22ª, gare diseguali 20/21), focus Rangers-Celtic; nessuna 1 gen."
+TOTALE PILOTA,47,47,12,12,47 partite con quote 1X2 (45 con mercati completi),63%,Vedi foglio FONTI,"47 partite (1-3 gen 2027: 1+26+20); calendario completo 47; statistiche 12 partite focus (24 squadre, xG entrambe in 12, 0 complete e verificate); quote .com OddsPapi 47; Back/Lay/volume solo completa (Telegram/locale). Controllo betfair.it 1 gen riuscito, divergenza max 1,00 (QUALITA_DATI). STORICO solo 1X2 due giorni consecutivi (81 nuove righe 1 gen)."
