@@ -14,71 +14,73 @@ Questo repository contiene, oltre all'xlsx, una copia in testo dei dati, in
 fedele dei fogli dell'xlsx; dove un dato manca è indicato `N/D`, mai una stima
 presentata come reale.
 
-## Stato: pilota — 31 dicembre 2026
+## Stato: pilota — 1 gennaio 2027
 
-- Partite: 27, del 31 dicembre 2026 - 2 gennaio 2027 (0 + 1 + 26)
-  - Premier League: Leeds United-Everton il 1 gen 2027 (19ª giornata,
-    21:00 CET, Elland Road) e 7 gare il 2 gen; nessuna il 31 dic.
-    Classifica dopo la 18ª completa del 29-30 dic (Arsenal 1ª 41 pt,
-    Leeds United 5° 30 pt, Everton 14° 19 pt, Ipswich Town 20° 13 pt)
-  - Serie A: 5 gare il 2 gen (17ª giornata, classifica ferma alla 16ª:
-    Lazio 1ª 42 pt); La Liga: 4 gare il 2 gen (18ª, gare diseguali
-    17/18, Barcelona 1ª 51 pt in 18 gare); Ligue 1: 5 gare il 2 gen
-    (15ª, classifica ferma alla 14ª; Marseille 2° con 26 pt ufficiali
-    dopo -1 DNCG del 17 dic, 27 sul campo)
-  - Primeira Liga: Sporting CP-Santa Clara il 2 gen (17ª giornata,
-    Sporting 3° 33 pt, Santa Clara 4° 29 pt in 16 gare);
-    Premiership Scozia: 4 gare il 2 gen (22ª, gare diseguali 20/21)
+- Partite: 47, del 1-3 gennaio 2027 (1 + 26 + 20)
+  - Premier League: 10 gare (19ª giornata: Leeds United-Everton il
+    1 gen 21:00 CET, 7 il 2 gen, 2 il 3 gen). Classifica dopo la 18ª
+    completa (Arsenal 1ª 41 pt, Manchester City 2° 35 pt,
+    Leeds United 5° 30 pt, Everton 14° 19 pt)
+  - Serie A: 10 gare il 2-3 gen (17ª giornata, classifica ferma alla
+    16ª: Lazio 1ª 42 pt, Inter 2° 37 pt); La Liga: 9 gare il 2-3 gen
+    (18ª, gare diseguali 17/18, Barcelona 1ª 51 pt in 18 gare,
+    Real Madrid 2° 43 pt in 18 gare); Ligue 1: 9 gare il 2-3 gen
+    (15ª, classifica ferma alla 14ª: PSG 1° 35 pt, Marseille 2° con
+    26 pt ufficiali dopo -1 DNCG del 17 dic, 27 sul campo)
+  - Primeira Liga: 3 gare (Sporting CP-Santa Clara 17ª il 2 gen;
+    Moreirense-Academico de Viseu e Vitoria Guimaraes-Rio Ave
+    completamento 16ª il 3 gen); Premiership Scozia: 6 gare il 2-3 gen
+    (22ª, gare diseguali 20/21, Rangers 1° 51 pt in 20 gare,
+    Celtic 2° 47 pt in 20 gare)
   - Focus con statistiche, forma, giocatori e probabili formazioni:
-    11 partite, 22 squadre (Premier League 4/8, Serie A 3/5,
-    La Liga 2/4, Ligue 1 1/5, Primeira 1/1, Premiership 0/4);
-    le altre 16 partite hanno calendario completo e quote
-  - Risultati del 30 dic verificati e registrati in `QUALITA_DATI`
-    (Premier League 18ª completa, Premiership 21ª, Estoril-Alverca 1-1)
-  - Nessuna partita il 31 dic nei campionati pilota né nelle coppe UEFA;
-    Champions League ed Europa League ferme fino al 19-21 gennaio 2027,
-    Conference League fase campionato chiusa il 17 dic; altri campionati
-    pilota in pausa natalizia/invernale (vedi `COPERTURA`)
+    12 partite, 24 squadre (Premier League 5/10, Serie A 3/10,
+    La Liga 2/9, Ligue 1 1/9, Primeira 0/3, Premiership 1/6);
+    le altre 35 partite hanno calendario completo e quote
+  - Nessuna partita pilota giocata il 31 dic; Champions League ed
+    Europa League ferme fino al 19-21 gennaio 2027, Conference League
+    fase campionato chiusa il 17 dic; Bundesliga ed Eredivisie
+    riprendono l'8 gen, Super League Grecia il 9 gen, Pro League e
+    Süper Lig il 15 gen (vedi `COPERTURA`)
   - Il dossier del 13 e del 14 dicembre non è stato prodotto per
     esaurimento dei crediti settimanali gratuiti; le rilevazioni di quei
     giorni mancano e non sono recuperabili (vedi `QUALITA_DATI`)
-- Copertura complessiva: 70%
-- Focus statistiche: 11 partite, 22 squadre (0 complete e verificate,
-  22 complete con xG non riverificato, 0 parziali; xG per entrambe le
-  squadre in 11 partite su 11 focus).
+- Copertura complessiva: 63%
+- Focus statistiche: 12 partite, 24 squadre (0 complete e verificate,
+  24 complete con xG non riverificato, 0 parziali; xG per entrambe le
+  squadre in 12 partite su 12 focus).
 
 ## Fogli
 
 - `CAMPIONATI` — campionati coperti, divisione, stagione, stato del progetto
-- `PARTITE` — calendario 31 dicembre 2026 - 2 gennaio 2027,
-  stadio, posizioni e punti pre-gara
-- `STATISTICHE` — statistiche per le 22 squadre focus, con xG (22/22) e
+- `PARTITE` — calendario 1-3 gennaio 2027, stadio, posizioni e punti
+  pre-gara
+- `STATISTICHE` — statistiche per le 24 squadre focus, con xG (24/24) e
   colonna `Stato verifica statistiche`
-- `FORMA` — 110 partite effettive, ultime 5 ufficiali per ciascuna delle
-  22 squadre focus, con xG/xGA da fornitori dichiarati per riga (N/D dove
+- `FORMA` — 120 partite effettive, ultime 5 ufficiali per ciascuna delle
+  24 squadre focus, con xG/xGA da fornitori dichiarati per riga (N/D dove
   non reperito)
-- `SINTESI_FORMA` — 22 sintesi di forma separate dalle partite
-- `GIOCATORI` — 1203 record di giocatori: stato, infortuni e sostituti, dove
-  reperibile (1159 fino al 30 dic + 44 nuovi, 40 esistenti aggiornati
-  il 31 dic; discrepanze tra fonti registrate)
-- `PROBABILI_FORMAZIONI` — 22 righe (squadre focus 1-2 gen):
-  16 probabili formazioni da fonti nominate, 6 `N/D` (Liverpool,
-  Coventry City, Brighton, Manchester United, Sporting CP, Santa Clara);
+- `SINTESI_FORMA` — 24 sintesi di forma separate dalle partite
+- `GIOCATORI` — 1236 record di giocatori: stato, infortuni e sostituti, dove
+  reperibile (1203 fino al 31 dic + 33 nuovi, 86 esistenti aggiornati
+  il 1 gen; discrepanze tra fonti registrate)
+- `PROBABILI_FORMAZIONI` — 24 righe (squadre focus 1-3 gen):
+  23 probabili formazioni da fonti nominate, 1 `N/D` (Real Madrid);
   formazioni ufficiali `N/D`, attese circa 1 ora prima del calcio d'inizio
-- `QUOTE` — 457 righe per 27 partite. Nella versione completa
+- `QUOTE` — 915 righe per 47 partite. Nella versione completa
   (Telegram/locale): quota Back e Lay, importi disponibili, volume
   abbinato per selezione e spread da OddsPapi, Betfair Exchange
   internazionale (.com), in EUR. Nella versione pubblica di questo
   repository queste colonne sono `N/D` (vedi sotto). Il prezzo corrente
-  Arbworld è `N/D` (nessuna lettura Arbworld il 31 dic), così come
-  Moneyway. Overround 1X2 100,04-103,46% (nessuna partita sopra 105%).
-  Mercati completi per 26 partite su 27 (Sporting CP-Santa Clara solo
-  1X2; gol squadra solo Leeds United-Everton). Il volume abbinato
-  OddsPapi è per singola selezione: non va sommato sulle 3 selezioni 1X2
-- `STORICO_QUOTE` — 1673 righe, solo 1X2 delle partite rilevate in due
-  giorni consecutivi, non tutte le quote. Il 31 dicembre aggiunte 3
-  righe (Leeds United-Everton, rilevazione 1 del 30 dic e rilevazione 2
-  del 31 dic ore 12:00). Nella versione pubblica le rilevazioni
+  Arbworld è `N/D` (nessuna lettura Arbworld il 1 gen), così come
+  Moneyway. Overround 1X2 100,01-102,99% (nessuna partita sopra 105%).
+  Mercati completi per 45 partite su 47 (Moreirense-Academico de Viseu
+  e Vitoria Guimaraes-Rio Ave solo 1X2; gol squadra per 12 partite).
+  Il volume abbinato OddsPapi è per singola selezione: non va sommato
+  sulle 3 selezioni 1X2
+- `STORICO_QUOTE` — 1754 righe, solo 1X2 delle partite rilevate in due
+  giorni consecutivi, non tutte le quote. Il 1 gennaio aggiunte 81
+  righe (27 gare 1-2 gen, rilevazione 1 del 31 dic e rilevazione 2
+  del 1 gen ore 12:00). Nella versione pubblica le rilevazioni
   OddsPapi sono `N/D`; le rilevazioni Arbworld dell'8 dic restano
 - `FONTI` — fonti usate e periodo di riferimento
 - `QUALITA_DATI` — dati mancanti, problemi e correzioni
@@ -94,10 +96,10 @@ La versione pubblica di questo repository non include le colonne
 Back/Lay/volume da OddsPapi (sono `N/D`), per decisione di Arca
 dell'8 dicembre 2026 in attesa di chiarimento sui termini OddsPapi;
 la versione completa con quei dati va solo ad Arca su Telegram.
-Il controllo diretto su betfair.it del 31 dic 2026 (12:01 CET) è
-riuscito senza login: Leeds-Everton identica al .com, Monza-Milan
-divergenza massima 0,10, Espanyol-Barcellona divergenza massima 1,00
-sul Back 1 (dettaglio in `QUALITA_DATI`).
+Il controllo diretto su betfair.it del 1 gen 2027 (12:01 CET) è
+riuscito senza login: Leeds-Everton divergenza massima 0,05,
+Monza-Milan divergenza massima 0,10, Espanyol-Barcellona divergenza
+massima 1,00 sul Lay 1 (dettaglio in `QUALITA_DATI`).
 
 ## Correzioni — 8 dicembre 2026
 
