@@ -14,37 +14,41 @@ Questo repository contiene, oltre all'xlsx, una copia in testo dei dati, in
 fedele dei fogli dell'xlsx; dove un dato manca è indicato `N/D`, mai una stima
 presentata come reale.
 
-## Stato: pilota — 1 gennaio 2027
+## Stato: pilota — 2 gennaio 2027
 
-- Partite: 47, del 1-3 gennaio 2027 (1 + 26 + 20)
-  - Premier League: 10 gare (19ª giornata: Leeds United-Everton il
-    1 gen 21:00 CET, 7 il 2 gen, 2 il 3 gen). Classifica dopo la 18ª
-    completa (Arsenal 1ª 41 pt, Manchester City 2° 35 pt,
-    Leeds United 5° 30 pt, Everton 14° 19 pt)
+- Partite: 48, del 2-4 gennaio 2027 (26 + 20 + 2)
+  - Premier League: 9 gare il 2-3 gen (19ª giornata: 7 il 2 gen,
+    2 il 3 gen; Leeds United-Everton 3-1 giocata il 1 gen, Leeds
+    4ª 33 pt in 19 gare, Liverpool 5ª 33 pt in 18, Arsenal 1ª
+    41 pt, Manchester City 2ª 35 pt)
   - Serie A: 10 gare il 2-3 gen (17ª giornata, classifica ferma alla
-    16ª: Lazio 1ª 42 pt, Inter 2° 37 pt); La Liga: 9 gare il 2-3 gen
-    (18ª, gare diseguali 17/18, Barcelona 1ª 51 pt in 18 gare,
-    Real Madrid 2° 43 pt in 18 gare); Ligue 1: 9 gare il 2-3 gen
-    (15ª, classifica ferma alla 14ª: PSG 1° 35 pt, Marseille 2° con
-    26 pt ufficiali dopo -1 DNCG del 17 dic, 27 sul campo)
-  - Primeira Liga: 3 gare (Sporting CP-Santa Clara 17ª il 2 gen;
+    16ª: Lazio 1ª 42 pt, Inter 2ª 37 pt); La Liga: 10 gare il 2-4
+    gen (18ª, gare diseguali 17/18, Barcelona 1ª 51 pt in 18 gare,
+    Real Madrid 2ª 43 pt in 18 gare, Real Betis-Alavés il 4 gen);
+    Ligue 1: 9 gare il 2-3 gen (15ª, classifica ferma alla 14ª:
+    PSG 1ª 35 pt, Marseille 2ª con 26 pt ufficiali dopo -1 DNCG
+    del 17 dic, 27 sul campo)
+  - Primeira Liga: 4 gare (Sporting CP-Santa Clara 17ª il 2 gen;
     Moreirense-Academico de Viseu e Vitoria Guimaraes-Rio Ave
-    completamento 16ª il 3 gen); Premiership Scozia: 6 gare il 2-3 gen
-    (22ª, gare diseguali 20/21, Rangers 1° 51 pt in 20 gare,
-    Celtic 2° 47 pt in 20 gare)
+    completamento 16ª il 3 gen; Estoril Praia-Marítimo recupero
+    11ª il 4 gen, senza quote OddsPapi); Premiership Scozia: 6
+    gare il 2-3 gen (22ª, gare diseguali 20/21, Rangers 1ª 51 pt
+    in 20 gare, Celtic 2ª 47 pt in 20 gare)
   - Focus con statistiche, forma, giocatori e probabili formazioni:
-    12 partite, 24 squadre (Premier League 5/10, Serie A 3/10,
-    La Liga 2/9, Ligue 1 1/9, Primeira 0/3, Premiership 1/6);
-    le altre 35 partite hanno calendario completo e quote
-  - Nessuna partita pilota giocata il 31 dic; Champions League ed
-    Europa League ferme fino al 19-21 gennaio 2027, Conference League
-    fase campionato chiusa il 17 dic; Bundesliga ed Eredivisie
-    riprendono l'8 gen, Super League Grecia il 9 gen, Pro League e
-    Süper Lig il 15 gen (vedi `COPERTURA`)
+    12 partite, 24 squadre (Premier League 4/9, Serie A 3/10,
+    La Liga 3/10, Ligue 1 1/9, Primeira 0/4, Premiership 1/6);
+    le altre 36 partite hanno calendario completo e quote, tranne
+    Estoril Praia-Marítimo (solo calendario, quote `N/D`)
+  - Champions League ed Europa League ferme fino al 19-21 gennaio
+    2027, Conference League fase campionato chiusa il 17 dic;
+    Bundesliga ed Eredivisie riprendono l'8 gen, Super League
+    Grecia il 9 gen, Pro League e Süper Lig il 15 gen (vedi
+    `COPERTURA`; Galatasaray-Konyaspor del 4 gen è Supercoppa
+    turca, fuori ambito)
   - Il dossier del 13 e del 14 dicembre non è stato prodotto per
     esaurimento dei crediti settimanali gratuiti; le rilevazioni di quei
     giorni mancano e non sono recuperabili (vedi `QUALITA_DATI`)
-- Copertura complessiva: 63%
+- Copertura complessiva: 61%
 - Focus statistiche: 12 partite, 24 squadre (0 complete e verificate,
   24 complete con xG non riverificato, 0 parziali; xG per entrambe le
   squadre in 12 partite su 12 focus).
@@ -52,7 +56,7 @@ presentata come reale.
 ## Fogli
 
 - `CAMPIONATI` — campionati coperti, divisione, stagione, stato del progetto
-- `PARTITE` — calendario 1-3 gennaio 2027, stadio, posizioni e punti
+- `PARTITE` — calendario 2-4 gennaio 2027, stadio, posizioni e punti
   pre-gara
 - `STATISTICHE` — statistiche per le 24 squadre focus, con xG (24/24) e
   colonna `Stato verifica statistiche`
@@ -60,27 +64,28 @@ presentata come reale.
   24 squadre focus, con xG/xGA da fornitori dichiarati per riga (N/D dove
   non reperito)
 - `SINTESI_FORMA` — 24 sintesi di forma separate dalle partite
-- `GIOCATORI` — 1236 record di giocatori: stato, infortuni e sostituti, dove
-  reperibile (1203 fino al 31 dic + 33 nuovi, 86 esistenti aggiornati
-  il 1 gen; discrepanze tra fonti registrate)
-- `PROBABILI_FORMAZIONI` — 24 righe (squadre focus 1-3 gen):
-  23 probabili formazioni da fonti nominate, 1 `N/D` (Real Madrid);
+- `GIOCATORI` — 1259 record di giocatori: stato, infortuni e sostituti, dove
+  reperibile (1236 fino al 1 gen + 23 nuovi, 113 esistenti aggiornati
+  il 2 gen; discrepanze tra fonti registrate)
+- `PROBABILI_FORMAZIONI` — 24 righe (squadre focus 2-4 gen):
+  23 probabili formazioni da fonti nominate, 1 `N/D` (Real Betis);
   formazioni ufficiali `N/D`, attese circa 1 ora prima del calcio d'inizio
-- `QUOTE` — 915 righe per 47 partite. Nella versione completa
+- `QUOTE` — 1027 righe per 47 partite su 48 (Estoril Praia-Marítimo
+  assente dal feed OddsPapi, quote `N/D`). Nella versione completa
   (Telegram/locale): quota Back e Lay, importi disponibili, volume
   abbinato per selezione e spread da OddsPapi, Betfair Exchange
   internazionale (.com), in EUR. Nella versione pubblica di questo
   repository queste colonne sono `N/D` (vedi sotto). Il prezzo corrente
-  Arbworld è `N/D` (nessuna lettura Arbworld il 1 gen), così come
-  Moneyway. Overround 1X2 100,01-102,99% (nessuna partita sopra 105%).
-  Mercati completi per 45 partite su 47 (Moreirense-Academico de Viseu
-  e Vitoria Guimaraes-Rio Ave solo 1X2; gol squadra per 12 partite).
+  Arbworld è `N/D` (nessuna lettura Arbworld il 2 gen), così come
+  Moneyway. Overround 1X2 100,11-102,02% (nessuna partita sopra 105%).
+  Mercati completi per le 47 partite quotate (gol squadra per 19
+  partite).
   Il volume abbinato OddsPapi è per singola selezione: non va sommato
   sulle 3 selezioni 1X2
-- `STORICO_QUOTE` — 1754 righe, solo 1X2 delle partite rilevate in due
-  giorni consecutivi, non tutte le quote. Il 1 gennaio aggiunte 81
-  righe (27 gare 1-2 gen, rilevazione 1 del 31 dic e rilevazione 2
-  del 1 gen ore 12:00). Nella versione pubblica le rilevazioni
+- `STORICO_QUOTE` — 1892 righe, solo 1X2 delle partite rilevate in due
+  giorni consecutivi, non tutte le quote. Il 2 gennaio aggiunte 138
+  righe (46 gare 2-3 gen, rilevazione 1 del 1 gen e rilevazione 2
+  del 2 gen ore 12:00). Nella versione pubblica le rilevazioni
   OddsPapi sono `N/D`; le rilevazioni Arbworld dell'8 dic restano
 - `FONTI` — fonti usate e periodo di riferimento
 - `QUALITA_DATI` — dati mancanti, problemi e correzioni
@@ -96,10 +101,11 @@ La versione pubblica di questo repository non include le colonne
 Back/Lay/volume da OddsPapi (sono `N/D`), per decisione di Arca
 dell'8 dicembre 2026 in attesa di chiarimento sui termini OddsPapi;
 la versione completa con quei dati va solo ad Arca su Telegram.
-Il controllo diretto su betfair.it del 1 gen 2027 (12:01 CET) è
-riuscito senza login: Leeds-Everton divergenza massima 0,05,
-Monza-Milan divergenza massima 0,10, Espanyol-Barcellona divergenza
-massima 1,00 sul Lay 1 (dettaglio in `QUALITA_DATI`).
+Il controllo diretto su betfair.it del 2 gen 2027 (12:01 CET) è
+fallito per verifica Cloudflare, senza login né aggiramenti: quote
+.it `N/D` e divergenza .it/.com non misurabile quel giorno
+(dettaglio in `QUALITA_DATI`; ultima divergenza misurata il 1 gen,
+massima 1,00 su Espanyol-Barcellona).
 
 ## Correzioni — 8 dicembre 2026
 
